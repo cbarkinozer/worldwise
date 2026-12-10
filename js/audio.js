@@ -1,4 +1,5 @@
-// Sound: period music per section (public-domain MP3s in audio/) + sound effects synthesized with WebAudio (no files).
+// Sound: one period track per page (local audio/ MP3s or Commons streams from data/media.js), short animal sounds
+// for map critters, and effects synthesized with WebAudio.
 const Sound = (() => {
   let ctx = null, sfxOut = null, noise = null;
   const pref = (() => { try { return JSON.parse(localStorage.getItem('ww-sound') || '{}'); } catch (e) { return {}; } })();
@@ -37,7 +38,7 @@ const Sound = (() => {
     const old = cur.el;
     if (old) fade(old, 0, 1200, () => old.pause());
     cur = { key, el: null };
-    const m = key && (window.AUDIO || {})[key];
+    const m = key && ((window.MEDIA || {})[key] || (window.AUDIO || {})[key]);
     if (!m) return;
     const el = new Audio(m.src);
     el.loop = false; el.volume = 0; el.preload = 'auto';
@@ -54,8 +55,26 @@ const Sound = (() => {
   }
   function toggleSfx() { sfxOn = !sfxOn; save(); return sfxOn; }
 
+  // short recorded sound (animal calls etc.); one at a time, max 8 s, stopped on page change
+  let sampleEl = null;
+  function sample(key) {
+    if (!sfxOn) return;
+    if (key && key.startsWith('fx:')) { const f = fx[key.slice(3)]; if (f) f(); return; }
+    const m = key && (window.MEDIA || {})[key];
+    if (!m) return;
+    stopSample();
+    const el = sampleEl = new Audio(m.src);
+    el.volume = 0.8;
+    el.play().catch(() => {});
+    setTimeout(() => { if (sampleEl === el) fade(el, 0, 800, () => el.pause()); }, 8000);
+  }
+  function stopSample() { if (sampleEl) { sampleEl.pause(); sampleEl = null; } }
+  // pause the page's track (e.g. when the reader starts a YouTube video)
+  function hush() { if (cur.el) { const el = cur.el; fade(el, 0, 500, () => el.pause()); cur = { key: null, el: null }; } }
+
   // cut all running/scheduled effects (called on page change)
   function cut() {
+    stopSample();
     if (!ctx || !sfxOut) return;
     const old = sfxOut;
     old.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
@@ -127,6 +146,7 @@ const Sound = (() => {
     firework(t = 0) { if (!ok()) return; const s = now() + t; tone(s, { f0: 700, f1: 2200, peak: 0.08, d: 0.7 }); noiseHit(s + 0.75, { freq: 600, peak: 0.8, d: 0.9 }); for (let i = 0; i < 14; i++) noiseHit(s + 0.9 + Math.random() * 0.8, { type: 'highpass', freq: 3000, peak: 0.12, a: 0.001, d: 0.04 }); },
     rumble(sec = 4) { if (!ok()) return; noiseHit(now(), { freq: 160, peak: 0.9, a: 0.8, d: sec }); },
     cablebell() { fx.bell(880); setTimeout(() => fx.bell(880), 350); },
+    rustle() { if (!ok()) return; const s = now(); for (let t = 0; t < 0.9; t += 0.05 + Math.random() * 0.08) noiseHit(s + t, { type: 'bandpass', freq: 3000 + Math.random() * 2500, q: 0.8, peak: 0.12, a: 0.004, d: 0.06 }); },
   };
 
   // travel sound for a leg, lasting about `ms`
@@ -138,5 +158,5 @@ const Sound = (() => {
     else fx.plane(sec);
   }
 
-  return { get playing() { return cur.el && !cur.el.paused ? cur.key : null; }, unlock, music, cut, toggleMusic, toggleSfx, travel, fx, get musicOn() { return musicOn; }, get sfxOn() { return sfxOn; } };
+  return { get playing() { return cur.el && !cur.el.paused ? cur.key : null; }, unlock, music, sample, hush, cut, toggleMusic, toggleSfx, travel, fx, get musicOn() { return musicOn; }, get sfxOn() { return sfxOn; } };
 })();

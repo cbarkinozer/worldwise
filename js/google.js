@@ -40,7 +40,7 @@ const GoogleView = (() => {
     if (!key()) {
       show(s.n, `<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
         src="https://maps.google.com/maps?q=${s.lat},${s.lng}&t=k&z=${s.z || 17}&ie=UTF8&output=embed"></iframe>`,
-        `<span>Uydu görünümü.</span> ${links(s)}`);
+        `<span>Uydu görünümü (yukarıdan).</span> ${links(s)}`);
       return;
     }
     show(s.n, '<div style="color:#fff;padding:20px">3D yükleniyor…</div>', `<span>Fareyle sürükle, tekerlekle yakınlaş.</span> ${links(s)}`);
@@ -59,10 +59,16 @@ const GoogleView = (() => {
     }
   }
 
+  // "Işınlan": inline Street View. Keyless uses the classic svembed endpoint (snaps to the nearest panorama).
   function openStreetView(s) {
-    if (!key()) { window.open(svUrl(s), '_blank', 'noopener'); return; }
+    if (!key()) {
+      const lat = s.svLat || s.lat, lng = s.svLng || s.lng;
+      show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=&layer=c&cbll=${lat},${lng}&cbp=11,${s.svHeading ?? s.heading ?? 0},0,0,0&output=svembed"></iframe>`,
+        `<span>Sürükleyerek etrafına bak, oklara tıklayarak yürü.</span> ${links(s)}`);
+      return;
+    }
     const src = `https://www.google.com/maps/embed/v1/streetview?key=${encodeURIComponent(key())}&location=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}&pitch=${s.svPitch || 5}&fov=90`;
-    show(s.n + ' · Street View', `<iframe loading="lazy" allowfullscreen src="${src}"></iframe>`, links(s));
+    show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen src="${src}"></iframe>`, links(s));
   }
 
   document.addEventListener('click', e => {

@@ -3,7 +3,7 @@ const US_VIEW = { center: [-97, 39], zoom: 3.6 };
 window.PAGES.push(
   // ---------------- Günlük hayat ----------------
   {
-    id: "restoranda", part: "Bölüm 4 · Günlük Hayat", title: "Restoranda",
+    id: "restoranda", music: "km_george_street_shuffle", part: "Bölüm 4 · Günlük Hayat", title: "Restoranda",
     lead: "Masaya oturmaktan hesabı ödemeye kadar her şeyin bir usulü var. Kartlara dokun, çevir.",
     camera: US_VIEW, image: "diner",
     widgets: [
@@ -21,7 +21,7 @@ window.PAGES.push(
     culture: { t: "Bahşiş nereye, ne kadar?", d: ["Restoran garsonu: %18-20 · Barmen: içki başına $1-2 · Taksi/Uber: %15-20 · Kuaför: %15-20 · Otel bavul görevlisi: bavul başına $1-2 · Kahve dükkânı ve fast food: zorunlu değil, ekrandaki bahşiş seçeneğinde “No tip” diyebilirsin."] },
   },
   {
-    id: "amerikan-mutfagi", part: "Bölüm 4 · Günlük Hayat", title: "Amerikan mutfağı",
+    id: "amerikan-mutfagi", music: "km_happy_alley", part: "Bölüm 4 · Günlük Hayat", title: "Amerikan mutfağı",
     lead: "Hamburgerden çok daha fazlası. Haritada her lezzetin memleketini gör.",
     camera: { center: [-92, 37], zoom: 3.7 },
     pins: [
@@ -53,7 +53,48 @@ window.PAGES.push(
     tip: "Her şeyin büyüğü değil, ortası bile büyüktür: Bir “medium” içecek bizdeki büyük boy kadardır. İki kişi bir ana yemeği paylaşmak isterse bu tamamen normaldir.",
   },
   {
-    id: "yemek-saatleri", part: "Bölüm 4 · Günlük Hayat", title: "Ne zaman, nerede yenir? Bahşiş verilir mi?",
+    id: "etnik-mutfaklar", music: "m_cielito", part: "Bölüm 4 · Günlük Hayat", title: "Dünya mutfakları, Amerikan usulü",
+    lead: "Her göç dalgası kendi tencereleriyle geldi ve Amerikan sofrasını değiştirdi.",
+    camera: { center: [-96, 37.5], zoom: 3.7 },
+    image: "tacos",
+    critters: [
+      { e: "🌮", ll: [-98.49, 29.42], n: "Tex-Mex · San Antonio", a: "bob", s: "fx:ding", d: "Bol peynirli, kimyonlu Meksika-Teksas karışımı." },
+      { e: "🌯", ll: [-118.25, 34.05], n: "Taco kamyonları · LA", a: "walk", s: "fx:horn", d: "Los Angeles'ta binlerce taco kamyonu sokaklarda dolaşır." },
+      { e: "🥡", ll: [-122.41, 37.79], n: "Çin mahallesi · SF", a: "bob", s: "fx:ding", d: "Kuzey Amerika'nın en eski Çin mahallesi. İçinden fal çıkan kurabiye de Çin'de değil, Kaliforniya'da icat edildi." },
+      { e: "🍝", ll: [-73.997, 40.719], n: "Little Italy · New York", a: "bob", s: "fx:ding", d: "Köfteli spagetti İtalya'da değil, burada doğdu." },
+      { e: "🥯", ll: [-73.99, 40.722], n: "Yahudi deli · New York", a: "bob", d: "Pastırmalı sandviç (pastrami) ve somonlu bagel." },
+      { e: "🦞", ll: [-90.07, 29.95], n: "Cajun ve Creole · New Orleans", a: "bob", s: "fx:ding", d: "Gumbo, jambalaya ve kerevit kaynatması." },
+      { e: "🍗", ll: [-84.39, 33.75], n: "Soul food · Atlanta", a: "bob", d: "Güney'in Siyah mutfağı: kızarmış tavuk, karalahana, mısır ekmeği." },
+      { e: "🍜", ll: [-95.55, 29.7], n: "Vietnam mutfağı · Houston", a: "bob", s: "fx:ding", d: "Pho çorbası ve Vietnam usulü Cajun kerevit." },
+      { e: "🥙", ll: [-74.17, 40.92], n: "Türk ve Arap mutfağı · Paterson, NJ", a: "bob", s: "fx:ding", d: "“Küçük İstanbul”: Türk fırınları, kasapları, lokantaları." },
+      { e: "🧆", ll: [-83.18, 42.32], n: "Arap Amerikalılar · Dearborn", a: "bob", d: "ABD'nin en büyük Arap kökenli topluluğu." },
+      { e: "🥟", ll: [-87.7, 41.93], n: "Polonya mutfağı · Chicago", a: "bob", d: "ABD'nin en büyük Polonyalı topluluklarından biri: pierogi ve kiełbasa her yerde." },
+      { e: "🍖", ll: [-118.3, 34.06], n: "Kore barbeküsü · LA", a: "bob", s: "fx:ding", d: "Koreatown'da masada ızgara." },
+      { e: "🫓", ll: [-77.03, 38.92], n: "Etiyopya mutfağı · Washington", a: "bob", d: "Afrika dışındaki en büyük Etiyopyalı topluluklardan biri." },
+    ],
+    body: [
+      "Amerikan mutfağının yarısı aslında göçmen mutfağı. Ama yemekler okyanusu geçince değişti: Bir İtalyan'ın tanımayacağı İtalyan, bir Çinli'nin şaşıracağı Çin yemekleri ortaya çıktı. Amerikalılar bu yemekleri kendi mutfakları kadar sahiplenir.",
+      "Haritadaki simgelere dokun: Her lezzetin ülkedeki “başkentini” gör.",
+    ],
+    cards: [
+      { t: "Meksika ve Tex-Mex", d: "Taco, burrito, nachos, guacamole. Amerikalılar haftada birkaç kez Meksika yemeği yer. “Taco Tuesday” (Taco Salısı) bir gelenek.", img: "tacos" },
+      { t: "Çin-Amerikan", d: "Tatlı ekşi soslu General Tso tavuğu, karton kutuda paket servis ve fal kurabiyesi. Çin'de bulamazsın!", img: "general_tso" },
+      { t: "İtalyan-Amerikan", d: "Köfteli spagetti, “chicken parm”, New York ve Chicago pizzası. 1900'lerin başındaki büyük İtalyan göçünün mirası." },
+      { t: "Yahudi deli", d: "Pastırmadan türeyen pastrami, çavdar ekmeği, turşu ve bagel. New York'un en sevilen klasiklerinden.", img: "pastrami" },
+      { t: "Soul food", d: "Köle mutfağından doğan Güney yemekleri. Pazar kilise çıkışı aile sofralarının yemeği.", img: "soul_food" },
+      { t: "Vietnam", d: "Pho çorbası ve bánh mì sandviçi 1975'ten sonra gelen Vietnamlılarla yayıldı. Artık her şehirde var.", img: "pho" },
+      { t: "Kore barbeküsü", d: "Masanın ortasındaki ızgarada et pişirip yanında onlarca küçük meze (banchan).", img: "korean_bbq" },
+      { t: "Halal arabaları", d: "New York'ta sokak köşelerindeki “halal cart”lar pilav üstü tavuk ya da kuzu satar, üstüne beyaz ve acı sos. Türklere çok tanıdık gelecek bir lezzet." },
+      { t: "Etiyopya", d: "Ekşi mayalı, sünger gibi injera ekmeğiyle elle yenen yahniler. Washington'da çok popüler.", img: "ethiopian" },
+    ],
+    culture: { t: "Türk mutfağı nerede?", d: [
+      "New Jersey'deki <b>Paterson</b> şehrinde Main Street çevresine “Küçük İstanbul” denir: Türk fırınları, kasapları ve lokantaları yan yana. New York'ta Brooklyn ve Manhattan'da da pek çok Türk lokantası var. Büyük şehirlerde Türk ya da Orta Doğu marketlerinde beyaz peynir, sucuk ve Türk kahvesi bulabilirsin.",
+      "Amerika'da “gyro” denen şey Yunan usulü bir döner. Lahmacuna ise bazen “Turkish pizza” (Türk pizzası) denir.",
+    ] },
+    tip: "Restoran seçerken “authentic” (otantik) kelimesi çok kullanılır. Yerel halka “Where do you go for good tacos/pho?” diye sormak hem sohbet açar hem de en iyi yeri bulmanı sağlar.",
+  },
+  {
+    id: "yemek-saatleri", music: "km_breaktime", part: "Bölüm 4 · Günlük Hayat", title: "Ne zaman, nerede yenir? Bahşiş verilir mi?",
     tocTitle: "Yemek saatleri, 7/24 ve bahşiş",
     lead: "Akşam yemeği erken, bazı yerler hiç kapanmaz, bahşiş ise nasıl servis aldığına bağlı.",
     camera: { center: [-97, 39], zoom: 3.6 },
@@ -74,7 +115,7 @@ window.PAGES.push(
     ] }],
   },
   {
-    id: "alkol", part: "Bölüm 4 · Günlük Hayat", title: "Alkol satın almak",
+    id: "alkol", music: "km_late_night_radio", part: "Bölüm 4 · Günlük Hayat", title: "Alkol satın almak",
     lead: "Her eyaletin kendi kuralı var, ama bazı şeyler her yerde aynı.",
     camera: { center: [-97, 39], zoom: 3.6 },
     image: "liquor_store",
@@ -88,7 +129,7 @@ window.PAGES.push(
     ],
   },
   {
-    id: "saglik", part: "Bölüm 4 · Günlük Hayat", title: "Sağlık: sigortasız hasta olma!",
+    id: "saglik", music: "km_sovereign_quarter", part: "Bölüm 4 · Günlük Hayat", title: "Sağlık: sigortasız hasta olma!",
     lead: "Amerika'da doktora gitmek seni batırabilir. Yolculuktan önce mutlaka sağlık sigortası yaptır.",
     camera: { center: [-97, 39], zoom: 3.6 },
     image: "urgent_care",
@@ -107,7 +148,7 @@ window.PAGES.push(
     tip: "Amerikalılar da sağlık giderlerinden korkar: İş seçerken maaş kadar “iyi sigorta” verip vermediğine bakarlar. Sağlık masrafı, ülkede kişisel iflasların en yaygın sebeplerinden biri.",
   },
   {
-    id: "pratik", part: "Bölüm 4 · Günlük Hayat", title: "Priz, beden, numara",
+    id: "pratik", music: "km_rollin_at_5", part: "Bölüm 4 · Günlük Hayat", title: "Priz, beden, numara",
     lead: "Bavulu hazırlamadan önce bilinmesi gereken pratik farklar.",
     camera: { center: [-97, 39], zoom: 3.6 },
     image: "plug",
@@ -119,7 +160,7 @@ window.PAGES.push(
     widgets: [{ type: "sizes" }, { type: "converter" }],
   },
   {
-    id: "sehir-ulasim", part: "Bölüm 4 · Günlük Hayat", title: "Şehir içinde ulaşım",
+    id: "sehir-ulasim", music: "km_covert_affair", part: "Bölüm 4 · Günlük Hayat", title: "Şehir içinde ulaşım",
     lead: "Her şehirde metro yok. Bazı şehirlerde arabasız kalmak, ayaksız kalmak demek.",
     camera: { center: [-97, 38], zoom: 3.5 },
     pinsFrom: "transit",
@@ -131,7 +172,7 @@ window.PAGES.push(
     tip: "Türk ehliyeti turist olarak birçok eyalette kısa süre geçerli, ama yanına Uluslararası Sürücü Belgesi almak kiralama ve polis kontrolünde işini çok kolaylaştırır.",
   },
   {
-    id: "barda", part: "Bölüm 4 · Günlük Hayat", title: "Bar tavsiyeleri",
+    id: "barda", music: "km_night_on_the_docks_sax", part: "Bölüm 4 · Günlük Hayat", title: "Bar tavsiyeleri",
     lead: "Amerikan bar kültürünün yazılı olmayan kuralları.",
     camera: US_VIEW, image: "bar",
     cards: [
@@ -146,7 +187,7 @@ window.PAGES.push(
     tip: "Arkadaş grubunda içkileri sırayla ısmarlamak yaygın: “This round's on me” (Bu tur benden). Sıra sana geldiğinde unutma!",
   },
   {
-    id: "alisveris", part: "Bölüm 4 · Günlük Hayat", title: "Alışveriş ve garaj satışları",
+    id: "alisveris", music: "km_local_forecast_elevator", part: "Bölüm 4 · Günlük Hayat", title: "Alışveriş ve garaj satışları",
     lead: "Kuponlar, iadeler, dev marketler ve evin önündeki bit pazarı.",
     camera: US_VIEW, image: "mall",
     cards: [
@@ -165,10 +206,11 @@ window.PAGES.push(
     },
   },
   {
-    id: "sosyal", part: "Bölüm 4 · Günlük Hayat", title: "Sohbet ve görgü",
+    id: "sosyal", music: "km_wholesome", part: "Bölüm 4 · Günlük Hayat", title: "Sohbet ve görgü",
     lead: "Küçük sohbetler, kişisel alan ve dakiklik.",
     camera: US_VIEW,
     widgets: [{ type: "flips", items: [
+      { title: "Gülümseyen yabancılar", tr: "Tanımadığın biri sana gülümseyip selam verirse “Tanışıyor muyuz? Bir şey mi istiyor?” diye düşünürsün.", us: "Yolda, asansörde, yürüyüş parkurunda göz göze geldiğin yabancı gülümser, başını hafifçe sallar ya da “Hi!”, “How's it going?” der. Bunun bir anlamı yok, sadece nezaket. Sen de gülümseyip başını sallaman yeterli. Surat asmak soğuk algılanır." },
       { title: "“How are you?”", tr: "“Nasılsın?” diye sorana gerçekten nasıl olduğunu anlatırsın.", us: "Bu bir selamlaşma, gerçek bir soru değil. Doğru cevap: “Good, how are you?” Kasiyere derdini anlatma!" },
       { title: "Küçük sohbet", tr: "Yeni tanıştığın birine maaşını, evli olup olmadığını, kaç yaşında olduğunu sorabilirsin.", us: "Small talk konuları: hava, spor, hafta sonu, diziler. Maaş, yaş, kilo, din ve siyaset ilk tanışmada sorulmaz." },
       { title: "Selamlaşma", tr: "Yanaktan öpmek, sarılmak yaygın.", us: "İlk tanışmada sıkı bir el sıkışma ve göz teması. Sarılmak (hug) yakın arkadaşlarla. Yanaktan öpmek yok." },
@@ -181,10 +223,11 @@ window.PAGES.push(
     tip: "Amerikalılar çok teşekkür eder ve özür diler. Kapıyı tutana “Thanks!”, birine hafifçe çarpınca “Sorry!”, birinin önünden geçerken “Excuse me.” Tanımadığın biri ayakkabına iltifat ederse (“I like your shoes!”) bu tamamen samimi bir jesttir.",
   },
   {
-    id: "ulasim", part: "Bölüm 4 · Günlük Hayat", title: "Yolda ve acil durumlarda",
+    id: "ulasim", music: "km_americana", part: "Bölüm 4 · Günlük Hayat", title: "Yolda ve acil durumlarda",
     lead: "Trafik kuralları, polis ve 911.",
     camera: US_VIEW, image: "school_bus",
     cards: [
+      { t: "Gece güvenliği", d: "Büyük şehirlerde parklar ve bazı şehir merkezleri gece hızla tenhalaşır. Ünlü parklarda bile karanlıktan sonra kuytu yollara girme. Işıklı ve kalabalık caddelerden yürü, geç saatte Uber/Lyft kullan. Otel resepsiyonuna “Is it safe to walk there at night?” diye sormak çok normal." },
       { t: "Şehirler arası", d: "Uzun mesafede uçak, Kuzeydoğu'da Amtrak treni, bütçe için Greyhound ve FlixBus otobüsleri, Batı'da araba. Yolculuğumuzda her durakta gerçekte en çok tercih edileni kullandık.", img: "acela" },
       { t: "Kırmızıda sağa dönüş", d: "Aksini söyleyen tabela yoksa, tam durduktan sonra kırmızı ışıkta sağa dönebilirsin. New York şehri hariç!" },
       { t: "4 yönlü dur", d: "Kavşağın dört köşesinde de STOP varsa, ilk duran ilk geçer. Aynı anda durduysanız sağdaki önce geçer." },
@@ -195,7 +238,7 @@ window.PAGES.push(
     ],
   },
   {
-    id: "isin-dogrusu", part: "Bölüm 4 · Günlük Hayat", title: "İşin doğrusu",
+    id: "isin-dogrusu", music: "km_investigations", part: "Bölüm 4 · Günlük Hayat", title: "İşin doğrusu",
     lead: "Filmlerden öğrendiğimiz Amerika ile gerçeği karşılaştıralım.",
     camera: US_VIEW,
     widgets: [{ type: "flips", items: [
@@ -216,26 +259,52 @@ window.PAGES.push(
 
   // ---------------- Önemli günler ----------------
   {
-    id: "spor-muzik", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Spor, müzik ve sinema",
-    lead: "Amerikalılarla sohbet açmanın en kolay yolu: dün akşamki maç.",
+    id: "spor", music: "m_ballgame", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Amerika'da spor",
+    lead: "Bir Amerikalıyı tanımak istiyorsan önce hangi takımı tuttuğunu sor.",
+    camera: { center: [-97, 39], zoom: 3.6 },
+    image: "super_bowl",
+    critters: [
+      { e: "🏈", ll: [-96.8, 32.75], n: "Dallas Cowboys", a: "bob", s: "fx:whistle", d: "“Amerika'nın takımı”: dünyanın en değerli spor kulübü." },
+      { e: "⚾", ll: [-73.93, 40.83], n: "New York Yankees", a: "bob", s: "fx:shot", d: "27 World Series şampiyonluğu." },
+      { e: "🏀", ll: [-118.27, 34.04], n: "Los Angeles Lakers", a: "bob", s: "fx:buzz", d: "Magic Johnson, Kobe Bryant, LeBron James…" },
+      { e: "🏒", ll: [-83.05, 42.33], n: "Detroit Red Wings", a: "walk", s: "fx:shot", d: "Buz hokeyi soğuk kuzeyde bir tutku." },
+      { e: "🏎️", ll: [-86.24, 39.79], n: "Indianapolis 500", a: "walk", s: "fx:engine", d: "Dünyanın en büyük tek günlük spor etkinliklerinden biri." },
+      { e: "🏁", ll: [-81.07, 29.19], n: "Daytona · NASCAR", a: "walk", s: "fx:engine", d: "Güney'in en sevdiği spor: oval pistte stok araba yarışları." },
+      { e: "🐎", ll: [-85.77, 38.2], n: "Kentucky Derby", a: "walk", s: "fx:gallop", d: "1875'ten beri her mayısın ilk cumartesisi." },
+      { e: "🤠", ll: [-104.82, 41.14], n: "Rodeo · Cheyenne", a: "walk", s: "fx:gallop", d: "Vahşi at ve boğa binme yarışmaları. Batı'nın sporu." },
+    ],
+    widgets: [{ type: "sports" }],
+    body: [
+      "Amerika'da dört büyük lig var: Amerikan futbolu (NFL), beyzbol (MLB), basketbol (NBA) ve buz hokeyi (NHL). Takımlar şirket gibi çalışır, şehir değiştirebilir ve küme düşme yoktur. En kötü takımlar ertesi yıl yeni genç oyuncuları ilk seçme şansını kazanır (draft).",
+      "Şubat'taki <b>Super Bowl</b> pazarı resmî olmayan bir bayram gibidir: Evlerde partiler verilir, kanat ve cips yenir. Devre arası konseri ve milyon dolarlık reklamlar maç kadar izlenir.",
+      "Üniversite sporları da profesyonel ligler kadar büyük. Bazı üniversite stadyumları 100 bin kişilik! Küçük kasabalarda cuma akşamları lise futbol maçı bütün kasabanın buluşma yeridir.",
+    ],
+    cards: [
+      { t: "Amerikan futbolu", d: "Topun eliyle taşındığı, çok taktiksel bir oyun. Maçlar duraklamalarla 3 saat sürer. Pazar günleri ve Şükran Günü maçları kutsal.", img: "football" },
+      { t: "Beyzbol", d: "“America's pastime”: yaz boyunca neredeyse her gün maç var. 7. devre arasında bütün stadyum “Take Me Out to the Ball Game” şarkısını söyler (şu an çalan, 1908 kaydı).", img: "baseball" },
+      { t: "Basketbol", d: "Basketbol 1891'de Massachusetts'te icat edildi. Mart'taki üniversite turnuvası “March Madness” sırasında ofislerde herkes tahmin tablosu doldurur.", img: "march_madness" },
+      { t: "Buz hokeyi", d: "Kuzey eyaletlerinde ve Kanada sınırında bir tutku. Hızlı, sert ve çok heyecanlı.", img: "hockey" },
+      { t: "Soccer", d: "Futbol yükselişte: 2026 Dünya Kupası ABD, Kanada ve Meksika'da oynandı. Messi'nin Inter Miami'ye gelmesi ilgiyi patlattı. Kadın futbolunda ise ABD dünyanın en başarılı ülkesi.", img: "mls" },
+      { t: "NASCAR ve rodeo", d: "Güney'de NASCAR yarışları, Batı'da rodeo. Büyük şehirlerin dışındaki Amerika'yı anlamak için ikisi de iyi bir pencere.", img: "nascar" },
+    ],
+    tip: "Maça gidersen ulusal marş öncesi herkes ayağa kalkar, şapkasını çıkarır ve sağ elini kalbine koyar. Sen de ayağa kalkman yeterli. Stadyumda yiyecek pahalıdır ama hot dog ve bira deneyimin parçası.",
+  },
+  {
+    id: "spor-muzik", music: "km_movement_proposition", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Müzik ve sinema",
+    lead: "Caz, blues, country, rock'n'roll, hip-hop… ve Hollywood.",
     camera: { center: [-97, 39], zoom: 3.6 },
     pins: [{ n: "🎷 Caz · New Orleans", ll: [-90.07, 29.95] }, { n: "🎸 Blues · Memphis", ll: [-90.05, 35.15] }, { n: "🤠 Country · Nashville", ll: [-86.78, 36.16] }, { n: "🎤 Hip-hop · Bronx", ll: [-73.86, 40.85] }, { n: "🎬 Hollywood", ll: [-118.33, 34.1] }, { n: "🎭 Broadway", ll: [-73.99, 40.76] }, { n: "🎶 Motown · Detroit", ll: [-83.05, 42.33] }],
     cards: [
-      { t: "Amerikan futbolu (NFL)", d: "Ülkenin bir numaralı sporu. Pazar günleri ve Şükran Günü maçları kutsal. Şubat'taki Super Bowl yılın en çok izlenen yayını.", img: "football" },
-      { t: "Beyzbol (MLB)", d: "“America's pastime”: yazın tembel öğleden sonraları, hot dog ve stadyumda şarkılar. Final serisi Ekim'deki World Series.", img: "baseball" },
-      { t: "Basketbol (NBA)", d: "Dünyaya yayılan Amerikan sporu. Mart'taki üniversite turnuvası “March Madness” bütün ülkeyi kilitler.", img: "basketball" },
-      { t: "Üniversite sporları", d: "Bazı üniversite futbol stadyumları 100 bin kişilik! Maç öncesi otoparkta arabanın bagajını açıp barbekü yapmaya “tailgating” denir." },
-      { t: "Soccer", d: "Bizim futbola orada “soccer” denir. 2026 Dünya Kupası'na ABD, Kanada ve Meksika ev sahipliği yaptı ve ilgi her yıl artıyor." },
       { t: "Müzik", d: "Caz, blues, country, rock'n'roll ve hip-hop bu topraklarda doğdu. Nashville'deki Grand Ole Opry 1925'ten beri country müziğin kalbi.", img: "opry" },
       { t: "Broadway ve Hollywood", d: "New York'ta Broadway müzikalleri, Los Angeles'ta film stüdyoları. Amerikan kültürü dünyaya en çok bu ikisiyle yayıldı.", img: "broadway" },
     ],
-    tip: "Bir Amerikalıya hangi takımı tuttuğunu sormak, memleketini sormanın dolaylı yolu. Takımlar genelde şehirle özdeştir: Boston Red Sox, Dallas Cowboys, Chicago Bulls…",
+    tip: "Amerika'da en çok dinlenen tür artık hip-hop. Ama bir taksiye ya da bara girdiğinde country müzik çalıyorsa Güney'e ya da kırsala yaklaştın demektir.",
   },
   {
-    id: "takvim", music: "sousa", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Bir Amerikan yılı",
+    id: "takvim", music: "m_sousa2", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Bir Amerikan yılı",
+    video: {"k": "v_fireworks", "c": "4 Temmuz havai fişekleri"},
     lead: "Bir güne dokun: Amerikalılar o gün ne yapar?",
     camera: US_VIEW,
-    scene: "fireworks",
     widgets: [{ type: "calendar" }],
     body: ["ABD'de 11 federal resmî tatil var ve bunların hiçbiri bizim takvimimizde yok. Bizim bayramlarımız da (Ramazan ve Kurban Bayramı, 23 Nisan, 29 Ekim) orada tatil değil. Ama tersine, 1 Mayıs İşçi Bayramı ABD'de kutlanmaz: Onların işçi bayramı Eylül'de.", "Pazartesiye denk gelen resmî tatiller uzun hafta sonu (long weekend) demektir: yollar dolar, mağazalarda indirim olur."],
   },
@@ -264,7 +333,7 @@ window.PAGES.push(
     tip: "Bir Amerikalı seni Şükran yemeğine davet ederse bu büyük bir jesttir. Eli boş gitme: bir tatlı ya da içecek götür.",
   },
   {
-    id: "noel", music: "jingle", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Christmas ve yılbaşı",
+    id: "noel", music: "m_jingle", part: "Bölüm 5 · Kültür ve Bayramlar", title: "Christmas ve yılbaşı",
     lead: "Şükran Günü biter bitmez ışıklar yanar, şarkılar başlar.",
     camera: { center: [-73.9787, 40.7587], zoom: 15.5, pitch: 55 },
     image: "rockefeller_tree",
@@ -290,20 +359,20 @@ window.PAGES.push(
 
   // ---------------- Final ----------------
   {
-    id: "pasaport", part: "Final", title: "Pasaportun",
+    id: "pasaport", music: "america", part: "Final", title: "Pasaportun",
     lead: "Atlantik'ten Pasifik'e bütün yolculuğun tek sayfada.",
-    flight: { from: [-122.42, 37.77], to: [28.75, 41.26], label: "San Francisco → İstanbul", hours: 13, tz: "🕐 İstanbul, San Francisco'dan 11 saat ileride (yazın 10). Saatini ileri al, hoş geldin!", duration: 5000, maxZoom: 2.5 },
+    flight: { from: [-122.33, 47.61], to: [28.75, 41.26], label: "Seattle → İstanbul", hours: 11, tz: "🕐 İstanbul, Seattle'dan 11 saat ileride (yazın 10). Saatini ileri al, hoş geldin!", duration: 5000, maxZoom: 2.5 },
     trail: false,
     camera: { center: [-50, 42], zoom: 1.6 },
     widgets: [{ type: "passport" }],
     body: [
-      "Dokuz durak, iki yüzyılı aşan tarih, onlarca şehir. Artık bir Amerikalının “Thanksgiving”den, “Mile High City”den ya da “y'all”dan bahsettiğinde ne demek istediğini biliyorsun.",
+      "On durak, iki yüzyılı aşan tarih, onlarca şehir. Artık bir Amerikalının “Thanksgiving”den, “Mile High City”den ya da “y'all”dan bahsettiğinde ne demek istediğini biliyorsun.",
       "Eksik damgan varsa yukarıdaki ☰ menüsünden ilgili bölüme dönüp quizi çözebilirsin. Haritadaki kesikli kırmızı çizgi bütün rotanı gösteriyor.",
     ],
     outro: "Bu site kâr amacı gütmeyen bir öğrenme projesidir. Bilgiler genel amaçlıdır. Seyahat ve resmî konularda güncel resmî kaynakları kontrol et.",
   },
   {
-    id: "kaynaklar", part: "Final", title: "Kaynaklar ve görseller",
+    id: "kaynaklar", music: null, part: "Final", title: "Kaynaklar ve görseller",
     camera: { center: [-98, 39], zoom: 3 },
     body: [
       "Veriler: ABD Nüfus Sayımı Bürosu (2020), Pew Research Center (Religious Landscape Study 2023-24), NOAA iklim normalleri (1991-2020, yuvarlanmış), ABD Milli Parklar Servisi (nps.gov).",

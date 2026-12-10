@@ -10,12 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=r4d">
 </head>
 <body>
 <div id="map"></div>
 <div id="map-caption" hidden></div>
 <div id="trip-hud" hidden></div>
+<div id="bird-bar" hidden>🦅 Kuşbakışı: <b></b><button id="bird-spin" title="Dönmeyi başlat/durdur">⟳</button><button id="bird-exit">✕ Çık</button></div>
 
 <header id="topbar">
   <button id="toc-btn" class="icon-btn" aria-label="İçindekiler">☰</button>
@@ -31,9 +32,9 @@
 </main>
 
 <nav id="pager">
-  <button id="prev-btn">← Geri</button>
+  <button id="prev-btn"></button>
   <span id="page-num"></span>
-  <button id="next-btn" class="primary">İleri →</button>
+  <button id="next-btn" class="primary"></button>
 </nav>
 
 <aside id="toc" hidden>
@@ -52,21 +53,22 @@
 <div id="toast" hidden></div>
 
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="js/config.js"></script>
-<script src="data/states.js"></script>
-<script src="data/routes.js"></script>
-<script src="data/images.js"></script>
-<script src="data/audio.js"></script>
-<script src="data/pages-0-basics.js"></script>
-<script src="data/pages-1-history.js"></script>
-<script src="data/pages-2-east.js"></script>
-<script src="data/pages-3-west.js"></script>
-<script src="data/pages-4-culture.js"></script>
-<script src="js/audio.js"></script>
-<script src="js/mapctl.js"></script>
-<script src="js/scenes.js"></script>
-<script src="js/widgets.js"></script>
-<script src="js/google.js"></script>
-<script src="js/app.js"></script>
+<script src="js/config.js?v=r4d"></script>
+<script src="data/states.js?v=r4d"></script>
+<script src="data/routes.js?v=r4d"></script>
+<script src="data/images.js?v=r4d"></script>
+<script src="data/audio.js?v=r4d"></script>
+<script src="data/media.js?v=r4d"></script>
+<script src="data/pages-0-basics.js?v=r4d"></script>
+<script src="data/pages-1-history.js?v=r4d"></script>
+<script src="data/pages-2-east.js?v=r4d"></script>
+<script src="data/pages-3-west.js?v=r4d"></script>
+<script src="data/pages-4-culture.js?v=r4d"></script>
+<script src="js/audio.js?v=r4d"></script>
+<script src="js/mapctl.js?v=r4d"></script>
+<script src="js/scenes.js?v=r4d"></script>
+<script src="js/widgets.js?v=r4d"></script>
+<script src="js/google.js?v=r4d"></script>
+<script src="js/app.js?v=r4d"></script>
 </body>
 </html>

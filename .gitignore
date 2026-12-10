@@ -1,3 +1,6 @@
 tools/fetch_log.txt
 .playwright-mcp/
 __pycache__/
+audio/*.tmp
+audio/_*
+tools/*log*.txt

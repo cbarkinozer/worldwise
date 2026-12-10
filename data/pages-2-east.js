@@ -2,11 +2,21 @@
 window.PAGES.push(
   // ---------------- New York ----------------
   {
-    id: "nyc", part: "Durak 1 · New York", title: "New York: Hiç uyumayan şehir",
+    id: "nyc", music: "rhapsody", part: "Durak 1 · New York", title: "New York: Hiç uyumayan şehir",
+    city: {"name": "New York", "pop": "8,8 mn", "metro": "20 mn", "state": "New York", "tz": "7-8 sa", "eth": [31, 28, 20, 16], "ethNote": "Nüfusun yaklaşık %36'sı yurt dışında doğmuş. 200'den fazla dil konuşuluyor. Queens dünyanın en çok dil konuşulan yerlerinden biri.", "rel": "Katolikler en büyük grup (İrlandalı, İtalyan, Porto Rikolu ve Dominikli kökenliler). İsrail dışındaki en büyük Yahudi topluluğu burada, yaklaşık 1 milyon kişi. Yüzlerce cami, Hindu ve Budist tapınağı da var.", "sports": ["⚾ New York Yankees ve New York Mets (MLB): Şehir ikiye bölünmüştür", "🏀 New York Knicks ve Brooklyn Nets (NBA)", "🏈 New York Giants ve New York Jets (NFL): ikisi de New Jersey'de oynar", "🏒 New York Rangers ve New York Islanders (NHL)", "🎾 Her ağustos-eylül ABD Açık tenis turnuvası Queens'te"], "food": "Dilim pizza, bagel, pastrami sandviçi, halal arabaları, Chinatown'da dim sum, Queens'te Kolombiya'dan Tibet'e her mutfak. Astoria'da Yunan, Brooklyn'de Türk ve Rus lokantaları.", "imgs": {"eth": ["chinatown_nyc", "Manhattan'daki Çin Mahallesi"], "rel": ["st_patrick_cathedral", "Beşinci Cadde'deki St. Patrick Katedrali"], "spor": ["yankee_stadium", "Bronx'taki Yankee Stadyumu"], "food": ["ny_pizza", "Katlanarak yenen New York dilimi"]}},
+    yt: {"id": "PxMnGjWCX4s", "t": "Kışın Times Square ve Bryant Park'ta yürüyüş"},
+    night: "Central Park ve büyük parklar gece 1'de kapanır. Karanlıktan sonra parkın kuytu, ağaçlık yollarına girme. Gece geç saatte metroda boş vagona değil, kalabalık vagona bin.",
+    spots: [
+      {"n": "Grand Central Terminali", "lat": 40.7527, "lng": -73.9772, "heading": 200, "range": 600, "tilt": 60},
+      {"n": "Rockefeller Center", "lat": 40.7587, "lng": -73.9787, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "High Line parkı", "lat": 40.748, "lng": -74.0048, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Wall Street", "lat": 40.7064, "lng": -74.0094, "heading": 270, "range": 600, "tilt": 60},
+      {"n": "DUMBO (Brooklyn)", "lat": 40.7033, "lng": -73.9894, "heading": 330, "range": 600, "tilt": 60},
+      {"n": "Coney Island", "lat": 40.5755, "lng": -73.9707, "heading": 180, "range": 600, "tilt": 60},
+    ],
     lead: "Yolculuğumuz indiğimiz yerden başlıyor. Beş ilçe, yaklaşık 8,5 milyon insan ve yüzlerce dil.",
     camera: { center: [-73.985, 40.735], zoom: 11.3, pitch: 45, bearing: 29 },
     states: { mode: "region", region: "ny" },
-    scene: "skyline",
     facts: [["5", "ilçe (borough)"], ["~8,5 mn", "nüfus"], ["7/24", "çalışan metro"]],
     body: [
       "New York beş ilçeden oluşur: <b>Manhattan</b>, <b>Brooklyn</b>, <b>Queens</b>, <b>Bronx</b> ve <b>Staten Island</b>. Çoğu turistin “New York” dediği yer aslında Manhattan.",
@@ -16,11 +26,15 @@ window.PAGES.push(
     image: "nyc",
   },
   {
-    id: "manhattan", part: "Durak 1 · New York", title: "Manhattan'da bir gün",
+    id: "manhattan", music: "km_bass_walker", part: "Durak 1 · New York", title: "Manhattan'da bir gün",
+    yt: {"id": "jlP7zZIp-RU", "t": "42. Cadde boyunca sonbahar yürüyüşü"},
     lead: "Mavi işaretlere ya da “3D gör” düğmelerine dokun: şehrin içinde gezin.",
     camera: { center: [-73.98, 40.755], zoom: 12.6, pitch: 55, bearing: 29 },
     states: { mode: "region", region: "ny" },
     spots: [
+      {"n": "Fifth Avenue", "lat": 40.7625, "lng": -73.974, "heading": 200, "range": 600, "tilt": 60},
+      {"n": "Chinatown", "lat": 40.7158, "lng": -73.997, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Washington Square Parkı", "lat": 40.7308, "lng": -73.9973, "heading": 0, "range": 600, "tilt": 60},
       { n: "Times Square", lat: 40.758, lng: -73.9855, heading: 200, range: 400, tilt: 65 },
       { n: "Empire State Binası", lat: 40.7484, lng: -73.9857, alt: 200, heading: 30, range: 900, tilt: 60 },
       { n: "Central Park", lat: 40.774, lng: -73.9708, heading: 20, range: 1500, tilt: 55, svLat: 40.7739, svLng: -73.9713 },
@@ -39,7 +53,13 @@ window.PAGES.push(
     tip: "Staten Island vapuru tamamen ücretsizdir ve Özgürlük Heykeli'nin önünden geçer. Bütçe dostu en güzel manzaralardan biri.",
   },
   {
-    id: "nyc-yasam", part: "Durak 1 · New York", title: "New York usulü yaşamak",
+    id: "nyc-yasam", music: "km_jazz_brunch", part: "Durak 1 · New York", title: "New York usulü yaşamak",
+    yt: {"id": "csMnb-8BoE8", "t": "Times Square ve Midtown'da bir yürüyüş"},
+    spots: [
+      {"n": "Katz's Delicatessen", "lat": 40.7223, "lng": -73.9874, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Union Square pazarı", "lat": 40.7359, "lng": -73.9906, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Flushing (Queens)", "lat": 40.759, "lng": -73.8303, "heading": 0, "range": 600, "tilt": 60},
+    ],
     lead: "Bir dilim pizza, bir simit değil “bagel” ve bir metro kartı.",
     camera: { center: [-73.99, 40.72], zoom: 12, pitch: 50, bearing: 29 },
     states: { mode: "region", region: "ny" },
@@ -55,7 +75,9 @@ window.PAGES.push(
     },
   },
   {
-    id: "niagara", part: "Durak 1 · New York", title: "Bonus: Niagara Şelalesi",
+    id: "niagara", music: "km_wallpaper", part: "Durak 1 · New York", title: "Bonus: Niagara Şelalesi",
+    yt: {"id": "zG9IFjj5UPI", "t": "Maid of the Mist'ten Goat Island'a yürüyüş"},
+    video: {"k": "v_niagara", "c": "Niagara Şelalesi, aşağıdan"},
     lead: "New York sadece şehir değil, bir eyalet de. Kuzeybatı ucunda Kanada sınırında dev şelaleler var.",
     camera: { center: [-79.074, 43.08], zoom: 14, pitch: 55, bearing: 200 },
     states: { mode: "region", region: "ny" },
@@ -74,13 +96,19 @@ window.PAGES.push(
 
   // ---------------- New England ----------------
   {
-    id: "boston", part: "Durak 2 · New England", title: "Boston: Devrimin beşiği",
+    id: "boston", music: "km_backbay_lounge", part: "Durak 2 · New England", title: "Boston: Devrimin beşiği",
+    city: {"name": "Boston", "pop": "675 bin", "metro": "4,9 mn", "state": "Massachusetts", "tz": "7-8 sa", "eth": [45, 20, 19, 11], "ethNote": "Uzun süre İrlandalıların şehri olarak bilindi. Bugün üniversiteler sayesinde dünyanın her yerinden öğrenci var.", "rel": "Tarihsel olarak çok Katolik (İrlandalı ve İtalyan göçü). Püritenlerin kurduğu şehir bugün ülkenin en az dindar bölgelerinden biri.", "sports": ["⚾ Boston Red Sox (MLB): Fenway Park 1912'den beri", "🏀 Boston Celtics (NBA): en çok şampiyonluk", "🏈 New England Patriots (NFL)", "🏒 Boston Bruins (NHL)", "🏃 Boston Maratonu: 1897'den beri, dünyanın en eski yıllık maratonu"], "food": "Clam chowder (istiridye çorbası), lobster roll, North End'de İtalyan cannoli'si ve İrlanda barları. Dunkin' kahvesi bu bölgenin resmî içeceği gibi.", "imgs": {"eth": ["north_end", "North End: Boston'un İtalyan mahallesi"], "rel": ["trinity_boston", "Copley Meydanı'ndaki Trinity Kilisesi"], "spor": ["fenway", "1912'den beri Fenway Park"], "food": ["chowder", "Clam chowder"]}},
+    yt: {"id": "KuZ6nJSkVaI", "t": "Özgürlük Yolu: Quincy Market'ten Boston Common'a"},
+    night: "Boston Common gündüz harika ama gece tenhalaşır. Geç saatte parkın içinden kestirme yapma, ışıklı caddelerden dolaş.",
     lead: "Amerika'nın en eski şehirlerinden biri. Tuğla sokaklar, üniversiteler ve tarih.",
     flight: { from: [-73.99, 40.73], to: [-71.06, 42.36], label: "New York → Boston", hours: 4, mode: "train", route: "nyc-boston", time: "~4 saat (Acela ile ~3,5)", why: "Kuzeydoğu'da büyük şehirler birbirine yakın. Amtrak trenleri şehir merkezinden şehir merkezine gider. Havalimanı kuyruğu ya da trafik derdi yok." },
     camera: { center: [-71.07, 42.357], zoom: 13, pitch: 50, bearing: -20 },
     states: { mode: "region", region: "newengland" },
     image: "boston",
     spots: [
+      {"n": "Quincy Market", "lat": 42.36, "lng": -71.0546, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Acorn Street (Beacon Hill)", "lat": 42.3576, "lng": -71.07, "heading": 250, "range": 600, "tilt": 60},
+      {"n": "North End", "lat": 42.3647, "lng": -71.0542, "heading": 0, "range": 600, "tilt": 60},
       { n: "Özgürlük Yolu (Boston Common)", lat: 42.3551, lng: -71.0656, heading: 60, range: 800, tilt: 60 },
       { n: "Harvard Yard", lat: 42.3745, lng: -71.1182, heading: 0, range: 600, tilt: 60 },
       { n: "Fenway Park", lat: 42.3467, lng: -71.0972, heading: 45, range: 600, tilt: 60 },
@@ -94,7 +122,14 @@ window.PAGES.push(
     tip: "Bostonlular “r” harfini yutar: “Park the car in Harvard Yard” cümlesi onların ağzında “Pahk the cah in Hahvahd Yahd” olur.",
   },
   {
-    id: "new-england", part: "Durak 2 · New England", title: "Sonbahar, deniz feneri ve akçaağaç",
+    id: "new-england", music: "km_achaidh_cheide", part: "Durak 2 · New England", title: "Sonbahar, deniz feneri ve akçaağaç",
+    critters: [{"e": "🦆", "ll": [-69.7, 45.5], "n": "Maine gölleri", "a": "bob", "s": "s_loon"}, {"e": "🦞", "ll": [-68.9, 44.2], "n": "Istakoz tekneleri", "a": "bob", "d": "Maine ıstakozu dünyaca ünlü."}, {"e": "🍁", "ll": [-72.6, 44.2], "n": "Vermont sonbaharı", "a": "sway", "s": "fx:rustle"}, {"e": "🐋", "ll": [-70.3, 42.3], "n": "Balina turu", "a": "bob", "d": "Cape Cod açıklarında kambur balinalar."}],
+    spots: [
+      {"n": "Newport malikâneleri", "lat": 41.4697, "lng": -71.2994, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Portland Head Feneri", "lat": 43.6231, "lng": -70.2079, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Mystic limanı", "lat": 41.354, "lng": -71.9665, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Salem", "lat": 42.5216, "lng": -70.8952, "heading": 0, "range": 600, "tilt": 60},
+    ],
     lead: "Altı küçük eyalet: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island, Connecticut.",
     camera: { center: [-70.8, 43.6], zoom: 6, pitch: 30 },
     states: { mode: "region", region: "newengland" },
@@ -122,13 +157,18 @@ window.PAGES.push(
 
   // ---------------- Orta Atlantik ----------------
   {
-    id: "philadelphia", part: "Durak 3 · Orta Atlantik", title: "Philadelphia: Kardeşlik şehri",
+    id: "philadelphia", music: "km_funkorama", part: "Durak 3 · Orta Atlantik", title: "Philadelphia: Kardeşlik şehri",
+    city: {"name": "Philadelphia", "pop": "1,6 mn", "metro": "6,2 mn", "state": "Pennsylvania", "tz": "7-8 sa", "eth": [34, 15, 38, 8], "ethNote": "Büyük bir Siyah Amerikalı topluluğu ve güçlü bir İtalyan-Amerikan mirası var. Güneyinde büyük bir Vietnamlı ve Meksikalı topluluk yaşar.", "rel": "Katolikler ve Siyah Protestan kiliseleri en büyük gruplar. Şehri din özgürlüğü için Quaker William Penn kurdu. Quaker'lar barışçı ve sade yaşamlarıyla bilinir.", "sports": ["🏈 Philadelphia Eagles (NFL): taraftarları ülkenin en tutkulu (ve en sert) taraftarları", "⚾ Philadelphia Phillies (MLB)", "🏀 Philadelphia 76ers (NBA)", "🏒 Philadelphia Flyers (NHL)"], "food": "Cheesesteak (ince dilimlenmiş et ve eritilmiş peynirli sandviç), yumuşak pretzel, Italian Market ve Reading Terminal Market'te Amish ürünleri.", "imgs": {"eth": ["italian_market", "Güney Philadelphia'daki İtalyan Pazarı"], "rel": ["christ_church_philly", "Christ Church (1744): Franklin ve Washington buraya gelirdi"], "spor": ["lincoln_financial", "Eagles'ın stadyumu Lincoln Financial Field"], "food": ["cheesesteak", "Philly cheesesteak"]}},
+    yt: {"id": "_t6eBolAOE4", "t": "Bağımsızlık Salonu ve Özgürlük Çanı çevresi"},
+    night: "Center City ve Old City akşam da canlıdır. Kensington gibi bazı mahalleler ise gündüz bile ziyaretçilere uygun değil. Gece ana caddelerde kal.",
     lead: "Adı Yunanca “kardeş sevgisi” demek. Bağımsızlık ve anayasa burada yazıldı.",
     flight: { from: [-71.06, 42.36], to: [-75.165, 39.95], label: "Boston → Philadelphia", hours: 5.5, mode: "train", route: "boston-philly", time: "~5,5 saat", why: "Aynı “Kuzeydoğu Koridoru” hattı. Yolda Providence, New Haven ve New York'tan geçiyoruz. Ülkenin en yoğun tren hattı burası." },
     camera: { center: [-75.158, 39.952], zoom: 14, pitch: 55, bearing: 10 },
     states: { mode: "region", region: "midatlantic" },
     image: "independence_hall",
     spots: [
+      {"n": "Elfreth's Alley", "lat": 39.9526, "lng": -75.1424, "heading": 270, "range": 600, "tilt": 60},
+      {"n": "Reading Terminal Market", "lat": 39.9533, "lng": -75.159, "heading": 0, "range": 600, "tilt": 60},
       { n: "Bağımsızlık Salonu", lat: 39.9489, lng: -75.15, heading: 180, range: 400, tilt: 60 },
       { n: "Özgürlük Çanı", lat: 39.9496, lng: -75.1503, heading: 0, range: 300, tilt: 60 },
       { n: "Rocky merdivenleri", lat: 39.9656, lng: -75.181, heading: 300, range: 500, tilt: 60 },
@@ -141,13 +181,19 @@ window.PAGES.push(
     ],
   },
   {
-    id: "washington-dc", music: "sousa", part: "Durak 3 · Orta Atlantik", title: "Washington, DC: Başkent",
+    id: "washington-dc", music: "hail", part: "Durak 3 · Orta Atlantik", title: "Washington, DC: Başkent",
+    city: {"name": "Washington, DC", "pop": "690 bin", "metro": "6,4 mn", "state": "eyalet değil", "tz": "7-8 sa", "eth": [38, 11, 41, 5], "ethNote": "Uzun süre “Chocolate City” lakabıyla Siyah kültürünün merkezlerinden biri oldu. Büyük bir El Salvadorlu ve Etiyopyalı topluluk var. Diplomatlar sayesinde çok uluslu.", "rel": "Siyah Protestan kiliseleri ve Katolikler en büyük gruplar. Ulusal Katedral ve dünyanın her dininden ibadethaneler var.", "sports": ["🏈 Washington Commanders (NFL)", "⚾ Washington Nationals (MLB)", "🏀 Washington Wizards (NBA)", "🏒 Washington Capitals (NHL)"], "food": "“Half-smoke” sosisi, Ben's Chili Bowl, Etiyopya lokantaları ve El Salvador'un pupusa'sı. Büyükelçilikler sayesinde dünya mutfakları.", "imgs": {"eth": ["march_washington", "1963 Washington Yürüyüşü"], "rel": ["national_cathedral", "Washington Ulusal Katedrali"], "spor": ["nationals_park", "Nationals Park"], "food": ["half_smoke", "DC'nin “half-smoke” sosisi"]}},
+    yt: {"id": "GqOq9LfZb1M", "t": "National Mall: Lincoln Anıtı ve II. Dünya Savaşı Anıtı"},
+    night: "Işıklandırılmış anıtları gece görmek çok güzel, ama aralarındaki geniş ve karanlık çimenlikleri geç saatte tek başına geçme. Gruplar halinde ya da ana yollardan yürü.",
     lead: "Hiçbir eyalete bağlı olmayan, anıtlar ve ücretsiz müzelerle dolu bir şehir.",
     flight: { from: [-75.165, 39.95], to: [-77.03, 38.9], label: "Philadelphia → Washington, DC", hours: 1.75, mode: "train", route: "philly-dc", time: "~1,5-2 saat", why: "Washington'daki Union Station, Kongre Binası'na yürüme mesafesinde. Trenden inip doğrudan şehrin kalbindesin." },
     camera: { center: [-77.025, 38.889], zoom: 13.6, pitch: 55, bearing: 0 },
     states: { mode: "region", region: "midatlantic" },
     image: "capitol",
     spots: [
+      {"n": "Georgetown", "lat": 38.9055, "lng": -77.0632, "heading": 270, "range": 600, "tilt": 60},
+      {"n": "Smithsonian Kalesi", "lat": 38.8888, "lng": -77.026, "heading": 180, "range": 600, "tilt": 60},
+      {"n": "Jefferson Anıtı", "lat": 38.8814, "lng": -77.0365, "heading": 180, "range": 600, "tilt": 60},
       { n: "ABD Kongre Binası", lat: 38.8899, lng: -77.0091, heading: 270, range: 700, tilt: 60 },
       { n: "Beyaz Saray", lat: 38.8977, lng: -77.0365, heading: 180, range: 600, tilt: 60 },
       { n: "Lincoln Anıtı", lat: 38.8893, lng: -77.0502, heading: 90, range: 500, tilt: 60 },
@@ -173,13 +219,19 @@ window.PAGES.push(
 
   // ---------------- Güney ----------------
   {
-    id: "miami", part: "Durak 4 · Güney", title: "Miami: Karayipler'in kapısı",
+    id: "miami", music: "km_wepa", part: "Durak 4 · Güney", title: "Miami: Karayipler'in kapısı",
+    city: {"name": "Miami", "pop": "442 bin", "metro": "6,1 mn", "state": "Florida", "tz": "7-8 sa", "eth": [14, 70, 12, 1], "ethNote": "Nüfusun yarıdan fazlası yurt dışında doğmuş. Kübalılar, Venezuelalılar, Kolombiyalılar, Haitililer… Sokakta en çok İspanyolca duyarsın.", "rel": "Latin Amerika kökenliler sayesinde Katolikler en büyük grup. Miami Beach'te büyük bir Yahudi topluluğu, Haitililer arasında Protestan ve Vodou geleneği var.", "sports": ["🏀 Miami Heat (NBA)", "🏈 Miami Dolphins (NFL): 1972'de tek yenilgisiz sezon", "⚽ Inter Miami (MLS): Messi'nin takımı", "⚾ Miami Marlins (MLB)", "🏒 Florida Panthers (NHL)"], "food": "Küba sandviçi, minik bardakta şekerli “cafecito”, Venezuela arepa'sı, Haiti griot'u ve stone crab yengeci.", "imgs": {"eth": ["little_havana", "Küçük Havana, Calle Ocho"], "rel": ["miami_cathedral", "Miami'deki St. Mary Katedrali"], "spor": ["kaseya_center", "Miami Heat'in salonu"], "food": ["cuban_sandwich", "Küba sandviçi"]}},
+    yt: {"id": "DvnEclp5j_s", "t": "Ocean Drive, Miami Beach"},
+    critters: [{"e": "🐊", "ll": [-80.3, 25.8], "n": "Everglades timsahı", "a": "bob", "s": "s_gator", "d": "Şehrin hemen batısında başlar Everglades bataklığı."}],
+    night: "South Beach gece hareketli ama sahilin kum kısmı gece tenhalaşır ve geceyarısından sonra kapanır. Gece kumsalda dolaşma.",
     lead: "Palmiyeler, pastel renkli binalar, salsa ve her köşede İspanyolca.",
     flight: { from: [-77.03, 38.9], to: [-80.19, 25.77], label: "Washington, DC → Miami", hours: 2.5, time: "~2,5 saat", why: "1.500 km'lik mesafe. Arabayla 15 saatlik yol yerine kısa bir uçuş. ABD'de uzun mesafede uçak, otobüs kadar sıradan bir ulaşım aracıdır." },
     camera: { center: [-80.17, 25.78], zoom: 12, pitch: 50, bearing: 20 },
     states: { mode: "region", region: "south" },
     image: "south_beach",
     spots: [
+      {"n": "Wynwood duvar resimleri", "lat": 25.801, "lng": -80.1994, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Bayside Marketplace", "lat": 25.7781, "lng": -80.1867, "heading": 90, "range": 600, "tilt": 60},
       { n: "South Beach, Ocean Drive", lat: 25.7826, lng: -80.13, heading: 0, range: 700, tilt: 60 },
       { n: "Küçük Havana (Calle Ocho)", lat: 25.7655, lng: -80.2195, heading: 90, range: 500, tilt: 60 },
     ],
@@ -192,7 +244,8 @@ window.PAGES.push(
     tip: "Miami'de nüfusun çoğunluğu Latin kökenli. Bir dükkâna girdiğinde sana önce İspanyolca seslenilirse şaşırma.",
   },
   {
-    id: "orlando", part: "Durak 4 · Güney", title: "Orlando: Tema parkları ve roketler",
+    id: "orlando", music: "km_fluffing_a_duck", part: "Durak 4 · Güney", title: "Orlando: Tema parkları ve roketler",
+    city: {"name": "Orlando", "pop": "308 bin", "metro": "2,7 mn", "state": "Florida", "tz": "7-8 sa", "eth": [36, 34, 23, 4], "ethNote": "Porto Rikolu topluluğu çok kalabalık ve büyüyor. Turizm işleri dünyanın her yerinden çalışan çekiyor.", "rel": "Evanjelik Protestanlar ve Katolikler en büyük gruplar. Güney'in “İncil Kuşağı”nın kenarında.", "sports": ["🏀 Orlando Magic (NBA)", "⚽ Orlando City (MLS) ve Orlando Pride (kadın futbolu)", "🎢 Asıl “spor”: lunapark kuyruklarında beklemek!"], "food": "Tema parklarının dev hindi budu ve churro'su, Porto Riko mutfağı, Florida portakal suyu.", "imgs": {"eth": ["orlando", "Orlando şehir merkezi"], "rel": ["orlando_cathedral", "Orlando St. James Katedrali"], "spor": ["kia_center", "Orlando Magic'in salonu"], "food": ["orange_juice", "Florida portakal suyu"]}},
     lead: "Bir bataklık kasabası, 1971'de Disney gelince dünyanın eğlence başkenti oldu.",
     flight: { from: [-80.19, 25.77], to: [-81.38, 28.54], label: "Miami → Orlando", hours: 3.5, mode: "train", route: "miami-orlando", time: "~3,5 saat", why: "2023'te açılan Brightline hızlı treni Miami'yi Orlando Havalimanı'na bağlıyor. Floridalıların çoğu yine de arabayla gider." },
     camera: { center: [-81.2, 28.5], zoom: 8.5, pitch: 40 },
@@ -209,13 +262,19 @@ window.PAGES.push(
     ],
   },
   {
-    id: "new-orleans", part: "Durak 4 · Güney", title: "New Orleans: Caz şehri",
+    id: "new-orleans", music: "m_stlouis", part: "Durak 4 · Güney", title: "New Orleans: Caz şehri",
+    city: {"name": "New Orleans", "pop": "384 bin", "metro": "1,3 mn", "state": "Louisiana", "tz": "8-9 sa", "eth": [32, 8, 54, 3], "ethNote": "Fransız, İspanyol, Afrika ve Karayip kökleri birbirine karışmış. “Creole” bu karışık şehir kültürüdür. “Cajun” ise Kanada'dan sürülüp bataklıklara yerleşen Fransızların torunlarıdır.", "rel": "Fransız-İspanyol mirası yüzünden Güney'in en Katolik şehri. Mardi Gras da Katolik takviminden, Büyük Perhiz'in öncesinden gelir. Vodou geleneğinin izleri de turistik bir merak konusu.", "sports": ["🏈 New Orleans Saints (NFL): Superdome'da maç günü bir festivaldir", "🏀 New Orleans Pelicans (NBA)", "🏈 Şeker Kasesi (Sugar Bowl): her yılbaşı üniversite futbolu klasiği"], "food": "Gumbo, jambalaya, kerevit, po'boy sandviçi, Café Du Monde'da pudra şekerli beignet ve kahve. Büyük bir Vietnamlı topluluk sayesinde harika pho da var.", "imgs": {"eth": ["mardi_gras", "Mardi Gras geçidi"], "rel": ["st_louis_cathedral", "Jackson Meydanı'ndaki St. Louis Katedrali"], "spor": ["superdome", "Saints'in evi Superdome"], "food": ["gumbo", "Gumbo"]}},
+    yt: {"id": "1rw-ijOcgvY", "t": "Fransız Mahallesi ve Bourbon Caddesi"},
+    night: "Bourbon Caddesi gece kalabalık. Bir iki blok ötedeki karanlık ara sokaklar ve Fransız Mahallesi'nin kenarları ise tenha olabilir. Mezarlıkları ve Louis Armstrong Parkı'nı gündüz gez.",
     lead: "Fransız, İspanyol, Afrikalı ve Karayipli kültürlerin karıştığı, ABD'nin en farklı şehri.",
     flight: { from: [-81.38, 28.54], to: [-90.07, 29.95], label: "Orlando → New Orleans", hours: 2, tz: "🕐 Merkez saat dilimine geçtik: saatini 1 saat geri al.", time: "~2 saat", why: "Yaklaşık 1.000 km. Arabayla bütün bir gün sürer, uçakla öğleden önce varırsın." },
     camera: { center: [-90.064, 29.958], zoom: 14.5, pitch: 55, bearing: -30 },
     states: { mode: "region", region: "south" },
-    scene: "jazz",
+    image: "preservation_hall",
     spots: [
+      {"n": "Frenchmen Caddesi", "lat": 29.964, "lng": -90.0577, "heading": 45, "range": 600, "tilt": 60},
+      {"n": "St. Charles tramvayı", "lat": 29.929, "lng": -90.0844, "heading": 45, "range": 600, "tilt": 60},
+      {"n": "Café Du Monde", "lat": 29.9574, "lng": -90.0619, "heading": 0, "range": 600, "tilt": 60},
       { n: "Jackson Meydanı (Fransız Mahallesi)", lat: 29.9574, lng: -90.0629, heading: 320, range: 500, tilt: 60 },
       { n: "Bourbon Caddesi", lat: 29.959, lng: -90.065, heading: 45, range: 400, tilt: 60 },
       { n: "Preservation Hall", lat: 29.9583, lng: -90.0652, heading: 0, range: 300, tilt: 60 },
@@ -236,7 +295,13 @@ window.PAGES.push(
     tip: "ABD'nin çoğu yerinde sokakta açık alkol taşımak yasak. New Orleans'ın Fransız Mahallesi ise istisna: içkini plastik bardağa (“go cup”) koyup yürüyebilirsin.",
   },
   {
-    id: "guney-kultur", part: "Durak 4 · Güney", title: "Güney misafirperverliği",
+    id: "guney-kultur", music: "km_laid_back_guitars", part: "Durak 4 · Güney", title: "Güney misafirperverliği",
+    critters: [{"e": "🐊", "ll": [-91.0, 30.0], "n": "Bayou timsahı", "a": "bob", "s": "s_gator", "d": "Louisiana bataklıkları: bayou."}, {"e": "🐢", "ll": [-84.3, 30.5], "n": "Su kaplumbağası", "a": "bob"}, {"e": "🎸", "ll": [-90.05, 35.14], "n": "Memphis bluesu", "a": "bob", "s": "fx:ding", "d": "Beale Street: bluesun evi."}],
+    spots: [
+      {"n": "Beale Street (Memphis)", "lat": 35.1392, "lng": -90.0526, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Broadway (Nashville)", "lat": 36.1606, "lng": -86.7772, "heading": 270, "range": 600, "tilt": 60},
+      {"n": "Savannah meydanları", "lat": 32.079, "lng": -81.0925, "heading": 0, "range": 600, "tilt": 60},
+    ],
     lead: "Yavaş konuşma, sıcak gülümseme ve “y'all”.",
     camera: { center: [-86, 34], zoom: 5, pitch: 20 },
     states: { mode: "region", region: "south" },
@@ -263,13 +328,19 @@ window.PAGES.push(
 
   // ---------------- Teksas ----------------
   {
-    id: "houston", part: "Durak 5 · Teksas", title: "Houston, bir sorunumuz yok!",
+    id: "houston", music: "km_cool_vibes", part: "Durak 5 · Teksas", title: "Houston, bir sorunumuz yok!",
+    city: {"name": "Houston", "pop": "2,3 mn", "metro": "7,1 mn", "state": "Teksas", "tz": "8-9 sa", "eth": [24, 44, 22, 7], "ethNote": "Ülkenin etnik olarak en çeşitli büyük şehirlerinden biri. Meksikalılar, Orta Amerikalılar, Vietnamlılar, Nijeryalılar, Hintliler ve Pakistanlılar büyük topluluklar.", "rel": "Katolikler ve Evanjelik Protestanlar en büyük gruplar. Ülkenin en büyük “megakilisesi” Lakewood burada: Bir eski basketbol salonunda haftada on binlerce kişi toplanır. Büyük cami ve tapınaklar da var.", "sports": ["⚾ Houston Astros (MLB)", "🏈 Houston Texans (NFL)", "🏀 Houston Rockets (NBA)", "🤠 Houston Rodeo: dünyanın en büyük rodeo ve hayvancılık fuarı, her mart"], "food": "Tex-Mex ve barbekü, Vietnam usulü Cajun kerevit (Viet-Cajun), Chinatown, Nijerya ve Hint lokantaları.", "imgs": {"eth": ["houston_chinatown", "Houston'ın Çin Mahallesi"], "rel": ["lakewood", "Lakewood Kilisesi: eski bir basketbol salonu"], "spor": ["astrodome", "Astrodome: dünyanın ilk kapalı stadyumu (1965)"], "food": ["texmex", "Tex-Mex tabağı"]}},
+    night: "Houston bir araba şehri. Merkezde akşam saatlerinde kaldırımlar boşalır. Gece yürümek yerine Uber/Lyft kullan.",
     lead: "Teksas'a hoş geldin: ABD'nin yüzölçümü ve nüfus bakımından ikinci büyük eyaleti.",
     flight: { from: [-90.07, 29.95], to: [-95.37, 29.76], label: "New Orleans → Houston", hours: 5.5, mode: "car", route: "nola-houston", time: "~5,5 saat", why: "I-10 otoyolu Louisiana'nın bataklıklarının (bayou) üstünden köprülerle geçer. Yolda Cajun kasabalarında durup boudin sosisi denemek bir gelenek." },
     camera: { center: [-95.37, 29.75], zoom: 10.5, pitch: 45 },
     states: { mode: "region", region: "texas" },
     image: "space_center_houston",
-    spots: [{ n: "NASA Johnson Uzay Merkezi", lat: 29.5519, lng: -95.097, heading: 0, range: 900, tilt: 60 }],
+    spots: [
+      { n: "NASA Johnson Uzay Merkezi", lat: 29.5519, lng: -95.097, heading: 0, range: 900, tilt: 60 },
+      {"n": "Houston şehir merkezi", "lat": 29.76, "lng": -95.3698, "heading": 0, "range": 600, "tilt": 60},
+      {"n": "Buffalo Bayou", "lat": 29.7622, "lng": -95.382, "heading": 90, "range": 600, "tilt": 60},
+    ],
     body: [
       "Houston ABD'nin dördüncü büyük şehri. Petrol, enerji ve tıp burada güçlü. Ülkenin etnik açıdan en çeşitli şehirlerinden biri: 140'tan fazla dil konuşuluyor.",
       "Şehrin dünyaca ünü uzaydan gelir. Ay'a ilk inişte Armstrong'un ilk sözü <i>“Houston, burası Sükûnet Üssü. Kartal indi.”</i> oldu. Apollo 13'teki <i>“Houston, bir sorunumuz var”</i> sözü de buraya, Görev Kontrol Merkezi'ne söylenmişti.",
@@ -280,13 +351,17 @@ window.PAGES.push(
     },
   },
   {
-    id: "teksas-sehirler", part: "Durak 5 · Teksas", title: "Alamo, canlı müzik ve kovboylar",
+    id: "teksas-sehirler", music: "km_western_streets", part: "Durak 5 · Teksas", title: "Alamo, canlı müzik ve kovboylar",
+    yt: {"id": "k45Rfo_IZR8", "t": "San Antonio River Walk"},
+    critters: [{"e": "🐄", "ll": [-98.5, 32.4], "n": "Longhorn sığırı", "a": "walk", "s": "s_cow", "d": "Uzun boynuzlu Teksas sığırı. Kovboy kültürünün simgesi."}, {"e": "🌵", "ll": [-103.2, 30.3], "n": "Batı Teksas çölü", "a": "sway"}, {"e": "🛢️", "ll": [-102.1, 31.9], "n": "Petrol kuyuları", "a": "bob", "s": "fx:engine", "d": "Permiyen Havzası: ülkenin en büyük petrol bölgesi."}],
     lead: "San Antonio, Austin ve Dallas: üç şehir, üç karakter.",
     flight: { from: [-95.37, 29.76], to: [-96.8, 32.78], label: "Houston → San Antonio → Austin → Dallas", hours: 8, mode: "car", route: "texas-loop", time: "~8 saat sürüş (birkaç günlük tur)", why: "Teksas şehirleri geniş otoyollarla bağlı ve aralarında toplu taşıma zayıf. En yaygın yol araba kiralamak. Bütçe yolcuları için FlixBus ve Greyhound otobüsleri de bu hatta sık sefer yapar." },
     camera: { center: [-97.6, 31.2], zoom: 6.2, pitch: 30 },
     states: { mode: "region", region: "texas" },
     pins: [{ n: "Austin", ll: [-97.74, 30.27] }, { n: "Dallas", ll: [-96.8, 32.78] }, { n: "Fort Worth", ll: [-97.33, 32.75] }],
     spots: [
+      {"n": "Austin, 6th Street", "lat": 30.2672, "lng": -97.74, "heading": 90, "range": 600, "tilt": 60},
+      {"n": "Fort Worth Stockyards", "lat": 32.789, "lng": -97.3474, "heading": 0, "range": 600, "tilt": 60},
       { n: "Alamo", lat: 29.426, lng: -98.4861, heading: 90, range: 400, tilt: 60 },
       { n: "River Walk", lat: 29.4231, lng: -98.4887, heading: 0, range: 500, tilt: 60 },
       { n: "Dealey Plaza (Dallas)", lat: 32.7788, lng: -96.8084, heading: 270, range: 500, tilt: 60 },

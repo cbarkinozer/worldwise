@@ -25,7 +25,7 @@ window.PAGES = [
 
   // ---------------- Bölüm 1: Temeller ----------------
   {
-    id: "abd-bir-bakista", part: "Bölüm 1 · Temeller", title: "ABD bir bakışta",
+    id: "abd-bir-bakista", music: "anthem", part: "Bölüm 1 · Temeller", title: "ABD bir bakışta",
     lead: "Yolculuğa başlamadan önce ülkeyi kuşbakışı tanıyalım.",
     camera: { center: [-98, 39], zoom: 3, pitch: 0 },
     image: "usa_flag",
@@ -38,7 +38,7 @@ window.PAGES = [
     ],
   },
   {
-    id: "bolgeler", part: "Bölüm 1 · Temeller", title: "Dokuz durak, dokuz karakter",
+    id: "bolgeler", music: "km_americana", part: "Bölüm 1 · Temeller", title: "Dokuz durak, dokuz karakter",
     lead: "Rotamız ülkeyi doğudan batıya, birbirinden çok farklı bölgelere ayırıyor.",
     mapScene: "regions",
     body: ["Haritada renklenen her bölge yolculuğumuzda bir durak olacak. Aksanlar, yemekler, hava, hatta insanların konuşma hızı bile bölgeden bölgeye değişir."],
@@ -57,7 +57,7 @@ window.PAGES = [
     }],
   },
   {
-    id: "eyaletler", part: "Bölüm 1 · Temeller", title: "Bilmen gereken eyaletler",
+    id: "eyaletler", music: "km_carefree", part: "Bölüm 1 · Temeller", title: "Bilmen gereken eyaletler",
     lead: "50 eyaletin hepsini ezberlemene gerek yok. Bu 19'u ülkenin karakterini anlatmaya yeter.",
     camera: { center: [-98, 39], zoom: 3.4 },
     states: { mode: "game" },
@@ -68,7 +68,7 @@ window.PAGES = [
     widgets: [{ type: "statecards" }],
   },
   {
-    id: "eyalet-oyunu", part: "Bölüm 1 · Temeller", title: "Oyun: Eyaleti bul",
+    id: "eyalet-oyunu", music: "km_monkeys_spinning_monkeys", part: "Bölüm 1 · Temeller", title: "Oyun: Eyaleti bul",
     lead: "50 eyaletin hepsini bilmene gerek yok. Ama rotamızdaki büyükleri haritada bulabilir misin?",
     camera: { center: [-98, 39], zoom: 3.4 },
     states: { mode: "game" },
@@ -76,7 +76,7 @@ window.PAGES = [
     body: ["Haritadaki gri eyaletlerden doğru olana tıkla. Telefonda haritayı iki parmakla büyütebilirsin."],
   },
   {
-    id: "cografya", part: "Bölüm 1 · Temeller", title: "Doğudan batıya bir kesit",
+    id: "cografya", music: "km_wholesome", part: "Bölüm 1 · Temeller", title: "Doğudan batıya bir kesit",
     lead: "Kıyıdan kıyıya yaklaşık 4.500 km. Arabayla gece gündüz gitsen bile 2 günden uzun sürer.",
     camera: { center: [-98, 40], zoom: 3.2, pitch: 20 },
     pins: [
@@ -94,7 +94,7 @@ window.PAGES = [
     facts: [["6.190 m", "en yüksek nokta: Denali (Alaska)"], ["−86 m", "en alçak: Ölüm Vadisi"]],
   },
   {
-    id: "iklim", part: "Bölüm 1 · Temeller", title: "İklim: hangi şehir, ne giysem?",
+    id: "iklim", music: "km_blue_feather", part: "Bölüm 1 · Temeller", title: "İklim: hangi şehir, ne giysem?",
     lead: "ABD o kadar büyük ki aynı gün Chicago'da kar yağarken Miami'de denize girilebilir.",
     camera: { center: [-98, 38], zoom: 3, pitch: 0 },
     body: [
@@ -104,14 +104,10 @@ window.PAGES = [
     widgets: [{ type: "climate" }, { type: "fahrenheit" }],
   },
   {
-    id: "bitki-ortusu", part: "Bölüm 1 · Temeller", title: "Ormanlar, çayırlar, çöller",
+    id: "bitki-ortusu", music: "km_meditation_impromptu_01", part: "Bölüm 1 · Temeller", title: "Ormanlar, çayırlar, çöller",
+    critters: [{"e": "🌽", "ll": [-93.5, 42.0], "n": "Mısır Kuşağı", "a": "field", "s": "fx:rustle", "d": "Iowa ve Illinois: göz alabildiğine mısır."}, {"e": "🌾", "ll": [-98.5, 38.5], "n": "Buğday ovaları", "a": "field", "s": "fx:rustle", "d": "Kansas'ın altın buğday tarlaları."}, {"e": "🌲", "ll": [-122.3, 44.5], "n": "Yağmur ormanları", "a": "sway", "s": "fx:rustle", "d": "Oregon ve Washington'da dev ladinler ve sekoyalar."}, {"e": "🌵", "ll": [-112.0, 32.6], "n": "Saguaro kaktüsü", "a": "sway", "d": "Sadece Sonora Çölü'nde yetişir, 200 yıl yaşayabilir."}, {"e": "🌴", "ll": [-81.4, 26.8], "n": "Palmiyeler", "a": "sway", "d": "Florida'nın tropikal güneyi."}, {"e": "🍁", "ll": [-72.7, 44.1], "n": "Akçaağaç", "a": "sway", "s": "fx:rustle", "d": "Vermont: sonbahar renkleri ve akçaağaç şurubu."}, {"e": "🐄", "ll": [-89.6, 44.5], "n": "Süt çiftlikleri", "a": "walk", "s": "s_cow", "d": "Wisconsin: “Amerika'nın süthanesi”."}, {"e": "🌳", "ll": [-124.0, 41.3], "n": "Dev kızılçamlar (redwood)", "a": "sway", "s": "fx:rustle", "d": "Dünyanın en uzun ağaçları: 100 metreyi geçer."}, {"e": "🌿", "ll": [-90.8, 30.1], "n": "Bataklık ve selvi", "a": "sway", "d": "Louisiana bayou'ları ve Florida'nın Everglades'i."}, {"e": "🍂", "ll": [-79.5, 38.8], "n": "Yaprak döken ormanlar", "a": "sway", "s": "fx:rustle", "d": "Appalachian dağları: ekimde kızıl ve turuncu."}, {"e": "🌲", "ll": [-106.4, 39.8], "n": "Dağ çam ormanları", "a": "sway", "s": "fx:rustle", "d": "Kayalık Dağlar: çam, ladin ve titrek kavak."}, {"e": "🌴", "ll": [-116.0, 34.0], "n": "Joshua ağaçları", "a": "sway", "d": "Mojave Çölü'nün tuhaf, kollu ağaçları."}],
     lead: "Bir kıta büyüklüğünde ülke: kızıl yapraklı ormanlardan dev kaktüslere.",
     camera: { center: [-100, 40], zoom: 3.2 },
-    pins: [
-      { n: "🍁 Yaprak döken ormanlar", ll: [-79.5, 39.5] }, { n: "🐊 Bataklık ve selvi", ll: [-81, 26] }, { n: "🌾 Uçsuz çayırlar", ll: [-99, 40.5] },
-      { n: "🌲 Dağ çam ormanları", ll: [-106.5, 40.5] }, { n: "🌵 Saguaro çölü", ll: [-111.6, 32.5] }, { n: "🌴 Joshua ağaçları", ll: [-116, 34] },
-      { n: "🌳 Dev kızılçamlar", ll: [-124, 41.3] }, { n: "🌧 Ilıman yağmur ormanı", ll: [-123.9, 47.86] },
-    ],
     cards: [
       { t: "Doğu'nun ormanları", d: "Meşe, akçaağaç ve kayınlarla kaplı tepeler. Ekim'de kızıl ve turuncuya döner. Great Smoky Mountains en çok ziyaret edilen milli park.", img: "fall_forest" },
       { t: "Güney'in bataklıkları", d: "Yosun sarkan selvi ağaçları, sazlıklar ve timsahlar. Florida'nın Everglades'i ve Louisiana'nın bayou'ları.", img: "cypress_swamp" },
@@ -122,14 +118,11 @@ window.PAGES = [
     ],
   },
   {
-    id: "vahsi-hayat", part: "Bölüm 1 · Temeller", title: "Vahşi hayvanlar",
+    id: "vahsi-hayat", music: "km_hyperfun", part: "Bölüm 1 · Temeller", title: "Vahşi hayvanlar",
+    video: {"k": "v_bison", "c": "Yellowstone'da bizonlar"},
+    critters: [{"e": "🦬", "ll": [-110.5, 44.6], "n": "Bizon", "a": "walk", "s": "s_bison", "d": "Yellowstone'un sembolü. Sakin görünür ama 50 km/s hızla koşabilir."}, {"e": "🐻", "ll": [-113.7, 48.7], "n": "Boz ayı (grizzly)", "a": "walk", "s": "s_grizzly", "d": "Montana ve Wyoming dağlarında yaşar. Parklarda ayı spreyi taşınır."}, {"e": "🐊", "ll": [-80.9, 25.6], "n": "Timsah (alligator)", "a": "bob", "s": "s_gator", "d": "Florida'nın her gölünde olabilir. Su kenarında dikkat!"}, {"e": "🦌", "ll": [-105.6, 40.3], "n": "Wapiti geyiği (elk)", "a": "walk", "s": "s_elk", "d": "Sonbaharda erkekler ıslığa benzer sesle çağrı yapar (bugle)."}, {"e": "🐺", "ll": [-92.0, 47.8], "n": "Kurt", "a": "walk", "s": "s_wolf", "d": "Minnesota ormanlarında ve Yellowstone'da yaşar."}, {"e": "🦅", "ll": [-76.3, 38.6], "n": "Kel kartal", "a": "fly", "s": "s_eagle", "d": "ABD'nin ulusal kuşu. Neredeyse yok olmuştu, şimdi her eyalette var."}, {"e": "🐍", "ll": [-111.5, 33.3], "n": "Çıngıraklı yılan", "a": "bob", "s": "s_rattle", "d": "Çölde patikadan çıkma. Kuyruğundaki çıngırak uyarı sesidir."}, {"e": "🦆", "ll": [-69.5, 45.6], "n": "Dalgıç kuşu (loon)", "a": "bob", "s": "s_loon", "d": "Kuzey göllerinin hüzünlü sesi."}, {"e": "🦝", "ll": [-84.4, 39.5], "n": "Rakun", "a": "walk", "d": "Şehirlerde bile çöp kutularını karıştırır."}, {"e": "🫎", "ll": [-69.0, 46.4], "n": "Moose", "a": "walk", "d": "Maine ve Alaska'da yol kenarında görülür. Arabayla çarpışmak çok tehlikeli."}, {"e": "🦭", "ll": [-82.7, 28.9], "n": "Manati (deniz ineği)", "a": "bob", "d": "Florida'nın ılık nehirlerinde kışlar."}, {"e": "🦔", "ll": [-98.0, 30.5], "n": "Armadillo", "a": "walk", "d": "Teksas'ın zırhlı minik memelisi."}, {"e": "🐺", "ll": [-118.3, 34.1], "n": "Coyote", "a": "walk", "s": "s_wolf", "d": "Los Angeles'ın parklarında bile yaşar, geceleri uluması duyulur."}],
     lead: "Ayılar, timsahlar, bizonlar… ve çöpünü karıştıran rakunlar.",
     camera: { center: [-100, 40], zoom: 3.2 },
-    pins: [
-      { n: "🦅 Kel kartal", ll: [-150, 61] }, { n: "🐻 Boz ayı", ll: [-110.6, 44.6] }, { n: "🦬 Bizon", ll: [-103.5, 46.9] },
-      { n: "🐊 Timsah", ll: [-81.3, 26.5] }, { n: "🐍 Çıngıraklı yılan", ll: [-111, 33] }, { n: "🫎 Moose", ll: [-69, 45.5] },
-      { n: "🐄 Manati", ll: [-82.6, 28.9] }, { n: "🦔 Armadillo", ll: [-98, 30.5] }, { n: "🐺 Kurt", ll: [-110.2, 44.9] },
-    ],
     cards: [
       { t: "Kel kartal", d: "Ulusal kuş ve ülkenin simgesi. Bir zamanlar neslinin tükenmesine ramak kalmıştı, bugün Alaska'da ve göl kıyılarında sıkça görülür.", img: "bald_eagle" },
       { t: "Ayılar", d: "Kara ayı neredeyse her ormanda, boz ayı (grizzly) Yellowstone ve Alaska'da yaşar. Kamp alanlarında yiyecekler ayı geçirmez dolaplara konur.", img: "grizzly" },
@@ -146,7 +139,7 @@ window.PAGES = [
     ] },
   },
   {
-    id: "dogal-afetler", part: "Bölüm 1 · Temeller", title: "Kasırga, hortum, deprem",
+    id: "dogal-afetler", music: "km_investigations", part: "Bölüm 1 · Temeller", title: "Kasırga, hortum, deprem",
     lead: "Muhteşem doğanın bir de sert yüzü var. Hangi bölgede ne beklenir?",
     camera: { center: [-97, 37], zoom: 3.3 },
     pins: [
@@ -164,7 +157,7 @@ window.PAGES = [
     tip: "Telefonuna acil durum uyarıları (hortum, sel, kayıp çocuk “Amber Alert”) sesli olarak gelir. Bu uyarıları kapatma, gerçekten hayat kurtarır.",
   },
   {
-    id: "saat", part: "Bölüm 1 · Temeller", title: "Altı saat dilimi",
+    id: "saat", music: "km_off_to_osaka", part: "Bölüm 1 · Temeller", title: "Altı saat dilimi",
     lead: "New York'ta öğle yemeği vakti geldiğinde Hawaii'de daha sabah 6.",
     mapScene: "timezones",
     widgets: [
@@ -175,7 +168,7 @@ window.PAGES = [
     body: ["Ülke içinde bile saat farkı var: New York'ta 09:00 iken Los Angeles'ta 06:00. Uçakla doğudan batıya gidince saatin “geri” gider, batıdan doğuya gidince “ileri”. Yolculuk boyunca saat dilimi değiştirdiğimizde sana haber vereceğiz.", "Televizyonda “9/8c” yazısını görürsen, programın Doğu'da saat 9'da, Merkez'de 8'de başladığı anlamına gelir. Haritadaki sınırlar yaklaşık: bazı eyaletler iki saat dilimine bölünür."],
   },
   {
-    id: "nufus", part: "Bölüm 1 · Temeller", title: "Kimler yaşıyor?",
+    id: "nufus", music: "km_merry_go", part: "Bölüm 1 · Temeller", title: "Kimler yaşıyor?",
     lead: "ABD, dünyanın neredeyse her köşesinden gelmiş insanların oluşturduğu bir ülke.",
     camera: { center: [-98, 39], zoom: 3 },
     widgets: [{ type: "donut", data: "ethnic" }],
@@ -186,7 +179,7 @@ window.PAGES = [
     ],
   },
   {
-    id: "din", part: "Bölüm 1 · Temeller", title: "İnanç haritası",
+    id: "din", music: "m_gregorian", part: "Bölüm 1 · Temeller", title: "İnanç haritası",
     lead: "Devlet ile din anayasaya göre ayrı, ama din gündelik hayatta hâlâ çok görünür.",
     camera: { center: [-98, 39], zoom: 3 },
     widgets: [{ type: "donut", data: "religion" }],
@@ -197,7 +190,7 @@ window.PAGES = [
     ],
   },
   {
-    id: "birimler", part: "Bölüm 1 · Temeller", title: "Mil, pound, galon",
+    id: "birimler", music: "km_sneaky_snitch", part: "Bölüm 1 · Temeller", title: "Mil, pound, galon",
     lead: "Metre ve kilo burada işe yaramaz. ABD kendi ölçü birimlerini kullanır.",
     camera: { center: [-98, 39], zoom: 3 },
     widgets: [{ type: "converter" }],

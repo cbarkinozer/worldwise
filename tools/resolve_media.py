@@ -67,7 +67,7 @@ def main():
         vi = pick["videoinfo"][0]
         em = vi.get("extmetadata", {})
         meta[key] = {
-            "kind": kind, "src": pick_derivative(kind, vi["url"], vi.get("derivatives")),
+            "kind": kind, "src": pick_derivative(kind, vi["url"], vi.get("derivatives")).split("?")[0],
             "title": pick["title"][5:], "license": em.get("LicenseShortName", {}).get("value", ""),
             "artist": strip_html(em.get("Artist", {}).get("value", ""))[:160] or "Bilinmiyor",
             "page": vi.get("descriptionurl", ""),

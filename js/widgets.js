@@ -410,15 +410,32 @@ const Widgets = (() => {
   }
 
   function credits(el) {
-    const tracks = Object.values(window.AUDIO || {});
+    const tracks = [...Object.values(window.AUDIO || {}), ...Object.values(window.MEDIA || {})];
     const imgs = Object.entries(window.IMAGES || {});
     el.innerHTML = `<p class="muted">Tüm fotoğraflar Wikimedia Commons\'tan, özgür lisanslarla kullanılmıştır.</p><ol class="credits-list">${imgs.map(([k, m]) =>
       `<li><a href="${m.page}" target="_blank" rel="noopener">${esc(m.file)}</a> — ${esc(m.artist)} · ${m.licenseUrl ? `<a href="${m.licenseUrl}" target="_blank" rel="noopener">${esc(m.license)}</a>` : esc(m.license)}</li>`).join('')}</ol>
-      <h4 style="margin-top:16px">Müzik</h4><p class="muted">Kamu malı kayıtlar (ABD askerî bandoları, 1926 öncesi kayıtlar), Wikimedia Commons. Ses efektleri tarayıcıda sentezlenir.</p>
+      <h4 style="margin-top:16px">Müzik, videolar ve hayvan sesleri</h4><p class="muted">Kamu malı ve özgür lisanslı kayıtlar (ABD askerî bandoları, 1926 öncesi kayıtlar, milli park ses arşivleri), Wikimedia Commons'tan doğrudan akış. Diğer ses efektleri tarayıcıda sentezlenir. Şehir yürüyüşü videoları YouTube'dan gömülüdür.</p>
       <ol class="credits-list">${tracks.map(m => `<li><a href="${m.page}" target="_blank" rel="noopener">${esc(m.title)}</a> — ${esc(m.artist)} · ${esc(m.license)}</li>`).join('')}</ol>`;
   }
 
-  const registry = { tzconvert, sizes, transit, statecards, stategame, donut, climate, fahrenheit, converter, clocks, tip, regions, legend, flips, quiz, calendar, passport, credits };
+  // league seasons on a 12-month strip; current month highlighted
+  function sports(el) {
+    const MON = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+    const L = [
+      ['🏈 NFL', [9, 10, 11, 12, 1, 2], 'Amerikan futbolu: eylül-ocak normal sezon, şubatta Super Bowl'],
+      ['🎓 Üni. futbolu', [8, 9, 10, 11, 12, 1], 'Cumartesileri; yılbaşında “bowl” maçları'],
+      ['🏀 NBA', [10, 11, 12, 1, 2, 3, 4, 5, 6], 'Basketbol: nisan-haziran arası playoff'],
+      ['🏒 NHL', [10, 11, 12, 1, 2, 3, 4, 5, 6], 'Buz hokeyi: şampiyonluk kupası Stanley Cup'],
+      ['⚾ MLB', [3, 4, 5, 6, 7, 8, 9, 10], 'Beyzbol: ekimde World Series'],
+      ['⚽ MLS', [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "Futbol: Avrupa'nın aksine yaz boyunca oynanır"],
+    ];
+    const now = new Date().getMonth() + 1;
+    el.innerHTML = `<h4>Hangi ay hangi spor?</h4><div class="season-wrap"><table class="season"><thead><tr><th></th>${MON.map((m, i) => `<th class="${i + 1 === now ? 'now' : ''}">${m}</th>`).join('')}</tr></thead><tbody>${
+      L.map(([n, ms, d]) => `<tr><th title="${d}">${n}</th>${MON.map((m, i) => `<td class="${ms.includes(i + 1) ? 'on' : ''} ${i + 1 === now ? 'now' : ''}" title="${ms.includes(i + 1) ? n + ': ' + m : ''}"></td>`).join('')}</tr>`).join('')
+    }</tbody></table></div><p class="muted">Bu ay vurgulu sütun. Satır adının üzerine gelince ayrıntı çıkar. Sonbahar, Amerikan sporunun zirvesidir: Ekimde dört lig aynı anda oynar.</p>`;
+  }
+
+  const registry = { tzconvert, sizes, transit, statecards, stategame, donut, climate, fahrenheit, converter, clocks, tip, regions, legend, flips, quiz, calendar, passport, credits, sports };
   function mount(el, w) {
     el.classList.add('widget');
     try { registry[w.type](el, w); } catch (e) { console.error('widget failed', w.type, e); el.textContent = 'Bu bileşen yüklenemedi.'; }

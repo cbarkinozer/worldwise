@@ -1,7 +1,7 @@
 // Bölüm 2: Tarih — dönüm noktaları
 window.PAGES.push(
   {
-    id: "ilk-insanlar", music: null, part: "Bölüm 2 · Tarih", title: "İlk Amerikalılar",
+    id: "ilk-insanlar", music: "m_hopi", part: "Bölüm 2 · Tarih", title: "İlk Amerikalılar",
     lead: "Kıtanın ilk insanları en az 15-20 bin yıl önce Asya'dan yürüyerek geldi.",
     mapScene: "bering",
     image: "beringia",
@@ -12,31 +12,34 @@ window.PAGES.push(
     tip: "Kolomb Hindistan'a vardığını sandığı için onlara “Indian” dedi. Bu yanlış isim yüzyıllarca kaldı. Bugün “Native American” demek daha doğru.",
   },
   {
-    id: "yerli-kulturler", music: null, part: "Bölüm 2 · Tarih", title: "Tek bir “Kızılderili” yok",
+    id: "yerli-kulturler", music: "m_thompson", part: "Bölüm 2 · Tarih", title: "Tek bir “Kızılderili” yok",
     lead: "Çölde kerpiç köyler, ovada çadırlar, ormanda uzun evler: yerli kültürleri çok çeşitliydi.",
-    camera: { center: [-97, 39], zoom: 3.4 },
-    pins: [
-      { n: "Pueblo halkları", ll: [-106.5, 35.5] }, { n: "Lakota (Ova halkları)", ll: [-101, 44] },
-      { n: "Iroquois Konfederasyonu", ll: [-76, 43] }, { n: "Cherokee", ll: [-84, 35.3] }, { n: "Navajo (Diné)", ll: [-110, 36.3] },
-    ],
+    camera: { center: [-97, 39.5], zoom: 3.7 },
+    tribes: [{"n": "Abenaki", "ll": [-71.6, 44.6], "a": "ne"}, {"n": "Penobscot", "ll": [-68.8, 45.3], "a": "ne"}, {"n": "Wampanoag", "ll": [-70.5, 41.6], "a": "ne"}, {"n": "Massachusett", "ll": [-71.2, 42.35], "a": "ne"}, {"n": "Narragansett", "ll": [-71.55, 41.55], "a": "ne"}, {"n": "Pequot", "ll": [-72.0, 41.4], "a": "ne"}, {"n": "Mohegan", "ll": [-72.4, 41.75], "a": "ne"}, {"n": "Mohikan (Mahican)", "ll": [-73.75, 42.45], "a": "ne"}, {"n": "Lenape (Delaware)", "ll": [-75.0, 40.3], "a": "ne"}, {"n": "Mohawk", "ll": [-74.4, 43.05], "a": "ne"}, {"n": "Oneida", "ll": [-75.6, 43.25], "a": "ne"}, {"n": "Onondaga", "ll": [-76.2, 42.85], "a": "ne"}, {"n": "Cayuga", "ll": [-76.75, 42.65], "a": "ne"}, {"n": "Seneca", "ll": [-77.6, 42.6], "a": "ne"}, {"n": "Susquehannock", "ll": [-76.4, 40.0], "a": "ne"}, {"n": "Powhatan", "ll": [-76.9, 37.4], "a": "ne"}, {"n": "Shawnee", "ll": [-83.0, 38.9], "a": "ne"}, {"n": "Miami", "ll": [-85.6, 40.9], "a": "ne"}, {"n": "Illinois (Illiniwek)", "ll": [-89.6, 40.0], "a": "ne"}, {"n": "Wyandot (Huron)", "ll": [-80.0, 44.5], "a": "ne"}, {"n": "Ojibwe (Chippewa)", "ll": [-89.5, 46.9], "a": "ne"}, {"n": "Odawa (Ottawa)", "ll": [-84.9, 45.4], "a": "ne"}, {"n": "Potawatomi", "ll": [-86.6, 42.0], "a": "ne"}, {"n": "Menominee", "ll": [-88.1, 45.0], "a": "ne"}, {"n": "Ho-Chunk", "ll": [-89.9, 43.6], "a": "ne"}, {"n": "Sauk ve Meskwaki", "ll": [-90.9, 42.0], "a": "ne"}, {"n": "Cherokee", "ll": [-84.0, 35.3], "a": "se"}, {"n": "Muscogee (Creek)", "ll": [-85.5, 32.8], "a": "se"}, {"n": "Choctaw", "ll": [-89.3, 32.5], "a": "se"}, {"n": "Chickasaw", "ll": [-88.7, 34.5], "a": "se"}, {"n": "Seminole", "ll": [-81.7, 28.0], "a": "se"}, {"n": "Timucua", "ll": [-82.6, 30.3], "a": "se"}, {"n": "Calusa", "ll": [-81.6, 26.4], "a": "se"}, {"n": "Catawba", "ll": [-80.9, 34.9], "a": "se"}, {"n": "Tuscarora", "ll": [-77.4, 35.6], "a": "se"}, {"n": "Natchez", "ll": [-91.4, 31.5], "a": "se"}, {"n": "Caddo", "ll": [-94.0, 32.6], "a": "se"}, {"n": "Yuchi", "ll": [-83.5, 33.8], "a": "se"}, {"n": "Lakota", "ll": [-101.3, 44.2], "a": "pl"}, {"n": "Dakota", "ll": [-95.0, 45.3], "a": "pl"}, {"n": "Cheyenne", "ll": [-103.6, 41.9], "a": "pl"}, {"n": "Arapaho", "ll": [-105.6, 40.9], "a": "pl"}, {"n": "Crow", "ll": [-108.2, 45.6], "a": "pl"}, {"n": "Blackfeet", "ll": [-112.9, 48.4], "a": "pl"}, {"n": "Pawnee", "ll": [-98.5, 41.3], "a": "pl"}, {"n": "Osage", "ll": [-94.5, 37.8], "a": "pl"}, {"n": "Omaha", "ll": [-96.4, 42.1], "a": "pl"}, {"n": "Mandan ve Hidatsa", "ll": [-101.3, 47.4], "a": "pl"}, {"n": "Arikara", "ll": [-100.4, 45.8], "a": "pl"}, {"n": "Kiowa", "ll": [-99.6, 36.6], "a": "pl"}, {"n": "Comanche", "ll": [-101.0, 33.6], "a": "pl"}, {"n": "Wichita", "ll": [-97.6, 35.0], "a": "pl"}, {"n": "Kansa", "ll": [-96.4, 39.1], "a": "pl"}, {"n": "Assiniboine", "ll": [-106.3, 48.4], "a": "pl"}, {"n": "Navajo (Diné)", "ll": [-110.0, 36.4], "a": "sw"}, {"n": "Apache", "ll": [-109.0, 33.4], "a": "sw"}, {"n": "Hopi", "ll": [-110.6, 35.8], "a": "sw"}, {"n": "Zuni", "ll": [-108.8, 35.1], "a": "sw"}, {"n": "Rio Grande Pueblo halkları", "ll": [-106.4, 35.6], "a": "sw"}, {"n": "Tohono O'odham", "ll": [-112.0, 32.2], "a": "sw"}, {"n": "Mojave", "ll": [-114.6, 35.0], "a": "sw"}, {"n": "Shoshone", "ll": [-114.2, 43.1], "a": "gb"}, {"n": "Ute", "ll": [-108.6, 39.4], "a": "gb"}, {"n": "Paiute", "ll": [-118.0, 39.2], "a": "gb"}, {"n": "Washoe", "ll": [-119.9, 38.9], "a": "gb"}, {"n": "Nez Perce", "ll": [-116.5, 45.9], "a": "pt"}, {"n": "Yakama", "ll": [-120.5, 46.5], "a": "pt"}, {"n": "Salish (Flathead)", "ll": [-114.1, 47.5], "a": "pt"}, {"n": "Spokane", "ll": [-117.5, 47.8], "a": "pt"}, {"n": "Duwamish ve Coast Salish", "ll": [-122.3, 47.4], "a": "nw"}, {"n": "Makah", "ll": [-124.6, 48.35], "a": "nw"}, {"n": "Chinook", "ll": [-123.9, 46.3], "a": "nw"}, {"n": "Tillamook", "ll": [-123.8, 45.4], "a": "nw"}, {"n": "Yurok", "ll": [-124.0, 41.5], "a": "ca"}, {"n": "Pomo", "ll": [-123.2, 39.1], "a": "ca"}, {"n": "Maidu", "ll": [-121.2, 39.8], "a": "ca"}, {"n": "Miwok", "ll": [-120.6, 38.1], "a": "ca"}, {"n": "Ohlone", "ll": [-122.0, 37.3], "a": "ca"}, {"n": "Yokuts", "ll": [-119.5, 36.3], "a": "ca"}, {"n": "Chumash", "ll": [-119.8, 34.6], "a": "ca"}, {"n": "Tongva", "ll": [-118.2, 34.0], "a": "ca"}, {"n": "Kumeyaay", "ll": [-116.8, 32.8], "a": "ca"}],
+    tribeAreas: {"ne": "#2a78d6", "se": "#1baf7a", "pl": "#c98a00", "sw": "#e34948", "gb": "#a0662d", "pt": "#6250d6", "nw": "#008300", "ca": "#d6589a"},
     cards: [
       { t: "Pueblo halkları (Güneybatı)", d: "Kerpiçten çok katlı köyler kurdular. New Mexico'daki Taos Pueblo yaklaşık 1.000 yıldır kesintisiz yaşanan bir yer.", img: "taos" },
-      { t: "Ova halkları", d: "Lakota, Cheyenne, Comanche. Bizonu avlayıp her parçasını kullanan, bizon sürülerinin peşinden at üstünde dolaşan kültürler. Filmlerdeki “tipi” çadırı onlarındır.", img: "tipi" },
+      { t: "Ova halkları ve at", d: "Lakota, Cheyenne, Comanche: bizonu avlayıp her parçasını kullanan halklar. Ama at aslında Avrupa'dan geldi! Amerika'nın yerli atları buzul çağının sonunda yok olmuştu. İspanyollar 1500'lerde atı yeniden getirdi. 1680'deki Pueblo İsyanı'ndan sonra kaçan ve takas edilen atlar ovalara yayıldı. Ova halkları 1700'lerde usta binicilere dönüştü. Yani filmlerdeki atlı bizon avı yaklaşık 150 yıllık bir dönemin görüntüsüdür. Ondan önce bizon yaya avlanır, yükler köpeklere çektirilirdi.", img: "tipi" },
       { t: "Iroquois Konfederasyonu", d: "Altı ulusun barış içinde birleştiği, yazısız bir anayasası olan ittifak. Bazı tarihçiler ABD'nin kurucularını etkilediğini düşünür.", img: "iroquois" },
       { t: "Gözyaşı Yolu", d: "1830'larda Cherokee gibi halklar topraklarından zorla sürüldü. Yolda binlerce kişi öldü. ABD tarihinin karanlık sayfalarından biri.", img: "trail_of_tears" },
     ],
-    body: ["Bugün 570'ten fazla yerli ulus federal olarak tanınıyor. Birçoğunun kendi toprakları (reservation), kendi hükümeti ve polisi var. En büyüğü Navajo Ulusu, birkaç Avrupa ülkesinden daha büyük."],
+    body: [
+      "Haritada Avrupalılarla ilk temas döneminde (1600-1700'ler) bazı yerli halkların yaklaşık yurtları görünüyor. Renkler kültür bölgelerini gösterir. Yakınlaştırdıkça isimler büyür. Pek çok halk sonradan topraklarından zorla sürüldü, bu yüzden bugünkü yerleri farklı. Alaska'daki İnuit, Yupik, Aleut ve Tlingit halkları ile Hawaii'nin yerlileri (Kānaka Maoli) haritanın dışında kalıyor.",
+      "<ul class=\"legend tribe-legend\"><li><i style='background:#2a78d6'></i>Kuzeydoğu ormanları</li><li><i style='background:#1baf7a'></i>Güneydoğu</li><li><i style='background:#c98a00'></i>Büyük Ovalar</li><li><i style='background:#e34948'></i>Güneybatı</li><li><i style='background:#a0662d'></i>Büyük Havza</li><li><i style='background:#6250d6'></i>Plato</li><li><i style='background:#008300'></i>Kuzeybatı kıyısı</li><li><i style='background:#d6589a'></i>Kaliforniya</li></ul>",
+      "Bugün 570'ten fazla yerli ulus federal olarak tanınıyor. Birçoğunun kendi toprakları (reservation), kendi hükümeti ve polisi var. En büyüğü Navajo Ulusu, birkaç Avrupa ülkesinden daha büyük."
+    ],
   },
   {
     id: "avrupalilar", music: "fife", part: "Bölüm 2 · Tarih", title: "Okyanusun öte yakasından gelenler",
-    lead: "1492'den sonra İspanyollar, Fransızlar, Hollandalılar ve İngilizler birbiri ardına geldi.",
+    lead: "1492'den sonra İspanyollar, Fransızlar, Hollandalılar, İsveçliler ve İngilizler birbiri ardına geldi. Haritadaki bayraklara dokun.",
     mapScene: "europeans",
-    scene: "mayflower",
+    critters: [{"f": "es", "ll": [-81.31, 29.9], "l": "1565 St. Augustine", "n": "İspanya · St. Augustine (1565)", "d": "Florida, Teksas, Güneybatı ve Kaliforniya uzun süre İspanyol'du. Bayrak: Burgonya Haçı.", "a": "flag"}, {"f": "es", "ll": [-105.94, 35.69], "l": "1610 Santa Fe", "n": "İspanya · Santa Fe (1610)", "d": "ABD'nin hâlâ kullanılan en eski başkent şehri.", "a": "flag"}, {"f": "fr", "ll": [-71.21, 46.81], "l": "1608 Québec", "n": "Fransa · Québec (1608)", "d": "Fransızlar kürk ticareti için Büyük Göller ve Mississippi boyunca yayıldı.", "a": "flag"}, {"f": "fr", "ll": [-90.07, 29.95], "l": "1718 New Orleans", "n": "Fransa · New Orleans (1718)", "d": "Louisiana adını Kral XIV. Louis'den alır. 1803'te ABD'ye satıldı.", "a": "flag"}, {"f": "en", "ll": [-76.78, 37.21], "l": "1607 Jamestown", "n": "İngiltere · Jamestown (1607)", "d": "İlk kalıcı İngiliz yerleşimi. Bayrak: Aziz George Haçı.", "a": "flag"}, {"f": "en", "ll": [-70.66, 41.96], "l": "1620 Plymouth", "n": "İngiltere · Plymouth (1620)", "d": "Mayflower yolcularının kurduğu koloni.", "a": "flag"}, {"f": "nl", "ll": [-74.01, 40.71], "l": "1626 Yeni Amsterdam", "n": "Hollanda · Yeni Amsterdam (1626)", "d": "Bugünkü New York. Brooklyn ve Harlem isimleri Hollandaca'dan gelir.", "a": "flag"}, {"f": "se", "ll": [-75.56, 39.74], "l": "1638 Yeni İsveç", "n": "İsveç · Fort Christina (1638)", "d": "Delaware'de kısa ömürlü İsveç kolonisi. Amerika'ya kütük ev (log cabin) geleneğini getirdikleri söylenir.", "a": "flag"}],
     cards: [
       { t: "1565 · St. Augustine", d: "İspanyolların Florida'da kurduğu şehir. Bugünkü ABD topraklarında Avrupalıların kurduğu, kesintisiz yaşanan en eski yer.", img: "castillo" },
       { t: "1607 · Jamestown", d: "Virginia'da ilk kalıcı İngiliz yerleşimi. İlk kış açlık ve hastalıkla geçti. 1619'da buraya ilk köleleştirilmiş Afrikalılar getirildi.", img: "jamestown" },
       { t: "1620 · Mayflower", d: "Dinî baskıdan kaçan 102 yolcu 66 günlük bir yolculukla Plymouth'a ulaştı. Onlara “Hacılar” (Pilgrims) denir.", img: "mayflower" },
       { t: "1626 · Yeni Amsterdam", d: "Hollandalılar Manhattan'da bir ticaret kasabası kurdu. İngilizler 1664'te ele geçirip adını New York yaptı." },
+      { t: "1741 · Rus Alaska'sı", d: "Ruslar Bering Boğazı'nı geçip Alaska'da kürk ticareti istasyonları kurdu. 1867'de ABD Alaska'yı Rusya'dan 7,2 milyon dolara satın aldı." },
     ],
   },
   {
@@ -48,13 +51,13 @@ window.PAGES.push(
       "Koloniciler kendilerini İngiliz sayıyordu. Ama Londra'daki mecliste tek bir temsilcileri yoktu ve buna rağmen vergi ödüyorlardı. Meşhur slogan buradan doğdu: <b>“Temsil yoksa vergi de yok!”</b> (No taxation without representation)",
     ],
     image: "tea_party",
-    culture: { t: "Boston Çay Partisi (1773)", d: ["Çay vergisine kızan Bostonlular bir gece kılık değiştirip limandaki gemilere çıktı ve 342 sandık çayı denize döktü. Bu “parti” devrimin fitilini ateşledi."] },
+    culture: { t: "Boston Çay Partisi (1773)", d: ["16 Aralık 1773 gecesi çay vergisine kızan “Özgürlüğün Oğulları” (Sons of Liberty) limandaki üç gemiye çıktı ve 342 sandık çayı denize döktü. Bu “parti” devrimin fitilini ateşledi.", "Katılanların çoğu yüzlerini isle ve boyayla karartıp battaniyelere sarınarak <b>Mohawk yerlisi kılığına</b> girdi. Bu kaba bir kılıktı, kimseyi gerçekten kandırmıyordu ama iki işe yaradı: Kimliklerini gizleyip ağır cezadan korunmak ve artık kendilerini İngiliz değil, bu topraklara ait “Amerikalılar” olarak gördüklerini sembolik olarak göstermek."] },
   },
   {
     id: "isyan-hakki", music: "yankee", part: "Bölüm 2 · Tarih", title: "İsyan hakkı: 4 Temmuz 1776",
     lead: "“Bütün insanlar eşit yaratılmıştır…”",
     camera: { center: [-75.15, 39.95], zoom: 13, pitch: 45 },
-    scene: "bell",
+    image: "declaration",
     body: [
       "1775'te Lexington'da ilk kurşunlar atıldı. Bir yıl sonra Philadelphia'da toplanan temsilciler <b>Bağımsızlık Bildirgesi</b>'ni kabul etti. Metnin büyük kısmını Thomas Jefferson yazdı.",
       "Bildirgenin en devrimci fikri şuydu: Bir hükümet halkın haklarını çiğnerse, halkın onu değiştirme ya da kaldırma hakkı vardır. Yani bir tür <b>isyan hakkı</b>.",
@@ -101,7 +104,6 @@ window.PAGES.push(
     id: "beyaz-saray-yangini", music: "grenadiers", part: "Bölüm 2 · Tarih", title: "Beyaz Saray yanıyor!",
     lead: "1814'te İngiliz askerleri Washington'a girip başkanlık konağını ateşe verdi.",
     camera: { center: [-77.0365, 38.8977], zoom: 15.5, pitch: 55, bearing: -20 },
-    scene: "whfire",
     body: [
       "1812 Savaşı'nda ABD ile İngiltere yeniden karşı karşıya geldi. 24 Ağustos 1814'te İngilizler başkente girdi, Kongre binasını ve başkanlık konağını yaktı.",
       "First Lady Dolley Madison kaçmadan önce George Washington'un dev portresini çerçevesinden kestirip kurtardı. Ertesi gün kopan şiddetli bir fırtına yangınları söndürdü.",
@@ -152,6 +154,29 @@ window.PAGES.push(
     culture: { t: "Bugün hâlâ hissediliyor", d: ["Savaş alanları bugün milli park. Binlerce kişi hobi olarak dönemin üniformalarını giyip muharebeleri canlandırır (reenactment). Konfederasyon bayrağı ve heykelleri ise hâlâ hararetli tartışma konusu: Kimine göre Güney mirası, kimine göre köleliğin simgesi. Bu konuyu açarken dikkatli ol."] },
   },
   {
+    id: "lincoln-suikasti", music: "m_amazing", part: "Bölüm 2 · Tarih", title: "Ford Tiyatrosu, 14 Nisan 1865", tocTitle: "Lincoln suikastı",
+    lead: "Savaş biteli beş gün olmuştu. Başkan Lincoln o akşam bir komedi oyununa gitti.",
+    camera: { center: [-77.0257, 38.8967], zoom: 15.2, pitch: 55, bearing: 20 },
+    states: { mode: "civilwar" },
+    image: "lincoln_assassination",
+    facts: [["9 Nisan", "Güney teslim oldu"], ["14 Nisan", "suikast"], ["2.600 km", "cenaze treni"]],
+    body: [
+      "9 Nisan 1865'te Güney'in komutanı General Lee, Virginia'daki Appomattox'ta teslim oldu. Washington'da sevinç vardı. Beş gün sonra, Paskalya'dan önceki cuma akşamı, Lincoln ve eşi <b>Ford Tiyatrosu</b>'nda <i>Our American Cousin</i> adlı komediyi izliyordu.",
+      "Oyunun ortasında Güney'e sempati duyan ünlü bir aktör, <b>John Wilkes Booth</b>, başkanın locasına girip onu başından vurdu. Sahneye atladı ve kaçtı. Lincoln, sokağın karşısındaki bir evde ertesi sabah hayatını kaybetti. Suikaste kurban giden ilk ABD başkanıydı.",
+      "Booth 12 gün sonra Virginia'da bir ahırda yakalanırken öldürüldü. Lincoln'ün naaşı bir cenaze treniyle 2.600 km yol alarak memleketi Illinois'e götürüldü. Yol boyunca milyonlarca insan raylara dizildi.",
+      "Lincoln'ün başlattığı iş tamamlandı: Aralık 1865'te Anayasa'nın 13. maddesi köleliği bütün ülkede yasakladı.",
+    ],
+    spots: [
+      { n: "Ford Tiyatrosu", lat: 38.8967, lng: -77.0257, heading: 90, range: 400, tilt: 60 },
+      { n: "Petersen Evi (Lincoln'ün öldüğü ev)", lat: 38.8968, lng: -77.0260, heading: 270, range: 300, tilt: 60 },
+      { n: "Lincoln Anıtı", lat: 38.8893, lng: -77.0502, heading: 270, range: 500, tilt: 60 },
+    ],
+    culture: { t: "Suikaste kurban giden dört başkan", d: [
+      "Lincoln (1865), James Garfield (1881), William McKinley (1901) ve John F. Kennedy (1963). Bu yüzden ABD başkanları bugün Gizli Servis (Secret Service) tarafından korunur. Bu birim ilginç şekilde Lincoln'ün öldüğü gün sahte parayla mücadele için kurulmuştu.",
+    ] },
+    tip: "Ford Tiyatrosu bugün hâlâ çalışan bir tiyatro ve müze. Lincoln'ün oturduğu loca olduğu gibi korunuyor. Bilet ücretsiz ama önceden ayırtmak gerekir.",
+  },
+  {
     id: "demiryolu", music: "johnny", part: "Bölüm 2 · Tarih", title: "Okyanustan okyanusa demiryolu",
     lead: "10 Mayıs 1869'da doğudan ve batıdan döşenen iki hat Utah'ta buluştu.",
     mapScene: "railroad",
@@ -162,7 +187,33 @@ window.PAGES.push(
     ],
   },
   {
-    id: "buyuk-yangin", music: null, part: "Bölüm 2 · Tarih", title: "Büyük Chicago Yangını",
+    id: "vahsi-bati", music: "m_clementine", part: "Bölüm 2 · Tarih", title: "Altına hücum ve Vahşi Batı",
+    lead: "Kovboylar, şerifler, altın arayıcıları… ve filmlerin anlatmadığı taraf.",
+    camera: { center: [-108, 40], zoom: 4, pitch: 20 },
+    states: { mode: "growth", year: 1898 },
+    image: "gold_rush",
+    critters: [
+      { e: "⛏️", ll: [-120.89, 38.8], n: "Sutter's Mill, 1848", a: "bob", s: "fx:ding", d: "Kaliforniya'da ilk altın burada bulundu. Bir yılda 300 bin kişi akın etti." },
+      { e: "🤠", ll: [-100.02, 37.75], n: "Dodge City, Kansas", a: "walk", s: "fx:gallop", d: "Kovboy kasabalarının en ünlüsü: salonlar, şerifler, sığır sürüleri." },
+      { e: "🐂", ll: [-97.4, 33.5], n: "Chisholm Yolu", a: "walk", s: "s_cow", d: "Teksas'tan Kansas'taki tren istasyonlarına milyonlarca sığır yürütüldü." },
+      { e: "🔫", ll: [-110.07, 31.71], n: "Tombstone, Arizona", a: "bob", s: "fx:shot", d: "1881'deki ünlü OK Corral çatışması sadece 30 saniye sürdü." },
+      { e: "⚔️", ll: [-107.43, 45.57], n: "Little Bighorn, 1876", a: "bob", s: "fx:volley", d: "Lakota ve Şayen savaşçıları General Custer'ın birliğini yendi." },
+      { e: "🦬", ll: [-101.5, 44.2], n: "Bizon sürüleri", a: "walk", s: "s_bison", d: "30 milyondan 1889'da birkaç yüze indi." },
+    ],
+    body: [
+      "Ocak 1848'de Kaliforniya'da bir değirmen kanalında altın parıldadı. Haber yayılınca dünyanın dört bir yanından yaklaşık 300 bin kişi batıya koştu. Onlara 1849'da geldikleri için <b>“forty-niners”</b> denir. San Francisco iki yılda bin kişilik bir köyden 25 bin kişilik bir şehre dönüştü.",
+      "1862'deki <b>Homestead Yasası</b>, batıda beş yıl çiftçilik yapana 160 akre (yaklaşık 650 dönüm) toprağı neredeyse bedavaya verdi. Demiryolu tamamlanınca ovalar hızla doldu. Teksas'tan Kansas'a sığır süren kovboyların önemli bir kısmı Meksikalı <i>vaquero</i>'lar ve özgürlüğüne yeni kavuşmuş Siyah Amerikalılardı.",
+      "Salonlar, şerifler, Jesse James ve Billy the Kid gibi kanun kaçakları gerçekti. Ama silahlı düellolar romanların ve Hollywood westernlerinin anlattığı kadar sık değildi.",
+      "Hikâyenin acı tarafı da var: Bizonlar neredeyse tamamen yok edildi, yerli halklar savaşlar ve anlaşmalarla topraklarından edilip rezervasyonlara yerleştirildi. Little Bighorn zaferinden 14 yıl sonra, 1890'da Wounded Knee'de yüzlerce Lakota öldürüldü. Aynı yıl hükümet “sınır” (frontier) bölgesinin kapandığını ilan etti.",
+    ],
+    cards: [
+      { t: "Kovboy", d: "Kovboy kültürü bugün de yaşıyor: Teksas ve Wyoming'de kovboy çizmesi ve şapkası günlük kıyafet. “Howdy!” selamı oradan.", img: "cowboy" },
+      { t: "Little Bighorn", d: "Sitting Bull ve Crazy Horse'un liderliğinde yerlilerin en büyük zaferi. Savaş alanı bugün Montana'da bir milli anıt.", img: "little_bighorn" },
+    ],
+    tip: "“Oh My Darling, Clementine” şarkısı (şu an çalan) altına hücum döneminde bir madencinin kızını anlatır. Amerikan çocukları bu şarkıyı hâlâ okulda öğrenir.",
+  },
+  {
+    id: "buyuk-yangin", music: "m_amazing", part: "Bölüm 2 · Tarih", title: "Büyük Chicago Yangını",
     lead: "1871'de iki gün süren yangın, ahşap evlerle dolu Chicago'nun kalbini kül etti.",
     mapScene: "chicagofire",
     image: "chicago_fire",
@@ -174,6 +225,7 @@ window.PAGES.push(
   },
   {
     id: "umuda-davet", music: "america", part: "Bölüm 2 · Tarih", title: "Umuda davet: Özgürlük Heykeli",
+    video: {"k": "v_nyc1905", "c": "1905'te New York sokakları: göçmen gemilerinin vardığı şehir"},
     lead: "1886'dan beri New York limanında, meşalesi elinde bir kadın gelenleri karşılıyor.",
     camera: { center: [-74.0445, 40.6892], zoom: 14.5, pitch: 60, bearing: 30 },
     image: "statue",
@@ -188,17 +240,170 @@ window.PAGES.push(
     ],
   },
   {
-    id: "modern-cag", music: "sousa", part: "Bölüm 2 · Tarih", title: "20. yüzyıl ve sonrası",
-    lead: "Bir asırda dünyanın en büyük ekonomisi ve süper gücü.",
-    camera: { center: [-95, 38], zoom: 3 },
-    scene: "rocket",
+    id: "buyuk-buhran", music: "m_tinroof", part: "Bölüm 2 · Tarih", title: "Büyük Buhran (1929–1939)",
+    lead: "Borsa bir günde çöktü. Toz fırtınaları çiftlikleri yuttu. Bir başkan radyodan halka seslendi.",
+    camera: { center: [-96, 38], zoom: 3.8 },
+    image: "depression",
+    critters: [
+      { e: "📉", ll: [-74.01, 40.706], n: "Wall Street, 29 Ekim 1929", a: "bob", s: "fx:buzz", d: "“Kara Salı”: borsa çöktü, milyonlarca insanın birikimi buharlaştı." },
+      { e: "🌪️", ll: [-101.5, 36.6], n: "Toz Çanağı (Dust Bowl)", a: "sway", s: "fx:hiss", d: "Kuraklık ve aşırı sürülen topraklar dev toz fırtınalarına dönüştü." },
+      { e: "🚗", ll: [-110, 35.2], n: "Route 66'da göç", a: "walk", s: "fx:engine", d: "Ovalardan kaçan aileler eşyalarını arabalarına yükleyip Kaliforniya'ya gitti." },
+      { e: "🏗️", ll: [-114.74, 36.02], n: "Hoover Barajı", a: "bob", s: "fx:boom", d: "Buhran yıllarında binlerce kişiye iş veren dev bayındırlık projesi." },
+    ],
+    body: [
+      "1920'ler çılgın bir refah dönemiydi: caz, otomobil, radyo ve borsa. Ama 29 Ekim 1929'da, <b>“Kara Salı”</b>da borsa çöktü. Ardından yaklaşık 9 bin banka battı. İşsizlik %25'e çıktı. Şehirlerde ekmek kuyrukları ve evsizlerin kurduğu barakalar belirdi.",
+      "Aynı yıllarda Büyük Ovalar'da kuraklık başladı. Aşırı sürülmüş topraklar rüzgârla havalandı ve gökyüzünü karartan toz fırtınalarına dönüştü. Bu bölgeye <b>Toz Çanağı</b> (Dust Bowl) dendi. Milyonlarca kişi ovaları terk etti, pek çoğu Route 66'dan Kaliforniya'ya gitti.",
+      "1932'de seçilen <b>Franklin D. Roosevelt</b> “New Deal” (Yeni Düzen) programını başlattı: Sosyal güvenlik, banka mevduat sigortası ve dev bayındırlık projeleri. Hoover Barajı ve Golden Gate Köprüsü bu yıllarda yapıldı. Roosevelt radyodan halka “ocak başı sohbetleri” ile seslendi.",
+    ],
     cards: [
-      { t: "1929 · Büyük Buhran", d: "Borsa çöktü, milyonlar işsiz kaldı. Başkan Roosevelt'in “New Deal” programı devletin ekonomideki rolünü büyüttü.", img: "depression" },
-      { t: "1941–45 · II. Dünya Savaşı", d: "Pearl Harbor baskınından sonra ABD savaşa girdi ve savaştan süper güç olarak çıktı. Ardından Sovyetlerle Soğuk Savaş başladı." },
-      { t: "1963 · “Bir hayalim var”", d: "Martin Luther King Jr. Washington'da 250 bin kişiye seslendi. 1964'te ırk ayrımcılığını yasaklayan Sivil Haklar Yasası çıktı.", img: "mlk" },
-      { t: "1969 · Ay'a ilk adım", d: "Apollo 11 ile Neil Armstrong Ay'a ayak bastı: “İnsan için küçük, insanlık için dev bir adım.”", img: "moon" },
-      { t: "2001 · 11 Eylül", d: "New York'taki İkiz Kuleler'e yapılan saldırılar ülkeyi derinden sarstı. Yerlerinde bugün bir anıt ve One World Trade Center var.", img: "wtc_memorial" },
-      { t: "2026 · 250. yaş", d: "ABD bu yıl 4 Temmuz'da bağımsızlığının 250. yılını kutladı." },
+      { t: "Göçmen Anne", d: "Dorothea Lange'ın 1936'da çektiği bu fotoğraf, Buhran'ın simgesi oldu. Fotoğraftaki anne 32 yaşındaydı ve yedi çocuğu vardı.", img: "depression" },
+      { t: "Toz fırtınaları", d: "1934'teki bir fırtınanın tozu New York'a kadar ulaştı. 1935'teki “Kara Pazar” fırtınası ise gündüzü geceye çevirdi.", img: "dust_bowl" },
+    ],
+    culture: { t: "Buhran çocukları", d: [
+      "Buhran'ı yaşayan kuşak, hayatı boyunca hiçbir şeyi israf etmedi: Alüminyum folyoyu yıkayıp yeniden kullanmak, ekmek kırıntısını saklamak… Bu tutum, bizim büyükanne ve büyükbabalarımızın tutumuna çok benzer. Bugün Amerikalılar tutumlu birine “Depression-era” alışkanlıkları var der.",
+    ] },
+    tip: "1929 krizi genç Türkiye Cumhuriyeti'ni de vurdu: Tarım ürünlerinin fiyatları çöktü ve Türkiye bu yıllarda devletçilik politikasına yöneldi.",
+  },
+  {
+    id: "ikinci-dunya-savasi", music: "m_semperfi", part: "Bölüm 2 · Tarih", title: "II. Dünya Savaşı (1941–1945)",
+    lead: "Bir pazar sabahı Hawaii'de bombalar düştü ve Amerika savaşa girdi.",
+    camera: { center: [-80, 33], zoom: 2.1 },
+    image: "pearl_harbor",
+    critters: [
+      { e: "💥", ll: [-157.95, 21.36], n: "Pearl Harbor, 7 Aralık 1941", a: "bob", s: "fx:boom", d: "Japonya'nın baskınında 2.400'den fazla Amerikalı öldü." },
+      { e: "🏭", ll: [-83.05, 42.33], n: "Detroit: Demokrasinin Cephaneliği", a: "bob", s: "fx:engine", d: "Otomobil fabrikaları tank ve uçak üretmeye başladı." },
+      { e: "⚓", ll: [-0.87, 49.37], n: "Normandiya, 6 Haziran 1944", a: "bob", s: "fx:volley", d: "D-Day: tarihin en büyük deniz çıkarması." },
+    ],
+    body: [
+      "ABD savaşın ilk iki yılında tarafsız kaldı. 7 Aralık 1941 sabahı Japonya, Hawaii'deki <b>Pearl Harbor</b> deniz üssüne baskın düzenledi. Roosevelt bu günü “utançla anılacak bir gün” diye tanımladı ve ABD savaşa girdi.",
+      "16 milyon Amerikalı askere alındı. Fabrikalar otomobil yerine tank, uçak ve gemi üretti. Erkekler cepheye gidince milyonlarca kadın fabrikalarda çalışmaya başladı. Onların simgesi kolunu sıvamış <b>“Perçinci Rosie”</b> oldu.",
+      "Karanlık bir sayfa da var: Batı Kıyısı'ndaki yaklaşık 120 bin Japon kökenli Amerikalı, çoğu ABD vatandaşı olduğu halde kamplara kapatıldı. ABD hükümeti 1988'de resmen özür diledi ve tazminat ödedi.",
+      "6 Haziran 1944'te Müttefikler Normandiya'ya çıktı (D-Day). Almanya Mayıs 1945'te teslim oldu. Ağustos 1945'te Hiroşima ve Nagazaki'ye atom bombası atıldı ve Japonya teslim oldu. ABD savaştan dünyanın en güçlü ülkesi olarak çıktı.",
+    ],
+    cards: [
+      { t: "D-Day", d: "Normandiya sahillerine bir günde 150 binden fazla asker çıktı. Amerikalılar için savaşın en çok anılan günü.", img: "d_day" },
+      { t: "Iwo Jima'da bayrak", d: "1945'te bir Pasifik adasında bayrak diken askerlerin fotoğrafı. Washington'un hemen yanındaki Deniz Piyadeleri Anıtı bu kareden yapıldı.", img: "iwo_jima" },
+      { t: "Perçinci Rosie", d: "“We Can Do It!” (Yapabiliriz!) posteri bugün kadınların güç sembolü.", img: "rosie" },
+    ],
+    culture: { t: "Türkiye ile bağ", d: [
+      "Savaştan sonra 1947'de <b>Truman Doktrini</b> ile ABD, Türkiye ve Yunanistan'a askerî ve ekonomik yardım başlattı. Ardından Marshall Planı geldi. Türkiye 1950'de Kore'ye asker gönderdi ve 1952'de NATO'ya katıldı.",
+    ] },
+    tip: "Savaşa katılan kuşağa Amerika'da <b>“Greatest Generation”</b> (en büyük kuşak) denir. Gazilere “Thank you for your service” (hizmetiniz için teşekkürler) demek yaygın bir nezakettir.",
+  },
+  {
+    id: "soguk-savas", music: "m_washpost", part: "Bölüm 2 · Tarih", title: "Soğuk Savaş, Ay ve Vietnam",
+    lead: "İki süper güç 45 yıl boyunca birbirine hiç doğrudan ateş açmadan yarıştı.",
+    video: { k: "v_apollo", c: "Apollo 11 fırlatılıyor, 16 Temmuz 1969" },
+    camera: { center: [-35, 38], zoom: 2.1 },
+    critters: [
+      { e: "🚀", ll: [-80.6, 28.5], n: "Cape Canaveral", a: "bob", s: "fx:rumble", d: "Apollo roketleri buradan Ay'a fırlatıldı." },
+      { e: "🚢", ll: [-79.5, 22.0], n: "Küba Füze Krizi, 1962", a: "bob", s: "fx:buzz", d: "Dünya 13 gün boyunca nükleer savaşın eşiğine geldi." },
+      { e: "🧱", ll: [13.4, 52.5], n: "Berlin Duvarı", a: "bob", s: "fx:boom", d: "1961'de yapıldı, 1989'da yıkıldı." },
+    ],
+    body: [
+      "1947'den 1991'e kadar ABD ve Sovyetler Birliği dünyayı iki kampa böldü. Nükleer silah yarışı yüzünden Amerikan okullarında çocuklar sıraların altına saklanma tatbikatı yaptı. Ülke içinde “Kızıl Korku” ile komünist avına çıkıldı.",
+      "1962 Ekim'inde Sovyetler'in Küba'ya füze yerleştirdiği anlaşıldı. 13 gün süren <b>Küba Füze Krizi</b> nükleer savaşa en çok yaklaşılan an oldu. Anlaşmanın gizli bir parçası olarak ABD de Türkiye'deki Jüpiter füzelerini geri çekti.",
+      "Uzay yarışını 1957'de Sovyetler'in Sputnik uydusu başlattı. Başkan Kennedy on yıl içinde Ay'a insan gönderme sözü verdi ve 20 Temmuz 1969'da Neil Armstrong Ay'a ayak bastı: <i>“İnsan için küçük, insanlık için dev bir adım.”</i>",
+      "<b>Vietnam Savaşı</b>nda 1965'ten sonra yüz binlerce Amerikan askeri savaştı ve 58 binden fazlası öldü. Zorunlu askerlik ve televizyondaki görüntüler büyük protestolara yol açtı. ABD 1973'te çekildi, Güney Vietnam 1975'te düştü. 1989'da Berlin Duvarı yıkıldı, 1991'de Sovyetler dağıldı.",
+    ],
+    cards: [
+      { t: "Ay'a iniş", d: "Dünyada yaklaşık 600 milyon kişi canlı izledi. Ay'da bugün hâlâ altı Amerikan bayrağı var.", img: "moon" },
+      { t: "Vietnam Gazileri Anıtı", d: "Washington'daki siyah granit duvarda 58 binden fazla isim yazılı. Ziyaretçiler isimlerin üzerine kâğıt koyup karakalemle kopyasını alır.", img: "vietnam_memorial" },
+      { t: "Berlin Duvarı", d: "Başkan Reagan 1987'de duvarın önünde seslendi: “Bay Gorbaçov, yıkın bu duvarı!”", img: "berlin_wall" },
+    ],
+    spots: [
+      { n: "Vietnam Gazileri Anıtı", lat: 38.8913, lng: -77.0477, heading: 0, range: 400, tilt: 60 },
+      { n: "Kennedy Uzay Merkezi", lat: 28.5729, lng: -80.649, heading: 0, range: 1500, tilt: 60 },
+    ],
+    tip: "Kore Savaşı'nda (1950–53) Türk tugayı Amerikan askerleriyle omuz omuza savaştı. Kunuri Muharebesi Amerikan askerî tarihinde de anılır.",
+  },
+  {
+    id: "kennedy-suikasti", music: "m_shenandoah", part: "Bölüm 2 · Tarih", title: "Dallas, 22 Kasım 1963", tocTitle: "Kennedy suikastı",
+    lead: "Bütün bir kuşak, haberi duyduğu anda nerede olduğunu hâlâ hatırlıyor.",
+    camera: { center: [-96.8084, 32.7788], zoom: 16, pitch: 60, bearing: 300 },
+    image: "jfk",
+    body: [
+      "John F. Kennedy 1960'ta 43 yaşında seçildi: Seçilen en genç başkan ve ilk Katolik başkandı. Televizyondaki ilk başkanlık tartışmaları, genç ailesi ve <i>“Ülkenin senin için ne yapabileceğini değil, senin ülken için ne yapabileceğini sor”</i> sözüyle bir umut sembolü oldu.",
+      "22 Kasım 1963'te Kennedy, Dallas'ta üstü açık bir arabayla halkı selamlıyordu. Dealey Plaza'dan geçerken eski bir okul kitabı deposunun altıncı katından ateş edildi. Başkan kısa süre sonra öldü. Yardımcısı Lyndon Johnson, başkanlık uçağında yemin etti.",
+      "Şüpheli <b>Lee Harvey Oswald</b> yakalandı, ama iki gün sonra polis karakolunda canlı yayında Jack Ruby tarafından vuruldu. Bu yüzden suikast hakkındaki komplo teorileri bugün bile bitmedi.",
+      "1968 de acı bir yıl oldu: Nisan'da Martin Luther King Jr., Haziran'da Kennedy'nin kardeşi Robert F. Kennedy suikaste kurban gitti.",
+    ],
+    spots: [
+      { n: "Dealey Plaza ve Altıncı Kat Müzesi", lat: 32.7798, lng: -96.8084, heading: 300, range: 400, tilt: 60 },
+      { n: "Arlington'daki ebedî ateş", lat: 38.8816, lng: -77.0716, heading: 270, range: 400, tilt: 60 },
+    ],
+    cards: [
+      { t: "Altıncı Kat Müzesi", d: "Atışların yapıldığı depo binası bugün Kennedy'nin hayatını ve ölümünü anlatan bir müze.", img: "dealey" },
+    ],
+    tip: "Amerikalılar “Kennedy öldürüldüğünde neredeydin?” sorusunu, bizim kuşakların büyük depremler için sorduğu gibi sorar. Bir sonraki kuşak için bu soru 11 Eylül oldu.",
+  },
+  {
+    id: "sivil-haklar", music: "m_swinglow", part: "Bölüm 2 · Tarih", title: "“Bir hayalim var”: Sivil haklar",
+    lead: "Bir otobüs koltuğu, bir köprü ve bir konuşma ülkeyi değiştirdi.",
+    camera: { center: [-84, 35], zoom: 4.6, pitch: 20 },
+    image: "mlk",
+    critters: [
+      { e: "🚌", ll: [-86.3, 32.38], n: "Montgomery, 1955", a: "walk", s: "fx:horn", d: "Rosa Parks otobüste yerini vermeyi reddetti. 381 gün süren otobüs boykotu başladı." },
+      { e: "🌉", ll: [-87.02, 32.41], n: "Selma, 1965", a: "bob", d: "“Kanlı Pazar”: barışçıl yürüyüşçülere köprüde saldırıldı." },
+      { e: "🎤", ll: [-77.05, 38.89], n: "Washington, 1963", a: "bob", s: "fx:ding", d: "250 bin kişi Lincoln Anıtı önünde toplandı." },
+      { e: "🕯️", ll: [-90.06, 35.13], n: "Memphis, 4 Nisan 1968", a: "bob", d: "King, Lorraine Motel'in balkonunda vuruldu." },
+    ],
+    body: [
+      "Kölelik bitse de Güney eyaletlerinde <b>Jim Crow</b> denen yasalarla Siyah Amerikalılar okulda, otobüste, lokantada, hatta çeşmede beyazlardan ayrıldı. Oy kullanmaları da çeşitli engellerle fiilen önlendi.",
+      "1955'te Montgomery'de terzi <b>Rosa Parks</b> otobüste yerini beyaz bir yolcuya vermeyi reddetti ve tutuklandı. Siyah halk 381 gün boyunca otobüslere binmedi. Boykotu 26 yaşındaki bir papaz yönetti: <b>Martin Luther King Jr.</b>",
+      "King, Gandhi'den esinlenen şiddetsiz direnişi savundu. 1963'te Washington'da Lincoln Anıtı'nın önünde 250 bin kişiye <i>“Bir hayalim var”</i> konuşmasını yaptı. 1964'te ayrımcılığı yasaklayan Sivil Haklar Yasası, 1965'te Oy Hakkı Yasası çıktı.",
+      "4 Nisan 1968'de King, Memphis'te bir motel balkonunda suikaste kurban gitti. Bugün ocak ayının üçüncü pazartesisi onun adına federal tatil. 2008'de Barack Obama ilk Siyah başkan seçildi.",
+    ],
+    cards: [
+      { t: "Rosa Parks", d: "“Sivil hakların annesi”. Bindiği otobüs bugün Detroit yakınındaki Henry Ford Müzesi'nde.", img: "rosa_parks" },
+      { t: "Washington Yürüyüşü", d: "28 Ağustos 1963. Konuşmanın yapıldığı basamakta bugün bir yazıt var.", img: "march_washington" },
+      { t: "Selma", d: "Edmund Pettus Köprüsü'ndeki saldırının görüntüleri televizyonda bütün ülkeyi sarstı.", img: "selma" },
+    ],
+    spots: [
+      { n: "Ulusal Sivil Haklar Müzesi (Lorraine Motel)", lat: 35.1345, lng: -90.0577, heading: 90, range: 300, tilt: 60 },
+      { n: "Edmund Pettus Köprüsü", lat: 32.4054, lng: -87.0187, heading: 180, range: 500, tilt: 60 },
+      { n: "Martin Luther King Jr. Anıtı", lat: 38.8862, lng: -77.0442, heading: 270, range: 300, tilt: 60 },
+    ],
+    culture: { t: "Bugün ırk konusunda nasıl konuşulur?", d: [
+      "Irk, Amerika'da hâlâ en hassas konulardan biri. “African American” ya da “Black” demek uygundur. “Colored” gibi eski ifadeler ise çok kaba kabul edilir. N harfiyle başlayan aşağılayıcı kelimeyi, şarkı sözünde geçse bile asla kullanma.",
+      "Birinin “nereli” olduğunu ten rengine bakarak sorma (“Where are you really from?”). Amerika'da doğmuş olabilir ve bu soru onu yabancı gibi hissettirir.",
+    ] },
+  },
+  {
+    id: "11-eylul", music: "america", part: "Bölüm 2 · Tarih", title: "11 Eylül ve sonrası",
+    lead: "Bir salı sabahı, masmavi bir gökyüzü ve her şeyi değiştiren 102 dakika.",
+    camera: { center: [-74.0134, 40.7115], zoom: 15, pitch: 60, bearing: 30 },
+    image: "wtc_memorial",
+    body: [
+      "11 Eylül 2001 sabahı El Kaide'ye bağlı 19 kişi dört yolcu uçağını kaçırdı. İki uçak New York'taki Dünya Ticaret Merkezi'nin <b>İkiz Kuleleri</b>'ne, biri Washington'daki Pentagon'a çarptı. Dördüncü uçakta yolcular kaçıranlara karşı direndi ve uçak Pennsylvania'da bir tarlaya düştü.",
+      "Yaklaşık 3 bin kişi hayatını kaybetti, bunların 343'ü kurtarmaya koşan itfaiyecilerdi. Ülke yas ve dayanışma içinde birleşti. Her yıl 11 Eylül'de New York'ta ölenlerin isimleri tek tek okunur ve gökyüzüne iki ışık huzmesi yansıtılır.",
+      "Ekim 2001'de ABD Afganistan'a girdi. Bu, 2021'deki çekilmeye kadar ülkenin en uzun savaşı oldu. Mart 2003'te ise Irak'ın kitle imha silahları olduğu iddiasıyla <b>Irak Savaşı</b> başladı. Saddam Hüseyin devrildi ama iddia edilen silahlar bulunamadı. Uzun yıllar süren çatışmada yaklaşık 4.500 Amerikan askeri ve yüz binlerce Iraklı öldü. Savaş Amerikan toplumunu derinden böldü.",
+    ],
+    cards: [
+      { t: "Anma Işıkları", d: "Her yıl 11 Eylül gecesi kulelerin yerinden gökyüzüne iki ışık huzmesi yansıtılır.", img: "tribute_light" },
+      { t: "Flight 93 Anıtı", d: "Pennsylvania'daki tarlada uçağı düşüren 40 yolcu ve mürettebat için yapılmış anıt.", img: "flight93" },
+    ],
+    spots: [
+      { n: "11 Eylül Anıtı ve Müzesi", lat: 40.7115, lng: -74.0134, heading: 0, range: 500, tilt: 60 },
+      { n: "Pentagon Anıtı", lat: 38.8690, lng: -77.0590, heading: 90, range: 500, tilt: 60 },
+      { n: "Flight 93 Ulusal Anıtı", lat: 40.0563, lng: -78.9045, heading: 0, range: 900, tilt: 60 },
+    ],
+    culture: { t: "Havalimanlarının nedeni", d: [
+      "Amerikan havalimanlarındaki sıkı güvenlik bu günden kalma: Ayakkabıları çıkarmak, sıvıları 100 ml'lik şişelerde taşımak ve TSA denen güvenlik teşkilatı. Kuyruklar uzun olabilir, iç hat uçuşlarına bile en az 1,5-2 saat önce git.",
+    ] },
+    tip: "1 Mart 2003'te TBMM, ABD askerlerinin Irak'a Türkiye üzerinden geçmesine izin veren tezkereyi reddetti. Bu karar o yıllarda iki ülke ilişkilerinde önemli bir dönemeçti.",
+  },
+  {
+    id: "modern-cag", music: "km_movement_proposition", part: "Bölüm 2 · Tarih", title: "Bugünün Amerikası",
+    lead: "İnternet, krizler, ilk Siyah başkan ve 250. yaş günü.",
+    camera: { center: [-95, 38], zoom: 3 },
+    cards: [
+      { t: "1990'lar · İnternet çağı", d: "Soğuk Savaş bitti, ekonomi büyüdü. Silikon Vadisi'nde doğan şirketler dünyayı değiştirdi: Apple, Google, Amazon, sonra Facebook.", img: "silicon_valley" },
+      { t: "2008 · Büyük durgunluk", d: "Konut kredisi balonu patladı, büyük bankalar battı ya da kurtarıldı. Milyonlarca kişi işini ve evini kaybetti." },
+      { t: "2008 · Obama", d: "Barack Obama ilk Siyah başkan seçildi. Sivil haklar hareketinden yalnızca 45 yıl sonra.", img: "obama" },
+      { t: "2015 · Eşcinsel evlilik", d: "Yüksek Mahkeme eşcinsel evliliği bütün eyaletlerde yasal hâle getirdi. Toplumsal değerler hızla değişiyor, ama ülke bu konularda hâlâ derin şekilde bölünmüş." },
+      { t: "2020 · Pandemi", d: "COVID-19 ülkeyi kapattı, evden çalışma kalıcı bir alışkanlığa dönüştü." },
+      { t: "2026 · 250. yaş", d: "ABD bu yıl 4 Temmuz'da bağımsızlığının 250. yılını kutladı. Aynı yaz Dünya Kupası'na ev sahipliği yaptı. 2028'de Los Angeles Olimpiyatları geliyor." },
     ],
     quiz: [
       { q: "Bağımsızlık Bildirgesi hangi şehirde kabul edildi?", o: ["Boston", "Philadelphia", "New York"], a: 1 },

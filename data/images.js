@@ -145,11 +145,11 @@ window.IMAGES = {
  },
  "tea_party": {
   "src": "img/tea_party.jpg",
-  "file": "Boston_Tea_Party_w.jpg",
-  "artist": "Original uploader was Cornischong at lb.wikipedia",
+  "file": "Boston Tea Party Currier colored.jpg",
+  "artist": "Nathaniel Currier (1846)",
   "license": "Public domain",
   "licenseUrl": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_w.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg",
   "article": "Boston Tea Party"
  },
  "declaration": {
@@ -2059,5 +2059,806 @@ window.IMAGES = {
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Streetcar_in_New_Orleans,_USA1.jpg",
   "article": "St. Charles Streetcar Line"
+ },
+ "waffle_house": {
+  "src": "img/waffle_house.jpg",
+  "file": "Waffle_House_Restaurant_torn_apart_by_Hurricane_Katrina_on_the_Biloxi,_Mississippi_coast_LCCN2010630838.tif",
+  "artist": "Carol M. Highsmith",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Waffle_House_Restaurant_torn_apart_by_Hurricane_Katrina_on_the_Biloxi,_Mississippi_coast_LCCN2010630838.tif",
+  "article": "Waffle House Index"
+ },
+ "fords_theatre": {
+  "src": "img/fords_theatre.jpg",
+  "file": "Ford's_Theatre_-_2026_(55266858418).jpg",
+  "artist": "ajay_suresh",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford%27s_Theatre_-_2026_(55266858418).jpg",
+  "article": "Ford's Theatre"
+ },
+ "lincoln_assassination": {
+  "src": "img/lincoln_assassination.jpg",
+  "file": "Lincoln_assassination_slide_c1900_-_Restoration.jpg",
+  "artist": "Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lincoln_assassination_slide_c1900_-_Restoration.jpg",
+  "article": "Assassination of Abraham Lincoln"
+ },
+ "gold_rush": {
+  "src": "img/gold_rush.jpg",
+  "file": "1850_Woman_and_Men_in_California_Gold_Rush.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1850_Woman_and_Men_in_California_Gold_Rush.jpg",
+  "article": "California gold rush"
+ },
+ "cowboy": {
+  "src": "img/cowboy.jpg",
+  "file": "HerdQuit.jpg",
+  "artist": "Charles Marion Russell",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HerdQuit.jpg",
+  "article": "Cowboy"
+ },
+ "little_bighorn": {
+  "src": "img/little_bighorn.jpg",
+  "file": "Charles_Marion_Russell_-_The_Custer_Fight_(1903).jpg",
+  "artist": "Charles Marion Russell",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Marion_Russell_-_The_Custer_Fight_(1903).jpg",
+  "article": "Battle of the Little Bighorn"
+ },
+ "dust_bowl": {
+  "src": "img/dust_bowl.jpg",
+  "file": "Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+  "artist": "Arthur Rothstein",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg",
+  "article": "Dust Bowl"
+ },
+ "new_deal": {
+  "src": "img/new_deal.jpg",
+  "file": "New_Deal_collage.jpg",
+  "artist": "LordHarris at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Deal_collage.jpg",
+  "article": "New Deal"
+ },
+ "pearl_harbor": {
+  "src": "img/pearl_harbor.jpg",
+  "file": "Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+  "artist": "Imperial Japanese Navy",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Attack_on_Pearl_Harbor_Japanese_planes_view.jpg",
+  "article": "Attack on Pearl Harbor"
+ },
+ "d_day": {
+  "src": "img/d_day.jpg",
+  "file": "Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "artist": "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "article": "Normandy landings"
+ },
+ "iwo_jima": {
+  "src": "img/iwo_jima.jpg",
+  "file": "Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg",
+  "artist": "Joe Rosenthal",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg",
+  "article": "Raising the Flag on Iwo Jima"
+ },
+ "rosie": {
+  "src": "img/rosie.jpg",
+  "file": "Rosie_the_Riveter_(Vultee)_DS.jpg",
+  "artist": "Alfred T. Palmer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosie_the_Riveter_(Vultee)_DS.jpg",
+  "article": "Rosie the Riveter"
+ },
+ "vietnam": {
+  "src": "img/vietnam.jpg",
+  "file": "U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Khâm_Đức,_Vietnam,_12_July_1970_(79431435).jpg",
+  "artist": "U.S. Air Force (Operation Holly 1970 (Folder 13 of 15), sheet 182)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c,_Vietnam,_12_July_1970_(79431435).jpg",
+  "article": "Vietnam War"
+ },
+ "vietnam_memorial": {
+  "src": "img/vietnam_memorial.jpg",
+  "file": "Vietnam_Veterans_Memorial_reflection_in_low_light.jpg",
+  "artist": "National Park Service",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vietnam_Veterans_Memorial_reflection_in_low_light.jpg",
+  "article": "Vietnam Veterans Memorial"
+ },
+ "berlin_wall": {
+  "src": "img/berlin_wall.jpg",
+  "file": "Berlinermauer.jpg",
+  "artist": "Noir",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlinermauer.jpg",
+  "article": "Berlin Wall"
+ },
+ "jfk": {
+  "src": "img/jfk.jpg",
+  "file": "John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+  "artist": "Cecil W. Stoughton",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+  "article": "John F. Kennedy"
+ },
+ "jfk_dallas": {
+  "src": "img/jfk_dallas.jpg",
+  "file": "JFK_Motorcade_GettyImages-517330536.jpg",
+  "artist": "Walt Cisco, Dallas Morning News",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:JFK_Motorcade_GettyImages-517330536.jpg",
+  "article": "Assassination of John F. Kennedy"
+ },
+ "rosa_parks": {
+  "src": "img/rosa_parks.jpg",
+  "file": "Rosa_Parks,_November_1956_(cropped).jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg",
+  "article": "Rosa Parks"
+ },
+ "march_washington": {
+  "src": "img/march_washington.jpg",
+  "file": "Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
+  "artist": "This photograph was made by Rowland Scherman at the March on Washington. The negatives are in the custody of the National Archives.",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
+  "article": "March on Washington for Jobs and Freedom"
+ },
+ "selma": {
+  "src": "img/selma.jpg",
+  "file": "Abernathy_Children_on_front_line_leading_the_SELMA_TO_MONTGOMERY_MARCH_for_the_RIGHT_TO_VOTE.JPG",
+  "artist": "Abernathy Family",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Abernathy_Children_on_front_line_leading_the_SELMA_TO_MONTGOMERY_MARCH_for_the_RIGHT_TO_VOTE.JPG",
+  "article": "Selma to Montgomery marches"
+ },
+ "tribute_light": {
+  "src": "img/tribute_light.jpg",
+  "file": "Lower_Manhattan_from_Jersey_City_September_2020_HDR_panorama.jpg",
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_September_2020_HDR_panorama.jpg",
+  "article": "Tribute in Light"
+ },
+ "iraq_war": {
+  "src": "img/iraq_war.jpg",
+  "file": "UStanks_baghdad_2003.JPEG",
+  "artist": "Technical Sergeant John L. Houghton, Jr., United States Air Force",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:UStanks_baghdad_2003.JPEG",
+  "article": "Iraq War"
+ },
+ "flight93": {
+  "src": "img/flight93.jpg",
+  "file": "A_tour_of_the_Flight_93_National_Memorial_-_13.jpg",
+  "artist": "James Steakley",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_tour_of_the_Flight_93_National_Memorial_-_13.jpg",
+  "article": "Flight 93 National Memorial"
+ },
+ "obama": {
+  "src": "img/obama.jpg",
+  "file": "President_Barack_Obama.jpg",
+  "artist": "Official White House Photo by Pete Souza",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+  "article": "Barack Obama"
+ },
+ "pike_place": {
+  "src": "img/pike_place.jpg",
+  "file": "Pike_Place_Market_Seattle.jpg",
+  "artist": "Daniel Schwen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pike_Place_Market_Seattle.jpg",
+  "article": "Pike Place Market"
+ },
+ "rainier": {
+  "src": "img/rainier.jpg",
+  "file": "Rainier20200906.jpg",
+  "artist": "Caleb Riston",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+  "article": "Mount Rainier"
+ },
+ "sphere": {
+  "src": "img/sphere.jpg",
+  "file": "Sphere-exosphere-on-Jan-26-2024.jpg",
+  "artist": "Y2kcrazyjoker4",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sphere-exosphere-on-Jan-26-2024.jpg",
+  "article": "Sphere (venue)"
+ },
+ "fremont_vegas": {
+  "src": "img/fremont_vegas.jpg",
+  "file": "LasVegas-FremontStreet.jpg",
+  "artist": "Jean-Christophe BENOIST",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LasVegas-FremontStreet.jpg",
+  "article": "Fremont Street Experience"
+ },
+ "bellagio": {
+  "src": "img/bellagio.jpg",
+  "file": "Bellagio_Fountain.jpg",
+  "artist": "Kashyap Hosdurga",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellagio_Fountain.jpg",
+  "article": "Fountains of Bellagio"
+ },
+ "tacos": {
+  "src": "img/tacos.jpg",
+  "file": "001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "artist": "Larry Miller",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "article": "Taco"
+ },
+ "pho": {
+  "src": "img/pho.jpg",
+  "file": "Bowl_of_Meatball_pho.jpg",
+  "artist": "SerraKnightz",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_Meatball_pho.jpg",
+  "article": "Pho"
+ },
+ "general_tso": {
+  "src": "img/general_tso.jpg",
+  "file": "Flickr_preppybyday_4665999863--General_Tso's_Chicken.jpg",
+  "artist": "Evan Joshua Swigart (TheCulinaryGeek) from Chicago, Illinois, USA; hometown of Ames, Iowa, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_preppybyday_4665999863--General_Tso%27s_Chicken.jpg",
+  "article": "General Tso's chicken"
+ },
+ "soul_food": {
+  "src": "img/soul_food.jpg",
+  "file": "Motherhood_and_apple_pie.jpg",
+  "artist": "Scott Bauer, USDA ARS",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Motherhood_and_apple_pie.jpg",
+  "article": "Soul food"
+ },
+ "pastrami": {
+  "src": "img/pastrami.jpg",
+  "file": "Pastrami-Sandwich.JPG",
+  "artist": "Erika39",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pastrami-Sandwich.JPG",
+  "article": "Pastrami on rye"
+ },
+ "korean_bbq": {
+  "src": "img/korean_bbq.jpg",
+  "file": "Korean_BBQ_Seoul.jpg",
+  "artist": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean_BBQ_Seoul.jpg",
+  "article": "Korean barbecue"
+ },
+ "pierogi": {
+  "src": "img/pierogi.jpg",
+  "file": "Pierogi_z_masłem_-_2023.03.31.jpg",
+  "artist": "Aw58",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg",
+  "article": "Pierogi"
+ },
+ "ethiopian": {
+  "src": "img/ethiopian.jpg",
+  "file": "Injera_with_eight_kinds_of_stew.jpg",
+  "artist": "Artem.G",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Injera_with_eight_kinds_of_stew.jpg",
+  "article": "Ethiopian cuisine"
+ },
+ "hockey": {
+  "src": "img/hockey.jpg",
+  "file": "Pittsburgh_Penguins,_Washington_Capitals,_Bryan_Rust_(33744033514).jpg",
+  "artist": "Keith Allison from Hanover, MD, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins,_Washington_Capitals,_Bryan_Rust_(33744033514).jpg",
+  "article": "Ice hockey"
+ },
+ "march_madness": {
+  "src": "img/march_madness.png",
+  "file": "March_Madness_logo.svg",
+  "artist": "National Collegiate Athletic Association",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:March_Madness_logo.svg",
+  "article": "NCAA Division I men's basketball tournament"
+ },
+ "wildfire": {
+  "src": "img/wildfire.jpg",
+  "file": "Rim_Fire_approaches_the_Groveland_Ranger_Station_in_the_Stanislaus_National_Forest-0003.jpg",
+  "artist": "U.S. Department of Agriculture",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rim_Fire_approaches_the_Groveland_Ranger_Station_in_the_Stanislaus_National_Forest-0003.jpg",
+  "article": "Rim Fire"
+ },
+ "banh_mi": {
+  "src": "img/banh_mi.jpg",
+  "file": "Bánh_mì_thịt_nướng.png",
+  "artist": "nsaum75¡שיחת!‎",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+  "article": "Bánh mì"
+ },
+ "chinatown_nyc": {
+  "src": "img/chinatown_nyc.jpg",
+  "file": "2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
+  "artist": "Famartin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-05-20_13_32_04_View_west_along_East_Broadway_from_the_Manhattan_Bridge_in_Manhattan,_New_York_City,_New_York.jpg",
+  "article": "Chinatown, Manhattan"
+ },
+ "st_patrick_cathedral": {
+  "src": "img/st_patrick_cathedral.jpg",
+  "file": "St._Patrick's_Cathedral_-_2026_(55284018525).jpg",
+  "artist": "Ajay Suresh",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_Cathedral_-_2026_(55284018525).jpg",
+  "article": "St. Patrick's Cathedral (Manhattan)"
+ },
+ "yankee_stadium": {
+  "src": "img/yankee_stadium.jpg",
+  "file": "Yankee_Stadium_overhead_2010.jpg",
+  "artist": "vtravelled.com",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_overhead_2010.jpg",
+  "article": "Yankee Stadium"
+ },
+ "north_end": {
+  "src": "img/north_end.jpg",
+  "file": "Boston_-_North_End_(48718567143).jpg",
+  "artist": "Ajay Suresh from New York, NY, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boston_-_North_End_(48718567143).jpg",
+  "article": "North End, Boston"
+ },
+ "trinity_boston": {
+  "src": "img/trinity_boston.jpg",
+  "file": "Trinity_Church,_Boston,_Massachusetts_LCCN2011630431.jpg",
+  "artist": "Carol M. Highsmith",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Trinity_Church,_Boston,_Massachusetts_LCCN2011630431.jpg",
+  "article": "Trinity Church (Boston)"
+ },
+ "italian_market": {
+  "src": "img/italian_market.jpg",
+  "file": "Phila-dibrunobros.jpg",
+  "artist": "Busterfreak at English Wikipedia",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Phila-dibrunobros.jpg",
+  "article": "Italian Market, Philadelphia"
+ },
+ "lincoln_financial": {
+  "src": "img/lincoln_financial.jpg",
+  "file": "Lincoln_Financial_Field,_Philadelphia,_Pennsylvania,_United_States.jpg",
+  "artist": "Dough4872",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lincoln_Financial_Field,_Philadelphia,_Pennsylvania,_United_States.jpg",
+  "article": "Lincoln Financial Field"
+ },
+ "national_cathedral": {
+  "src": "img/national_cathedral.jpg",
+  "file": "WashNatCathedralx1.jpg",
+  "artist": "Duane Lempke",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:WashNatCathedralx1.jpg",
+  "article": "Washington National Cathedral"
+ },
+ "nationals_park": {
+  "src": "img/nationals_park.jpg",
+  "file": "Nationals_Park_8.16.19_-_7.jpg",
+  "artist": "APK",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nationals_Park_8.16.19_-_7.jpg",
+  "article": "Nationals Park"
+ },
+ "half_smoke": {
+  "src": "img/half_smoke.jpg",
+  "file": "Weenie_Beenie_Halfsmokes.jpg",
+  "artist": "ERM1130",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Weenie_Beenie_Halfsmokes.jpg",
+  "article": "Half-smoke"
+ },
+ "miami_cathedral": {
+  "src": "img/miami_cathedral.jpg",
+  "file": "Cathedral_of_Saint_Mary_-_Miami_08.jpg",
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Mary_-_Miami_08.jpg",
+  "article": "Cathedral of Saint Mary (Miami)"
+ },
+ "kaseya_center": {
+  "src": "img/kaseya_center.jpg",
+  "file": "Kaseya_Center_Downtown_Miami_FL,_5_April_2024.jpg",
+  "artist": "Phillip Pessar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaseya_Center_Downtown_Miami_FL,_5_April_2024.jpg",
+  "article": "Kaseya Center"
+ },
+ "kia_center": {
+  "src": "img/kia_center.jpg",
+  "file": "Kia_Center_12-22-24.jpg",
+  "artist": "Csab6482",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Kia_Center_12-22-24.jpg",
+  "article": "Kia Center"
+ },
+ "orange_juice": {
+  "src": "img/orange_juice.jpg",
+  "file": "Orangejuice.jpg",
+  "artist": "rawpixel.com",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
+  "article": "Orange juice"
+ },
+ "st_louis_cathedral": {
+  "src": "img/st_louis_cathedral.jpg",
+  "file": "Cathedral_new_orleans.jpg",
+  "artist": "No machine-readable author provided. Krakers assumed (based on copyright claims). (Corrected by User:StAn)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_new_orleans.jpg",
+  "article": "St. Louis Cathedral, New Orleans"
+ },
+ "superdome": {
+  "src": "img/superdome.jpg",
+  "file": "DHS_Agencies_Support_Super_Bowl_LIX_Security_February_2025_-_108.jpg",
+  "artist": "DHSgov",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:DHS_Agencies_Support_Super_Bowl_LIX_Security_February_2025_-_108.jpg",
+  "article": "Caesars Superdome"
+ },
+ "houston_chinatown": {
+  "src": "img/houston_chinatown.jpg",
+  "file": "ChinatownSignGreaterSharpstown.JPG",
+  "artist": "WhisperToMe",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:ChinatownSignGreaterSharpstown.JPG",
+  "article": "Chinatown, Houston"
+ },
+ "lakewood": {
+  "src": "img/lakewood.jpg",
+  "file": "Lakewood_worship.jpg",
+  "artist": "The original uploader was ToBeDaniel at Italian Wikipedia.",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lakewood_worship.jpg",
+  "article": "Lakewood Church"
+ },
+ "astrodome": {
+  "src": "img/astrodome.jpg",
+  "file": "Reliant_Astrodome_in_January_2014.jpg",
+  "artist": "EricEnfermero",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reliant_Astrodome_in_January_2014.jpg",
+  "article": "Astrodome"
+ },
+ "pilsen": {
+  "src": "img/pilsen.jpg",
+  "file": "Pilsen_Historic_District_Chicago_IL.jpg",
+  "artist": "Andrew Jameson",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pilsen_Historic_District_Chicago_IL.jpg",
+  "article": "Pilsen, Chicago"
+ },
+ "holy_name": {
+  "src": "img/holy_name.jpg",
+  "file": "Gerald_Farinas_Holy_Name_Cathedral_from_Street.jpg",
+  "artist": "Gerald Farinas at English Wikipedia",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Gerald_Farinas_Holy_Name_Cathedral_from_Street.jpg",
+  "article": "Holy Name Cathedral, Chicago"
+ },
+ "wrigley": {
+  "src": "img/wrigley.jpg",
+  "file": "Wrigley_Field_in_line_with_sign.jpg",
+  "artist": "Sea Cow",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wrigley_Field_in_line_with_sign.jpg",
+  "article": "Wrigley Field"
+ },
+ "larimer": {
+  "src": "img/larimer.jpg",
+  "file": "Larimer_Square_Denver,_December_2025.jpg",
+  "artist": "Pdubs.94",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Larimer_Square_Denver,_December_2025.jpg",
+  "article": "Larimer Square"
+ },
+ "denver_cathedral": {
+  "src": "img/denver_cathedral.jpg",
+  "file": "Denver,_Church_of_the_Immaculate_Conception.jpg",
+  "artist": "Martin Ely",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Denver,_Church_of_the_Immaculate_Conception.jpg",
+  "article": "Cathedral Basilica of the Immaculate Conception (Denver)"
+ },
+ "coors_field": {
+  "src": "img/coors_field.png",
+  "file": "Coors_Field_logo.svg",
+  "artist": "Colorado Rockies and Coors Brewing Company",
+  "license": "PD",
+  "licenseUrl": "",
+  "page": "https://en.wikipedia.org/wiki/File:Coors_Field_logo.svg",
+  "article": "Coors Field"
+ },
+ "mountain_oysters": {
+  "src": "img/mountain_oysters.jpg",
+  "file": "Rocky_mountain_oysters.jpg",
+  "artist": "Vincent Diamante from Los Angeles, CA, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rocky_mountain_oysters.jpg",
+  "article": "Rocky Mountain oysters"
+ },
+ "delta_center": {
+  "src": "img/delta_center.jpg",
+  "file": "Delta_Center_2023.jpg",
+  "artist": "Lomrjyo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delta_Center_2023.jpg",
+  "article": "Delta Center"
+ },
+ "fry_sauce": {
+  "src": "img/fry_sauce.jpg",
+  "file": "Frysauce.JPG",
+  "artist": "Authalic",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Frysauce.JPG",
+  "article": "Fry sauce"
+ },
+ "t_mobile_arena": {
+  "src": "img/t_mobile_arena.jpg",
+  "file": "T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+  "artist": "Tomás Del Coro from Las Vegas, Nevada, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:T_Mobile_Arena_The_Strip_Las_Vegas_(29798246202).jpg",
+  "article": "T-Mobile Arena"
+ },
+ "buffet": {
+  "src": "img/buffet.jpg",
+  "file": "Swedish_buffet-Smörgåsbord-01.jpg",
+  "artist": "by bigmick",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swedish_buffet-Sm%C3%B6rg%C3%A5sbord-01.jpg",
+  "article": "Buffet"
+ },
+ "koreatown": {
+  "src": "img/koreatown.jpg",
+  "file": "Koreatown_Sign.jpg",
+  "artist": "M. Johnson",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Koreatown_Sign.jpg",
+  "article": "Koreatown, Los Angeles"
+ },
+ "la_cathedral": {
+  "src": "img/la_cathedral.jpg",
+  "file": "Exterior_of_Cathedral_of_Our_Lady_of_the_Angels_dllu.jpg",
+  "artist": "Daniel L. Lu (user:dllu)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Cathedral_of_Our_Lady_of_the_Angels_dllu.jpg",
+  "article": "Cathedral of Our Lady of the Angels"
+ },
+ "dodger_stadium": {
+  "src": "img/dodger_stadium.jpg",
+  "file": "Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg",
+  "artist": "Spatms",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dodger_Stadium_and_Chavez_Ravine_far_view,_Chicago_Cubs_at_Los_Angeles_Dodgers,_(April_12,_2025).jpg",
+  "article": "Dodger Stadium"
+ },
+ "in_n_out": {
+  "src": "img/in_n_out.png",
+  "file": "InNOut_2021_logo.svg",
+  "artist": "The original uploader was Fryboy Editor at English Wikipedia.",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg",
+  "article": "In-N-Out Burger"
+ },
+ "old_town_sd": {
+  "src": "img/old_town_sd.jpg",
+  "file": "Old_Town,_San_Diego,_CA,_USA_-_panoramio_(87)_crop.jpg",
+  "artist": "Roman Eugeniusz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Town,_San_Diego,_CA,_USA_-_panoramio_(87)_crop.jpg",
+  "article": "Old Town San Diego State Historic Park"
+ },
+ "mission_sd": {
+  "src": "img/mission_sd.jpg",
+  "file": "Mission_San_Diego_de_Alcalá_-_church.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mission_San_Diego_de_Alcal%C3%A1_-_church.jpg",
+  "article": "Mission San Diego de Alcalá"
+ },
+ "petco_park": {
+  "src": "img/petco_park.jpg",
+  "file": "Petco_Park_Padres_Game.jpg",
+  "artist": "Mds08011",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Petco_Park_Padres_Game.jpg",
+  "article": "Petco Park"
+ },
+ "fish_taco": {
+  "src": "img/fish_taco.jpg",
+  "file": "001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "artist": "Larry Miller",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+  "article": "Fish taco"
+ },
+ "chinatown_sf": {
+  "src": "img/chinatown_sf.jpg",
+  "file": "San_Francisco_China_Town_MC.jpg",
+  "artist": "Christian Mehlführer, User:Chmehl",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:San_Francisco_China_Town_MC.jpg",
+  "article": "Chinatown, San Francisco"
+ },
+ "grace_cathedral": {
+  "src": "img/grace_cathedral.jpg",
+  "file": "2009-0723-CA-005-GraceCathedral_(pc).jpg",
+  "artist": "Bobak Ha'Eri",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2009-0723-CA-005-GraceCathedral_(pc).jpg",
+  "article": "Grace Cathedral, San Francisco"
+ },
+ "oracle_park": {
+  "src": "img/oracle_park.jpg",
+  "file": "Oracle_Park_2021.jpg",
+  "artist": "Chris6d",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oracle_Park_2021.jpg",
+  "article": "Oracle Park"
+ },
+ "sourdough": {
+  "src": "img/sourdough.jpg",
+  "file": "Sourdough_Bread_Loaf.jpg",
+  "artist": "Agelaia",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Loaf.jpg",
+  "article": "Sourdough"
+ },
+ "chinatown_seattle": {
+  "src": "img/chinatown_seattle.jpg",
+  "file": "Seattle_-_Chinatown_gate_04.jpg",
+  "artist": "Joe Mabel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Seattle_-_Chinatown_gate_04.jpg",
+  "article": "Chinatown–International District, Seattle"
+ },
+ "st_james_seattle": {
+  "src": "img/st_james_seattle.jpg",
+  "file": "Seattle_-_Saint_James_Cathedral_pano_01.jpg",
+  "artist": "Joe Mabel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seattle_-_Saint_James_Cathedral_pano_01.jpg",
+  "article": "St. James Cathedral (Seattle)"
+ },
+ "lumen_field": {
+  "src": "img/lumen_field.jpg",
+  "file": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+  "artist": "SounderBruce",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+  "article": "Lumen Field"
+ },
+ "christ_church_philly": {
+  "src": "img/christ_church_philly.jpg",
+  "file": "Christ_Church_Phila_crop.JPG",
+  "artist": "PVSBond; cropped by Beyond My Ken (talk) 02:26, 19 March 2012 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Christ_Church_Phila_crop.JPG",
+  "article": "Christ Church, Philadelphia"
+ },
+ "orlando_cathedral": {
+  "src": "img/orlando_cathedral.jpg",
+  "file": "St._James_Cathedral_-_Orlando,_Florida_08.JPG",
+  "artist": "Farragutful",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:St._James_Cathedral_-_Orlando,_Florida_08.JPG",
+  "article": "St. James Cathedral (Orlando, Florida)"
+ },
+ "vegas_temple": {
+  "src": "img/vegas_temple.jpg",
+  "file": "Las_Vegas_Temple_1.jpg",
+  "artist": "Bilinmiyor",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Las_Vegas_Temple_1.jpg",
+  "article": "Las Vegas Nevada Temple"
  }
 };

@@ -11,7 +11,6 @@ v_bison|video|bison Yellowstone|Yellowstone Bison.webm
 v_goldengate|video|Golden Gate Bridge|Timelapse
 v_nyc1905|video|Times Square|Bryant Park and Hippodrome
 v_ggopening|video|Golden Gate Bridge|Opening - (1936)
-m_sousa|music|Stars and Stripes Forever|John Philip Sousa - Stars and Stripes Forever.ogg
 m_libertybell|music|Liberty Bell March Sousa|The Liberty Bell March (1893)
 m_washpost|music|Washington Post March|U.S. Army Band.ogg
 m_semperfi|music|Semper Fidelis Marine Band|Semper Fidelis.ogg
@@ -52,3 +51,7 @@ s_cow|sound|cow moo|Single Cow Moo
 s_bison|sound|bison grunt|bison.grunting
 s_trainhorn|sound|train horn|Nathan Airchime K5LA
 s_whip|sound|whippoorwill|XC103418.mp3
+m_hopi|music|Eagle Song of the Hopi|Eagle Song of the Hopi
+m_thompson|music|Dance Song of the Thompson River Indians|Thompson River
+m_anthem|music|Star Spangled Banner performed by the United States Navy Band|performed by the United States Navy Band
+m_gregorian|music|Rorate Caeli Gregorian Chant|Rorate Caeli

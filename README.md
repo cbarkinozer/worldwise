@@ -22,15 +22,16 @@ python -m http.server 8765
 |---|---|
 | `index.html` | Shell: map, reading panel, pager, modal |
 | `js/app.js` | Page engine: hash router, rendering, progress + stamps (localStorage), table of contents |
-| `js/mapctl.js` | MapLibre map: camera moves, flight animation, state overlays, animated history scenes |
-| `js/scenes.js` | Small SVG/CSS animations in the panel (Liberty Bell, White House fire, Mayflower, …) |
+| `js/mapctl.js` | MapLibre map: camera moves, flight animation, state overlays, animated history scenes, spot popups (Kuşbakışı / Işınlan), bird's-eye mode (satellite + terrain orbit), emoji critters with sounds |
+| `js/scenes.js` | Legacy SVG panel animations (no page uses them now; replaced by Commons videos and photos) |
 | `js/widgets.js` | Charts (religion/ethnicity donuts, climate), clocks, converter, tip calculator, quiz, flip cards, calendar, passport |
-| `js/audio.js` | Scene music (public-domain MP3s in `audio/`, one track per page, never loops, max 90 s) + WebAudio-synthesized sound effects |
+| `js/audio.js` | Page music (local `audio/` MP3s or Commons streams from `data/media.js`; one track per page, never loops, max 90 s), short animal sounds, WebAudio-synthesized effects |
 | `js/google.js` | Google 3D / Street View modal (keyless fallback if no API key) |
 | `js/config.js` | Google Maps API key + map style |
 | `data/pages-*.js` | **All content.** One object per page, in reading order |
 | `data/states.js` | US state shapes with region / acquisition-year tags (built by `tools/build_states.py`) |
 | `data/images.js` | Image credits (built by `tools/fetch_images.py`) |
+| `data/media.js` | Hotlinked Wikimedia Commons videos, music and animal sounds with credits (built by `tools/resolve_media.py` from `tools/media.txt`) |
 | `data/routes.js` | Road geometry for train/car/bus legs (built by `tools/build_routes.py` from `tools/routes.json`) |
 | `img/ai/` | Optional AI-generated illustrations; prompts in `tools/ai-image-prompts.md` |
 | `img/` | Freely licensed photos from Wikimedia Commons |
@@ -39,11 +40,17 @@ python -m http.server 8765
 
 `id, part, title, lead, image, body[], facts[[value,label]], cards[{t,d,img}], spots[{n,lat,lng,heading,range,tilt,alt}],
 culture{t,d[],img}, tip, quiz[{q,o[],a,ex}], stamp{id,label,e}, camera{center,zoom,pitch,bearing},
-flight{from,to,label,mode: plane|train|car|bus,route,time,why}, aiImage, states{mode,region}, mapScene, scene, widgets[{type,...}], pins[{n,ll}]`
+flight{from,to,label,mode: plane|train|car|bus,route,time,why}, aiImage, states{mode,region}, mapScene, scene, widgets[{type,...}], pins[{n,ll}],
+music (media/audio key, null = silence), video{k,c}, yt{id,t}, night (safety note), critters[{e,ll,n,a: walk|bob|sway|fly|field,s,d}],
+city{name,pop,metro,state,tz,eth[white,hispanic,black,asian],ethNote,rel,sports[],food}`
+
+- **Spots** become blue pins on the map. Their popup has **🦅 Kuşbakışı gör** (flies the main map into satellite imagery + 3D terrain and orbits; with a Google key it opens Google's photorealistic 3D instead), **✨ Işınlan** (inline Street View) and **🛰 Uydu**.
+- **Critters** are emoji markers: hover shows a label, click plays `s` (a `data/media.js` sound key, or `fx:<name>` for a synthesized effect). `a: "field"` draws a 3×3 patch that bends under the cursor.
+- **yt** is a YouTube walking-tour embed at the bottom of the panel (click-to-load; starting it silences the page music). IDs were checked with YouTube oEmbed.
 
 ## Google Maps key (optional)
 
-Without a key: "3D gör" opens an inline Google satellite map, and links open Google Earth 3D / Street View in a new tab.
+Without a key: "Kuşbakışı gör" uses the built-in satellite + terrain orbit, "Işınlan" opens an inline keyless Street View, and "Uydu" opens an inline Google satellite map.
 With a key in `js/config.js`: photorealistic 3D fly-around + embedded Street View.
 
 1. Google Cloud → new project → enable **Maps JavaScript API** and **Maps Embed API**.
@@ -63,7 +70,9 @@ Wikimedia throttles thumbnail requests; the script then downloads the original a
 
 `python tools/fetch_audio.py` downloads the tracks listed in `tools/audio.txt` from Wikimedia Commons (public-domain US military band and pre-1926 recordings), trims to 150 s, normalizes loudness, encodes 96 kbps MP3 into `audio/` and writes credits to `data/audio.js`. Needs ffmpeg (path at the top of the script). Re-runnable; skips tracks already present.
 
-Music rules: a page plays `music` if set (`null` = silence), otherwise the section track only on the section's first page. Changing page fades it out; tracks don't loop and fade after 90 s.
+Most tracks, all panel videos and the animal sounds are **not downloaded**: `python tools/resolve_media.py` looks up each file in `tools/media.txt` through the Commons API and stores the direct streaming URL (480p video / MP3 transcode) plus license in `data/media.js`. Readers' browsers stream them from upload.wikimedia.org.
+
+Music rules: every page sets `music` (`null` = silence); the departure flight plays a Sousa march. Changing page fades the track out; tracks never loop and fade after 90 s.
 
 ## Routes
 

@@ -1,7 +1,8 @@
 // Map controller: camera moves, flight animations, state overlays, pins and animated map scenes.
 const MapCtl = (() => {
   let map, token = 0;
-  let pins = [], movers = [], stateClick = null;
+  let pins = [], movers = [], stateClick = null, spotMarkers = [], curPage = null;
+  let birdOn = false, orbitRaf = null;
   const R = Math.PI / 180;
 
   const REGION_COLORS = {
@@ -79,6 +80,17 @@ const MapCtl = (() => {
         map.addSource('anim', { type: 'geojson', data: fc([]) });
         map.addLayer({ id: 'anim', type: 'line', source: 'anim', layout: { 'line-cap': 'round', 'line-join': 'round' },
           paint: { 'line-color': ['coalesce', ['get', 'color'], '#b23a2e'], 'line-width': ['coalesce', ['get', 'width'], 4] } });
+        // bird's-eye mode: satellite imagery + terrain, hidden until a spot's "Kuşbakışı gör" is pressed
+        map.addSource('sat', { type: 'raster', tileSize: 256, maxzoom: 19, attribution: 'Uydu: Esri, Maxar, Earthstar Geographics',
+          tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'] });
+        const below = map.getStyle().layers.find(l => l.type === 'fill-extrusion' || l.type === 'symbol')?.id;
+        map.addLayer({ id: 'sat', type: 'raster', source: 'sat', layout: { visibility: 'none' } }, below);
+        map.addSource('dem', { type: 'raster-dem', tileSize: 256, maxzoom: 14, encoding: 'terrarium',
+          tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'] });
+        ['mousedown', 'touchstart', 'wheel'].forEach(ev => map.on(ev, stopOrbit));
+        map.on('zoom', tribeScale); tribeScale();
+        document.getElementById('bird-exit').onclick = () => { birdOff(); if (curPage?.camera) flyTo(curPage.camera, 1800); };
+        document.getElementById('bird-spin').onclick = () => orbitRaf ? stopOrbit() : orbit();
         resolve();
       });
     });
@@ -86,6 +98,9 @@ const MapCtl = (() => {
 
   function cancel() {
     token++;
+    birdOff();
+    spotMarkers = [];
+    hiddenLabels.forEach(id => map.getLayer(id) && map.setLayoutProperty(id, 'visibility', 'visible')); hiddenLabels = [];
     pins.forEach(m => m.remove()); pins = [];
     movers.forEach(m => m.remove()); movers = [];
     map.getSource('anim')?.setData(fc([]));
@@ -122,7 +137,9 @@ const MapCtl = (() => {
       op = opt.highlight ? ['case', ['==', ['get', 'region'], opt.highlight], .75, .18] : .55; lineOp = .9;
     } else if (mode === 'region') {
       color = REGION_COLORS[opt.region] || '#b23a2e';
-      op = ['case', ['==', ['get', 'region'], opt.region], .22, 0]; lineOp = .6;
+      // fades out at street level so city maps and pins stay readable
+      op = ['interpolate', ['linear'], ['zoom'], 8, ['case', ['==', ['get', 'region'], opt.region], .22, 0], 11, 0];
+      lineOp = ['interpolate', ['linear'], ['zoom'], 8, .6, 11, 0];
     } else if (mode === 'colonies') {
       color = '#2a78d6'; op = ['case', ['get', 'colony'], .65, 0]; lineOp = .8;
     } else if (mode === 'growth') {
@@ -291,12 +308,7 @@ const MapCtl = (() => {
       await animateLines([{ coords: path([[-6.9, 37.2], [-16, 28], [-74.5, 24.1]]), color: '#2a78d6', width: 3, icon: '⛵' }], 4000, t);
       if (!alive(t)) return;
       caption(null);
-      await flyTo({ center: [-77, 35], zoom: 4.2 }, 2000);
-      if (!alive(t)) return;
-      pin([-81.31, 29.9], '1565 St. Augustine (İspanyol)', { delay: 0 });
-      pin([-76.78, 37.21], '1607 Jamestown (İngiliz)', { delay: 700 });
-      pin([-70.66, 41.96], '1620 Plymouth (Mayflower)', { delay: 1400 });
-      pin([-74.01, 40.71], '1626 Yeni Amsterdam (Hollanda)', { delay: 2100, cls: 'blue' });
+      await flyTo({ center: [-88, 37.5], zoom: 3.6 }, 2000);
     },
     async colonies(t) {
       setStates('colonies');
@@ -393,8 +405,112 @@ const MapCtl = (() => {
     },
   };
 
+
+  // ---------- bird's-eye (satellite + terrain orbit on the main map) ----------
+  function birdsEye(s) {
+    birdOn = true;
+    map.setLayoutProperty('sat', 'visibility', 'visible');
+    try { map.setTerrain({ source: 'dem', exaggeration: 1.3 }); } catch (e) { console.warn('terrain unavailable', e); }
+    const bar = document.getElementById('bird-bar');
+    bar.querySelector('b').textContent = s.n; bar.hidden = false;
+    const zoom = Math.max(11, Math.min(17.2, 17 - Math.log2((s.range || 600) / 400))) - (innerWidth < 820 ? 0.6 : 0);
+    map.flyTo({ center: [s.lng, s.lat], zoom, pitch: Math.min(72, s.tilt || 65), bearing: s.heading || 0, duration: 3500, essential: true });
+    const t = token;
+    map.once('moveend', () => { if (birdOn && alive(t)) orbit(); });
+  }
+  function orbit() {
+    stopOrbit();
+    let last = performance.now();
+    const step = now => { map.setBearing(map.getBearing() + (now - last) * 0.006); last = now; orbitRaf = requestAnimationFrame(step); };
+    orbitRaf = requestAnimationFrame(step);
+  }
+  function stopOrbit() { if (orbitRaf) cancelAnimationFrame(orbitRaf); orbitRaf = null; }
+  function birdOff() {
+    if (!birdOn) return;
+    birdOn = false; stopOrbit();
+    map.setLayoutProperty('sat', 'visibility', 'none');
+    try { map.setTerrain(null); } catch (e) { /* ignore */ }
+    document.getElementById('bird-bar').hidden = true;
+  }
+
+  // ---------- spots: blue pins with a popup (Kuşbakışı gör / Işınlan / Uydu) ----------
+  function spot(s, delay) {
+    const m = pin([s.lng, s.lat], '📍 ' + s.n, { delay, cls: 'blue' });
+    const el = document.createElement('div'); el.className = 'sp';
+    const keyed = GoogleView.hasKey();
+    el.innerHTML = `<b>${s.n}</b><div class="sp-btns"><button data-a="bird">🦅 Kuşbakışı gör</button><button data-a="tele">✨ Işınlan</button>${keyed ? '' : '<button data-a="sat">🛰 Uydu</button>'}</div>`;
+    const popup = new maplibregl.Popup({ offset: 30, maxWidth: '280px', focusAfterOpen: false }).setDOMContent(el);
+    el.querySelector('[data-a=bird]').onclick = () => { popup.remove(); keyed ? GoogleView.open3D(s) : birdsEye(s); };
+    el.querySelector('[data-a=tele]').onclick = () => GoogleView.openStreetView(s);
+    el.querySelector('[data-a=sat]')?.addEventListener('click', () => GoogleView.open3D(s));
+    m.setPopup(popup);
+    spotMarkers.push(m);
+  }
+  function openSpot(i) {
+    const m = spotMarkers[i]; if (!m) return;
+    spotMarkers.forEach(x => x.getPopup()?.isOpen() && x.togglePopup());
+    const ll = m.getLngLat();
+    map.flyTo({ center: ll, zoom: Math.max(map.getZoom(), 13.5), duration: 1500, essential: true });
+    map.once('moveend', () => { if (!m.getPopup().isOpen()) m.togglePopup(); });
+  }
+
+
+  // simple historical flags (inline SVG) for colonial-era markers
+  const FLAG_SVG = {
+    es: '<rect width="30" height="20" fill="#fff"/><path d="M4 2 L26 18 M26 2 L4 18" stroke="#c8102e" stroke-width="3.2" stroke-linecap="round"/>',
+    fr: '<rect width="30" height="20" fill="#1f3f9a"/><text x="15" y="15" font-size="12" text-anchor="middle" fill="#f2c200">⚜</text>',
+    en: '<rect width="30" height="20" fill="#fff"/><rect x="13" width="4" height="20" fill="#ce1124"/><rect y="8" width="30" height="4" fill="#ce1124"/>',
+    nl: '<rect width="30" height="7" fill="#f47a20"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#21468b"/>',
+    se: '<rect width="30" height="20" fill="#006aa7"/><rect x="9" width="4" height="20" fill="#fecc00"/><rect y="8" width="30" height="4" fill="#fecc00"/>',
+    ru: '<rect width="30" height="7" fill="#fff"/><rect y="7" width="30" height="6" fill="#0039a6"/><rect y="13" width="30" height="7" fill="#d52b1e"/>',
+  };
+  const flagHtml = c => `<span class="flag"><svg viewBox="0 0 30 20" width="30" height="20">${FLAG_SVG[c.f] || ''}</svg></span><small class="flag-label">${c.l || ''}</small>`;
+
+  // ---------- peoples map: colored name labels, text grows with zoom ----------
+  let hiddenLabels = [];
+  function tribes(list, colors) {
+    // modern city names didn't exist yet and collide with the peoples' names, so hide them while this map is up
+    hiddenLabels = map.getStyle().layers.filter(l => l.type === 'symbol' && l['source-layer'] === 'place' && map.getLayoutProperty(l.id, 'visibility') !== 'none').map(l => l.id);
+    hiddenLabels.forEach(id => map.setLayoutProperty(id, 'visibility', 'none'));
+    list.forEach(tr => {
+      const el = document.createElement('div');
+      el.className = 'tribe'; el.textContent = tr.n; el.style.color = colors[tr.a] || '#333';
+      pins.push(new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(tr.ll).addTo(map));
+    });
+  }
+  function tribeScale() {
+    const fs = Math.max(9, Math.min(16, 10 + (map.getZoom() - 3.7) * 3));
+    map.getContainer().style.setProperty('--tribe-fs', fs + 'px');
+  }
+
+  // ---------- critters: emoji animals/plants on the map; hover = wiggle + label, click = sound ----------
+  function critter(c, delay) {
+    const el = document.createElement('div'); el.className = 'critter-wrap';
+    const inner = document.createElement('div'); inner.className = `critter a-${c.a || 'walk'}`;
+    inner.style.animationDelay = `${-Math.random() * 6}s`;
+    inner.innerHTML = c.f ? flagHtml(c) : c.a === 'field' ? Array.from({ length: 9 }, () => `<span>${c.e}</span>`).join('') : `<span>${c.e}</span>`;
+    const tip = document.createElement('div'); tip.className = 'critter-tip';
+    tip.innerHTML = `<b>${c.n}</b>${c.d ? `<span>${c.d}</span>` : ''}${c.s ? '<i>🔊 dokun</i>' : ''}`;
+    el.append(inner, tip);
+    el.style.opacity = 0; setTimeout(() => el.style.opacity = '', delay);
+    let cool = 0;
+    if (c.a === 'field') inner.querySelectorAll('span').forEach(sp => sp.addEventListener('mouseenter', () => {
+      sp.classList.remove('bend'); void sp.offsetWidth; sp.classList.add('bend');
+      if (performance.now() > cool) { cool = performance.now() + 700; Sound.sample(c.s); }
+    }));
+    el.addEventListener('click', e => {
+      e.stopPropagation();
+      el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop');
+      el.classList.add('show'); setTimeout(() => el.classList.remove('show'), 4000);
+      Sound.sample(c.s);
+    });
+    const m = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(c.ll).addTo(map);
+    pins.push(m);
+  }
+
   async function apply(page, prevPage, forward) {
     const t = cancel();
+    curPage = page;
     setStates(page.states?.mode || 'off', page.states || {});
     if (page.flight && forward && prevPage) await flight(page.flight, page.camera, t);
     else if (page.camera) await flyTo(page.camera, 2000);
@@ -403,8 +519,10 @@ const MapCtl = (() => {
     if (!alive(t)) return;
     const pinList = page.pinsFrom === 'transit' ? Widgets.TRANSIT_PINS : (page.pins || []);
     pinList.forEach((p, i) => pin(p.ll, p.n, { delay: i * 120, cls: p.cls || '' }));
-    (page.spots || []).forEach((s, i) => pin([s.lng, s.lat], s.n, { delay: 200 + i * 150, cls: 'blue', onClick: () => GoogleView.open3D(s) }));
+    (page.spots || []).forEach((s, i) => spot(s, 200 + i * 120));
+    (page.critters || []).forEach((c, i) => critter(c, 400 + i * 150));
+    if (page.tribes) tribes(page.tribes, page.tribeAreas || {});
   }
 
-  return { init, apply, setStates, onStateClick: fn => { stateClick = fn; }, setTrail, flyTo, cancel, get map() { return map; }, REGION_COLORS, ACQ_COLORS, TZ_COLORS };
+  return { init, apply, openSpot, birdOff, setStates, onStateClick: fn => { stateClick = fn; }, setTrail, flyTo, cancel, get map() { return map; }, REGION_COLORS, ACQ_COLORS, TZ_COLORS };
 })();
