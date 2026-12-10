@@ -1,0 +1,55 @@
+lincoln-suikasti#0 Ford Tiyatrosu 76 25
+lincoln-suikasti#1 Petersen Evi (Lincoln'ün öldüğü ev) 71 1
+umuda-davet#0 Özgürlük Heykeli 10 37
+umuda-davet#1 Ellis Adası 9 86
+soguk-savas#0 Vietnam Gazileri Anıtı 39 64
+soguk-savas#1 Kennedy Uzay Merkezi 97 295
+lincoln-suikasti#2 Lincoln Anıtı 49 97
+kennedy-suikasti#1 Arlington'daki ebedî ateş 18 68
+sivil-haklar#0 Ulusal Sivil Haklar Müzesi (Lorraine Motel) 102 41
+sivil-haklar#1 Edmund Pettus Köprüsü 21 9
+sivil-haklar#2 Martin Luther King Jr. Anıtı 22 65
+kennedy-suikasti#0 Dealey Plaza ve Altıncı Kat Müzesi 116 20
+Exception in thread Thread-37 (_readerthread):
+Traceback (most recent call last):
+  File "C:\Program Files\Python312\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Program Files\Python312\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Program Files\Python312\Lib\subprocess.py", line 1599, in _readerthread
+    buffer.append(fh.read())
+                  ^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\encodings\cp1254.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 1058: character maps to <undefined>
+11-eylul#1 Pentagon Anıtı 144 3
+11-eylul#2 Flight 93 Ulusal Anıtı 10 142
+Traceback (most recent call last):
+  File "C:\Repos\worldwise\tools\sv\road_candidates.py", line 82, in <module>
+    main()
+  File "C:\Repos\worldwise\tools\sv\road_candidates.py", line 78, in main
+    list(pool.map(one, todo))
+  File "C:\Program Files\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\Python312\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Repos\worldwise\tools\sv\road_candidates.py", line 58, in one
+    for w in overpass(s["lat"], s["lng"], radius, kinds):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Repos\worldwise\tools\sv\road_candidates.py", line 25, in overpass
+    return json.loads(out).get("elements", [])
+           ^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\json\__init__.py", line 339, in loads
+    raise TypeError(f'the JSON object must be str, bytes or bytearray, '
+TypeError: the JSON object must be str, bytes or bytearray, not NoneType

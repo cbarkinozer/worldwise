@@ -65,6 +65,8 @@ const MapCtl = (() => {
         attributionControl: { compact: true }, maxPitch: 75,
       });
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
+      // phones: start with the attribution collapsed to its (i) button so it doesn't cover the small map
+      map.once('load', () => { if (innerWidth < 820) document.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show'); });
       map.on('style.load', () => {
         try { map.setProjection({ type: 'globe' }); } catch (e) { console.warn('globe projection unavailable', e); }
         map.addSource('states', { type: 'geojson', data: window.US_STATES });
@@ -438,10 +440,10 @@ const MapCtl = (() => {
     const m = pin([s.lng, s.lat], '📍 ' + s.n, { delay, cls: 'blue' });
     const el = document.createElement('div'); el.className = 'sp';
     const keyed = GoogleView.hasKey();
-    el.innerHTML = `<b>${s.n}</b><div class="sp-btns"><button data-a="bird">🦅 Kuşbakışı gör</button><button data-a="tele">✨ Işınlan</button>${keyed ? '' : '<button data-a="sat">🛰 Uydu</button>'}</div>`;
+    el.innerHTML = `<b>${s.n}</b><div class="sp-btns"><button data-a="bird">🦅 Kuşbakışı gör</button>${s.svPano ? '<button data-a="tele">✨ Işınlan</button>' : ''}${keyed ? '' : '<button data-a="sat">🛰 Uydu</button>'}</div>`;
     const popup = new maplibregl.Popup({ offset: 30, maxWidth: '280px', focusAfterOpen: false }).setDOMContent(el);
     el.querySelector('[data-a=bird]').onclick = () => { popup.remove(); keyed ? GoogleView.open3D(s) : birdsEye(s); };
-    el.querySelector('[data-a=tele]').onclick = () => GoogleView.openStreetView(s);
+    el.querySelector('[data-a=tele]')?.addEventListener('click', () => GoogleView.openStreetView(s));
     el.querySelector('[data-a=sat]')?.addEventListener('click', () => GoogleView.open3D(s));
     m.setPopup(popup);
     spotMarkers.push(m);
@@ -494,10 +496,16 @@ const MapCtl = (() => {
     el.append(inner, tip);
     el.style.opacity = 0; setTimeout(() => el.style.opacity = '', delay);
     let cool = 0;
-    if (c.a === 'field') inner.querySelectorAll('span').forEach(sp => sp.addEventListener('mouseenter', () => {
-      sp.classList.remove('bend'); void sp.offsetWidth; sp.classList.add('bend');
+    // fields bend under a mouse or a dragging finger (touch pointers stay captured, so hit-test each move)
+    const bend = sp => {
+      if (sp.classList.contains('bend')) return;
+      sp.classList.add('bend'); setTimeout(() => sp.classList.remove('bend'), 700);
       if (performance.now() > cool) { cool = performance.now() + 700; Sound.sample(c.s); }
-    }));
+    };
+    if (c.a === 'field') inner.addEventListener('pointermove', e => {
+      const sp = document.elementFromPoint(e.clientX, e.clientY);
+      if (sp && sp.parentNode === inner) bend(sp);
+    });
     el.addEventListener('click', e => {
       e.stopPropagation();
       el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop');

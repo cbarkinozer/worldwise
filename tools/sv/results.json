@@ -1,0 +1,1212 @@
+{
+ "lincoln-suikasti#1": {
+  "pano": "ZUxawpX6GcPfZtmsZQAZaw",
+  "lat": 38.8967981,
+  "lng": -77.0260063,
+  "road": "tertiary",
+  "d": 1,
+  "label": "517 10th St NW",
+  "tried": 1
+ },
+ "lincoln-suikasti#0": {
+  "pano": "by1FW6Z1Loqx-4cBWItu2A",
+  "lat": 38.8967143,
+  "lng": -77.0259986,
+  "road": "tertiary",
+  "d": 25,
+  "label": "514 10th St NW",
+  "tried": 2
+ },
+ "lincoln-suikasti#2": {
+  "pano": "hV1bAZXPEhNDyNm8cHUUpg",
+  "lat": 38.8901821,
+  "lng": -77.0502164,
+  "road": "tertiary",
+  "d": 97,
+  "label": "Lincoln Memorial Cir NW",
+  "tried": 2
+ },
+ "soguk-savas#0": {
+  "pano": "nKVu4iNN4GSQBzc9_QNN3Q",
+  "lat": 38.8916157,
+  "lng": -77.0482947,
+  "road": "tertiary",
+  "d": 64,
+  "label": "5 Henry Bacon Dr NW",
+  "tried": 1
+ },
+ "umuda-davet#0": {
+  "pano": "5mjh9jBclhsCzCkpaE0K4g",
+  "lat": 40.6895863,
+  "lng": -74.0438014,
+  "label": "Liberty Island (manual)"
+ },
+ "kennedy-suikasti#0": {
+  "pano": "8B4ddqQPXK8ykStjIogOLQ",
+  "lat": 32.7798679,
+  "lng": -96.8082317,
+  "road": "secondary",
+  "d": 20,
+  "label": "257 N Houston St",
+  "tried": 1
+ },
+ "kennedy-suikasti#1": {
+  "pano": "7aJoTLY4zGPrlOM4Wurvmw",
+  "lat": 38.8811241,
+  "lng": -77.0710932,
+  "road": "service",
+  "d": 68,
+  "label": "350 Sheridan Dr",
+  "tried": 1
+ },
+ "sivil-haklar#0": {
+  "pano": "J7e9yXtFAIteloCJTWry7w",
+  "lat": 35.1343385,
+  "lng": -90.0573241,
+  "road": "residential",
+  "d": 41,
+  "label": "427 St Martin St",
+  "tried": 1
+ },
+ "sivil-haklar#1": {
+  "pano": "cBQLlyRoUkgBpZEZisrgLw",
+  "lat": 32.4062337,
+  "lng": -87.019024,
+  "road": "primary",
+  "d": 99,
+  "label": "10 US-80 BUS",
+  "tried": 2
+ },
+ "sivil-haklar#2": {
+  "pano": "gGehErKijQU6rtvcYOvUTQ",
+  "lat": 38.8861996,
+  "lng": -77.0449319,
+  "road": "residential",
+  "d": 65,
+  "label": "121 West Basin Dr SW",
+  "tried": 1
+ },
+ "11-eylul#0": {
+  "pano": "p-h-o7Rtoou8ocdvai-OTA",
+  "lat": 40.7114787,
+  "lng": -74.0143194,
+  "road": "ring",
+  "d": 80,
+  "label": "110 West St",
+  "tried": 23
+ },
+ "11-eylul#1": {
+  "pano": "5vsoR1a8cVrBbHccYPqPRw",
+  "lat": 38.868969,
+  "lng": -77.0590563,
+  "road": "tertiary",
+  "d": 3,
+  "label": "N Rotary Rd",
+  "tried": 1
+ },
+ "umuda-davet#1": {
+  "pano": "DTNcuLQFr_2UdW6J90VpwA",
+  "lat": 40.6995544,
+  "lng": -74.0391815,
+  "label": "Ellis Island (manual)"
+ },
+ "nyc#0": {
+  "pano": "XptaTeLvnqjSAmm9YPYQoQ",
+  "lat": 40.7522095,
+  "lng": -73.9778783,
+  "road": "ring",
+  "d": 80,
+  "label": "89 E 42nd St",
+  "tried": 22
+ },
+ "nyc#1": {
+  "pano": "Onz2Ee-6WUuSKNi5V8-TAw",
+  "lat": 40.7590127,
+  "lng": -73.9783151,
+  "road": "ring",
+  "d": 45,
+  "label": "33 W 50th St",
+  "tried": 10
+ },
+ "nyc#2": {
+  "pano": "y6Yr0q06OJNoEZp5LyxuqQ",
+  "lat": 40.7478591,
+  "lng": -74.0046063,
+  "road": "ring",
+  "d": 20,
+  "label": "509 W 23rd St",
+  "tried": 4
+ },
+ "nyc#3": {
+  "pano": "Pa3vuViZBm3PnhlVTFfZAQ",
+  "lat": 40.7062439,
+  "lng": -74.0092317,
+  "road": "ring",
+  "d": 20,
+  "label": "46 Wall St",
+  "tried": 4
+ },
+ "nyc#4": {
+  "pano": "F89CV7KSfhQwRfuOG-Hz7Q",
+  "lat": 40.7035092,
+  "lng": -73.9895694,
+  "road": "ring",
+  "d": 20,
+  "label": "22 Washington St",
+  "tried": 1
+ },
+ "nyc#5": {
+  "pano": "nWGis4po9CRxMW1_3tijyQ",
+  "lat": 40.5757888,
+  "lng": -73.9707139,
+  "road": "ring",
+  "d": 20,
+  "label": "199 Sea Breeze Ave",
+  "tried": 1
+ },
+ "manhattan#0": {
+  "pano": "Oq2_w5LH0CQFRrQDtvk_WA",
+  "lat": 40.7626829,
+  "lng": -73.9742292,
+  "road": "ring",
+  "d": 20,
+  "label": "727 5th Ave",
+  "tried": 8
+ },
+ "manhattan#1": {
+  "pano": "gfS_Ns-HjjTIz2Ff3BPfLA",
+  "lat": 40.715805,
+  "lng": -73.9964206,
+  "road": "ring",
+  "d": 45,
+  "label": "50 Bowery",
+  "tried": 11
+ },
+ "manhattan#2": {
+  "pano": "S0s9vbop8JO55isUPajWdA",
+  "lat": 40.7307705,
+  "lng": -73.9956556,
+  "road": "ring",
+  "d": 140,
+  "label": "1 Washington Square N",
+  "tried": 27
+ },
+ "manhattan#3": {
+  "pano": "tMRfus9M9XcuwFTQlf9hJg",
+  "lat": 40.7578968,
+  "lng": -73.9853065,
+  "road": "ring",
+  "d": 20,
+  "label": "182 W 45th St",
+  "tried": 4
+ },
+ "manhattan#4": {
+  "pano": "b17XskhaUvDvFEHyLqI5IQ",
+  "lat": 40.7487473,
+  "lng": -73.9852999,
+  "road": "ring",
+  "d": 45,
+  "label": "7 W 34th St.",
+  "tried": 10
+ },
+ "manhattan#5": {
+  "pano": "kNbmetVs98lPTQJ8FNQdig",
+  "lat": 40.7741966,
+  "lng": -73.9705902,
+  "label": "Bethesda Terrace (manual)"
+ },
+ "soguk-savas#1": {
+  "none": true,
+  "tried": 46
+ },
+ "manhattan#7": {
+  "pano": "p-h-o7Rtoou8ocdvai-OTA",
+  "lat": 40.7114787,
+  "lng": -74.0143194,
+  "road": "ring",
+  "d": 80,
+  "label": "110 West St",
+  "tried": 23
+ },
+ "manhattan#8": {
+  "pano": "LtbkUro_iGqk4hcGOG7S3w",
+  "lat": 40.7794655,
+  "lng": -73.9615489,
+  "road": "ring",
+  "d": 140,
+  "label": "1 E 83rd St",
+  "tried": 27
+ },
+ "nyc-yasam#0": {
+  "pano": "F_EhRZXosrYGj4z0oXeKnw",
+  "lat": 40.7224678,
+  "lng": -73.9873659,
+  "road": "ring",
+  "d": 20,
+  "label": "203 E Houston St",
+  "tried": 1
+ },
+ "manhattan#6": {
+  "pano": "eAwOnQ7vuktgN8p2La8mgw",
+  "lat": 40.7061765,
+  "lng": -73.996798,
+  "label": "Brooklyn Brg (manual)",
+  "hd": 300
+ },
+ "nyc-yasam#1": {
+  "pano": "iZqa1mTUbKzcveptSUiRKA",
+  "lat": 40.7362177,
+  "lng": -73.9909865,
+  "road": "ring",
+  "d": 45,
+  "label": "25 Union Square W",
+  "tried": 16
+ },
+ "nyc-yasam#2": {
+  "pano": "mam9JwP0KwXmb1gaCkjXxQ",
+  "lat": 40.7588635,
+  "lng": -73.8301446,
+  "road": "ring",
+  "d": 20,
+  "label": "135-90 40th Rd",
+  "tried": 4
+ },
+ "boston#0": {
+  "pano": "lqCT10XETAzIGu6tLvwpOQ",
+  "lat": 42.359693,
+  "lng": -71.0542613,
+  "road": "ring",
+  "d": 45,
+  "label": "55 Chatham St",
+  "tried": 12
+ },
+ "boston#1": {
+  "pano": "RtRUh0ii4rRMC0AMUymfSg",
+  "lat": 42.3578179,
+  "lng": -71.0700854,
+  "road": "ring",
+  "d": 20,
+  "label": "107 Mt Vernon St",
+  "tried": 1
+ },
+ "boston#2": {
+  "pano": "tF54CqtQbpEB2upQd2c4SA",
+  "lat": 42.3648228,
+  "lng": -71.0540557,
+  "road": "ring",
+  "d": 20,
+  "label": "4 N Bennet Pl",
+  "tried": 2
+ },
+ "boston#3": {
+  "pano": "2CQF0Umxg1gzWTntezSMyg",
+  "lat": 42.3573344,
+  "lng": -71.0659135,
+  "road": "ring",
+  "d": 250,
+  "label": "3 Walnut St",
+  "tried": 33
+ },
+ "boston#4": {
+  "pano": "aCYXc7JXP6zFZx9YUqP-og",
+  "lat": 42.3747761,
+  "lng": -71.1186756,
+  "road": "ring",
+  "d": 45,
+  "label": "1465 Massachusetts Ave",
+  "tried": 16
+ },
+ "boston#5": {
+  "pano": "TBjhx_UkQaFhpI_44dhxgA",
+  "lat": 42.3471847,
+  "lng": -71.0971466,
+  "road": "ring",
+  "d": 80,
+  "label": "64 Lansdowne St",
+  "tried": 17
+ },
+ "new-england#0": {
+  "pano": "IT2gtyxP2Y6PpFAM4XQwow",
+  "lat": 41.4695464,
+  "lng": -71.2995866,
+  "road": "ring",
+  "d": 20,
+  "label": "44 Ochre Point Ave",
+  "tried": 4
+ },
+ "new-england#1": {
+  "pano": "wsO_Bwcz-f-xuT9al-asdA",
+  "lat": 43.6230064,
+  "lng": -70.2089286,
+  "road": "ring",
+  "d": 80,
+  "label": "12 Captain Strout Cir",
+  "tried": 23
+ },
+ "new-england#2": {
+  "pano": "1moQWrf4sMG2kohvZ4SX1Q",
+  "lat": 41.3541711,
+  "lng": -71.966493,
+  "road": "ring",
+  "d": 20,
+  "label": "23 E Main St",
+  "tried": 1
+ },
+ "niagara#0": {
+  "pano": "dfGqIvCmEQSEkUILxa90PA",
+  "lat": 43.0800766,
+  "lng": -79.0714001,
+  "road": "ring",
+  "d": 250,
+  "label": "Goat Island Rd",
+  "tried": 35
+ },
+ "philadelphia#0": {
+  "pano": "sIjvc3b3wUUzuY8YhQSteQ",
+  "lat": 39.9527798,
+  "lng": -75.1424252,
+  "road": "ring",
+  "d": 20,
+  "label": "129 Elfreth's Alley",
+  "tried": 1
+ },
+ "new-england#3": {
+  "pano": "7L_4nbdhsn2WW97VNiw_4Q",
+  "lat": 42.5214767,
+  "lng": -70.8956534,
+  "road": "ring",
+  "d": 20,
+  "label": "Washington St",
+  "tried": 7
+ },
+ "philadelphia#1": {
+  "pano": "b4kBBpu470Os7r0t0pFCqA",
+  "lat": 39.9528843,
+  "lng": -75.1590568,
+  "road": "ring",
+  "d": 45,
+  "label": "1106 Filbert St",
+  "tried": 13
+ },
+ "philadelphia#3": {
+  "pano": "yLr0gLzf5Ldp3e0Vb1wPZQ",
+  "lat": 39.9496629,
+  "lng": -75.1506392,
+  "road": "ring",
+  "d": 20,
+  "label": "104 State Rte 2005",
+  "tried": 7
+ },
+ "philadelphia#2": {
+  "pano": "sPhtn54efEiTlt8828SPJQ",
+  "lat": 39.9493973,
+  "lng": -75.1507206,
+  "road": "ring",
+  "d": 80,
+  "label": "99 S 6th St",
+  "tried": 24
+ },
+ "washington-dc#0": {
+  "pano": "np8cKFtx7DuxnRz_sgV4cA",
+  "lat": 38.9053958,
+  "lng": -77.062762,
+  "road": "ring",
+  "d": 20,
+  "label": "1200 Wisconsin Ave NW",
+  "tried": 4
+ },
+ "11-eylul#2": {
+  "pano": "EzhA8pQy8DQSErN8U_tVYw",
+  "lat": 40.0587938,
+  "lng": -78.9047259,
+  "road": "ring",
+  "d": 250,
+  "label": "139 Ring Rd",
+  "tried": 39
+ },
+ "washington-dc#1": {
+  "pano": "P6TH4govPXI99YuytlH72g",
+  "lat": 38.8890875,
+  "lng": -77.0256506,
+  "road": "ring",
+  "d": 45,
+  "label": "993 Jefferson Dr SW",
+  "tried": 10
+ },
+ "philadelphia#4": {
+  "pano": "f1vLw852Gh9sNvkpnwPsTQ",
+  "lat": 39.9643972,
+  "lng": -75.1810392,
+  "road": "ring",
+  "d": 140,
+  "label": "2399 Spring Garden Tunnel",
+  "tried": 29
+ },
+ "washington-dc#2": {
+  "pano": "8wBNC5I8rwmKdT4BsvPNpA",
+  "lat": 38.8801229,
+  "lng": -77.0350043,
+  "road": "ring",
+  "d": 140,
+  "label": "13 E Basin Dr SW",
+  "tried": 28
+ },
+ "washington-dc#5": {
+  "pano": "hV1bAZXPEhNDyNm8cHUUpg",
+  "lat": 38.8901821,
+  "lng": -77.0502164,
+  "road": "ring",
+  "d": 80,
+  "label": "Lincoln Memorial Cir NW",
+  "tried": 17
+ },
+ "washington-dc#3": {
+  "pano": "FQ_WKdWS3toHY3-mSF__pQ",
+  "lat": 38.8921289,
+  "lng": -77.0091489,
+  "road": "ring",
+  "d": 250,
+  "label": "US-1 ALT",
+  "tried": 33
+ },
+ "miami#0": {
+  "pano": "ehm-NyzCF6TAPCTp9ts7YA",
+  "lat": 25.8014527,
+  "lng": -80.1994288,
+  "road": "ring",
+  "d": 45,
+  "label": "219 NW 26th St",
+  "tried": 9
+ },
+ "washington-dc#6": {
+  "pano": "af3J_BCiQ3HbCQnj9TYyvg",
+  "lat": 38.8878362,
+  "lng": -77.0333229,
+  "road": "ring",
+  "d": 250,
+  "label": "620 Independence Ave SW",
+  "tried": 36
+ },
+ "washington-dc#4": {
+  "pano": "dYhcOn7-M5aIfGw26mUKJQ",
+  "lat": 38.8977111,
+  "lng": -77.0336687,
+  "road": "ring",
+  "d": 250,
+  "label": "600 15th St NW",
+  "tried": 35
+ },
+ "miami#2": {
+  "pano": "IabNSiAF2nYykwozLjfzKQ",
+  "lat": 25.7824503,
+  "lng": -80.1302027,
+  "road": "ring",
+  "d": 20,
+  "label": "1144 Ocean Dr",
+  "tried": 6
+ },
+ "miami#3": {
+  "pano": "JLANqZbjPELZR1Ocl7vzlg",
+  "lat": 25.7659515,
+  "lng": -80.2194708,
+  "road": "ring",
+  "d": 45,
+  "label": "770 SW 15th Ave",
+  "tried": 9
+ },
+ "miami#1": {
+  "pano": "Gw5OqqR60-ON6LaGEvdPXQ",
+  "lat": 25.7775575,
+  "lng": -80.1872906,
+  "road": "ring",
+  "d": 80,
+  "label": "401 NE 4th St",
+  "tried": 22
+ },
+ "new-orleans#0": {
+  "pano": "_oOs76ShmeC7hNWSpZ1Maw",
+  "lat": 29.963913,
+  "lng": -90.0577904,
+  "road": "ring",
+  "d": 20,
+  "label": "618 Frenchmen St",
+  "tried": 6
+ },
+ "new-orleans#1": {
+  "pano": "8d7Ayj8A55gtC1ovfcGepA",
+  "lat": 29.9288222,
+  "lng": -90.0844342,
+  "road": "ring",
+  "d": 20,
+  "label": "1403 Washington Ave",
+  "tried": 5
+ },
+ "new-orleans#2": {
+  "pano": "ocG1cUUohqgWWlkqyVBxhw",
+  "lat": 29.9575398,
+  "lng": -90.0620465,
+  "road": "ring",
+  "d": 20,
+  "label": "798 Decatur St",
+  "tried": 8
+ },
+ "orlando#0": {
+  "pano": "BplBQiLhpqZMn2PlJ4Lw9A",
+  "lat": 28.4196692,
+  "lng": -81.5812029,
+  "label": "Castle archway (manual)"
+ },
+ "new-orleans#4": {
+  "pano": "U4kVGj1eHmIdNriDsV0jwg",
+  "lat": 29.9588132,
+  "lng": -90.0649952,
+  "road": "ring",
+  "d": 20,
+  "label": "730 Orleans St",
+  "tried": 5
+ },
+ "new-orleans#5": {
+  "pano": "lbLzCClSMtm3ZshnoYsOFg",
+  "lat": 29.9583385,
+  "lng": -90.0652946,
+  "road": "ring",
+  "d": 20,
+  "label": "725 St Peter",
+  "tried": 1
+ },
+ "guney-kultur#0": {
+  "pano": "IgHqi3sXpewi8XyMRRRbtg",
+  "lat": 35.1391634,
+  "lng": -90.0520096,
+  "road": "ring",
+  "d": 45,
+  "label": "US-79",
+  "tried": 11
+ },
+ "guney-kultur#1": {
+  "pano": "3Q2uMQYj2MIv8D5ZSRps6g",
+  "lat": 36.1607705,
+  "lng": -86.7770421,
+  "road": "ring",
+  "d": 20,
+  "label": "28 4th Ave S",
+  "tried": 2
+ },
+ "new-orleans#3": {
+  "pano": "yuDj8BEPG3h_jfYjYkv4xg",
+  "lat": 29.9566603,
+  "lng": -90.0628196,
+  "road": "ring",
+  "d": 80,
+  "label": "700 Decatur St",
+  "tried": 21
+ },
+ "guney-kultur#2": {
+  "pano": "pDlH519HEFM5w9e4vHAQlA",
+  "lat": 32.0790764,
+  "lng": -81.0924922,
+  "road": "ring",
+  "d": 20,
+  "label": "20 W Broughton St",
+  "tried": 1
+ },
+ "houston#1": {
+  "pano": "6ARZGwARwcmEcD4_Jcfpdg",
+  "lat": 29.7598066,
+  "lng": -95.3697042,
+  "road": "ring",
+  "d": 20,
+  "label": "467 McKinney St",
+  "tried": 3
+ },
+ "houston#2": {
+  "pano": "ZFT_kuMmGHvEaW19ft15bA",
+  "lat": 29.7623617,
+  "lng": -95.3823006,
+  "road": "ring",
+  "d": 20,
+  "label": "2241 Memorial Pkwy",
+  "tried": 7
+ },
+ "teksas-sehirler#0": {
+  "pano": "cFTGv_XPHlC2BQqJe3uMWQ",
+  "lat": 30.2672791,
+  "lng": -97.7401636,
+  "road": "ring",
+  "d": 20,
+  "label": "302 Pecan St",
+  "tried": 8
+ },
+ "teksas-sehirler#1": {
+  "pano": "G4E08lUMZyQMbfCVIi1A0w",
+  "lat": 32.7888666,
+  "lng": -97.3472689,
+  "road": "ring",
+  "d": 20,
+  "label": "127 E Exchange Ave",
+  "tried": 4
+ },
+ "teksas-sehirler#2": {
+  "pano": "BfIhwULSezLbl98avZEWUg",
+  "lat": 29.4264258,
+  "lng": -98.4861124,
+  "road": "ring",
+  "d": 45,
+  "label": "705 E Houston St",
+  "tried": 9
+ },
+ "teksas-sehirler#3": {
+  "pano": "CinikTno3gOQh_FluvGa-Q",
+  "lat": 29.4232045,
+  "lng": -98.4887413,
+  "road": "ring",
+  "d": 20,
+  "label": "203 W Market St",
+  "tried": 1
+ },
+ "teksas-sehirler#4": {
+  "pano": "9Pbx04rUnWP4qJUaZgF_0A",
+  "lat": 32.7787312,
+  "lng": -96.8081145,
+  "road": "ring",
+  "d": 20,
+  "label": "492 Main St",
+  "tried": 3
+ },
+ "chicago#0": {
+  "pano": "-lxjaYV47ncxH1q3TO05Ug",
+  "lat": 41.8941437,
+  "lng": -87.6244279,
+  "road": "ring",
+  "d": 20,
+  "label": "129 E Erie St",
+  "tried": 1
+ },
+ "houston#0": {
+  "pano": "sbYZ532jHFrhE_9wiVyc2w",
+  "lat": 29.553241,
+  "lng": -95.0969247,
+  "road": "ring",
+  "d": 140,
+  "label": "17372 Saturn Ln",
+  "tried": 25
+ },
+ "chicago#2": {
+  "pano": "A2K72uMxUD-cCArwuUmw9g",
+  "lat": 41.887998,
+  "lng": -87.6257042,
+  "road": "ring",
+  "d": 20,
+  "label": "72 E Wacker Dr",
+  "tried": 3
+ },
+ "chicago#1": {
+  "pano": "LfOeWPybNRHXCsoPE0HxwA",
+  "lat": 41.9484098,
+  "lng": -87.6543342,
+  "road": "ring",
+  "d": 80,
+  "label": "3637 N Sheffield Ave",
+  "tried": 19
+ },
+ "chicago#3": {
+  "pano": "lJtI3dNieiiqTWg9xHXltw",
+  "lat": 41.8827392,
+  "lng": -87.6241723,
+  "road": "ring",
+  "d": 80,
+  "label": "11 N Michigan Ave",
+  "tried": 23
+ },
+ "chicago#4": {
+  "pano": "Hhr_EJCqRjKPv_VsDsgYMw",
+  "lat": 41.8793357,
+  "lng": -87.6359428,
+  "road": "ring",
+  "d": 45,
+  "label": "317 W Adams St",
+  "tried": 9
+ },
+ "chicago#5": {
+  "pano": "s_lPO_14tlnvG89-zc-PoA",
+  "lat": 41.8921961,
+  "lng": -87.6085656,
+  "road": "ring",
+  "d": 45,
+  "label": "600 E Grand Ave",
+  "tried": 9
+ },
+ "orta-bati#0": {
+  "pano": "3ID4QWZkyfSKSm6HtF6xmQ",
+  "lat": 42.3313855,
+  "lng": -83.0455984,
+  "road": "ring",
+  "d": 20,
+  "label": "16 Cadillac Square",
+  "tried": 3
+ },
+ "chicago#6": {
+  "pano": "vj70ew7YLl3dhtpBsTNLbQ",
+  "lat": 41.8835354,
+  "lng": -87.6206821,
+  "road": "ring",
+  "d": 140,
+  "label": "6 S Columbus Dr",
+  "tried": 26
+ },
+ "orta-bati#1": {
+  "pano": "7FPJIjQBneOSqgCDB0SUwQ",
+  "lat": 44.9808527,
+  "lng": -93.2531891,
+  "label": "Stone Arch Bridge (manual)"
+ },
+ "orta-bati#3": {
+  "pano": "GzzT10Gs8bndWtR47A7_9Q",
+  "lat": 38.6241372,
+  "lng": -90.1840241,
+  "road": "ring",
+  "d": 80,
+  "label": "40 S Leonor K Sullivan Blvd",
+  "tried": 20
+ },
+ "denver#0": {
+  "pano": "NI9nid2tsjKEdKAg6_0qAw",
+  "lat": 39.7476005,
+  "lng": -104.9994953,
+  "road": "ring",
+  "d": 20,
+  "label": "1413 Larimer St",
+  "tried": 6
+ },
+ "denver#1": {
+  "pano": "28CC8tv-zyghxMcUQHQTYw",
+  "lat": 39.7400129,
+  "lng": -104.9848551,
+  "road": "ring",
+  "d": 80,
+  "label": "200 US-40",
+  "tried": 17
+ },
+ "denver#2": {
+  "pano": "F4YHLs3CFZLvcr9RTYZrGQ",
+  "lat": 39.6654387,
+  "lng": -105.2037438,
+  "road": "ring",
+  "d": 140,
+  "label": "Trading Post Rd",
+  "tried": 27
+ },
+ "orlando#1": {
+  "none": true,
+  "tried": 43
+ },
+ "orta-bati#2": {
+  "none": true,
+  "tried": 40
+ },
+ "yellowstone#0": {
+  "pano": "a_lRy481K-qZGdJLtjPw5g",
+  "lat": 44.4614228,
+  "lng": -110.8277044,
+  "label": "Old Faithful boardwalk (manual)"
+ },
+ "yellowstone#2": {
+  "pano": "cEi5GmZoMIDJ5YSmP2S8wQ",
+  "lat": 44.7198023,
+  "lng": -110.4963049,
+  "road": "ring",
+  "d": 80,
+  "label": "N Rim Dr",
+  "tried": 17
+ },
+ "salt-lake#0": {
+  "pano": "13pdbQPlGcTi1ai0_z88mw",
+  "lat": 40.7715968,
+  "lng": -111.8898606,
+  "road": "ring",
+  "d": 250,
+  "label": "57 E North Temple St",
+  "tried": 34
+ },
+ "salt-lake#1": {
+  "pano": "YEeGpzQg13KnMHTkq83JAg",
+  "lat": 40.7799633,
+  "lng": -111.8881736,
+  "road": "ring",
+  "d": 250,
+  "label": "51 E 500 N",
+  "tried": 33
+ },
+ "yellowstone#1": {
+  "none": true,
+  "tried": 40
+ },
+ "denver#3": {
+  "none": true,
+  "tried": 43
+ },
+ "buyuk-kanyon#0": {
+  "pano": "Nk-wDV-1pGf42LrjP8qk2g",
+  "lat": 36.0610564,
+  "lng": -112.1077013,
+  "label": "Rim walkway (manual)",
+  "hd": 330
+ },
+ "buyuk-kanyon#2": {
+  "none": true,
+  "tried": 42
+ },
+ "las-vegas#0": {
+  "pano": "W1kXmNmceyjbituHcKkwTg",
+  "lat": 36.170862,
+  "lng": -115.1440569,
+  "road": "ring",
+  "d": 20,
+  "label": "101 N Casino Center Blvd",
+  "tried": 1
+ },
+ "las-vegas#1": {
+  "pano": "k-BBrBx6v8lgI09KXwx-XQ",
+  "lat": 36.114907,
+  "lng": -115.1766833,
+  "road": "ring",
+  "d": 250,
+  "label": "916 NV-592",
+  "tried": 33
+ },
+ "las-vegas#2": {
+  "pano": "fsJFMzB_8-pFAIVfxyhXGA",
+  "lat": 36.1148951,
+  "lng": -115.1727415,
+  "road": "ring",
+  "d": 20,
+  "label": "3599 Las Vegas Blvd S",
+  "tried": 1
+ },
+ "las-vegas#3": {
+  "pano": "EmvHAgm8tFjidfqogkWCRg",
+  "lat": 36.082158,
+  "lng": -115.1725748,
+  "road": "ring",
+  "d": 20,
+  "label": "5271 Las Vegas Blvd S",
+  "tried": 2
+ },
+ "buyuk-kanyon#1": {
+  "none": true,
+  "tried": 43
+ },
+ "las-vegas#4": {
+  "pano": "ftn7wVXtNPqq3fP4mmtjPg",
+  "lat": 36.0124876,
+  "lng": -114.7414804,
+  "road": "viewpoint",
+  "d": 0,
+  "label": "29980 US-93",
+  "tried": 2
+ },
+ "las-vegas-gece#0": {
+  "pano": "ngQj60aGGkFEaV1XcmR_bg",
+  "lat": 36.1222518,
+  "lng": -115.1626715,
+  "road": "ring",
+  "d": 20,
+  "label": "239 Sands Ave",
+  "tried": 2
+ },
+ "las-vegas-gece#1": {
+  "pano": "N9xBOBl9ZipSoa0cnrV12g",
+  "lat": 36.1176154,
+  "lng": -115.1679081,
+  "road": "ring",
+  "d": 20,
+  "label": "3953 Audrie St",
+  "tried": 3
+ },
+ "las-vegas-gece#3": {
+  "pano": "y1rFAsWCW_z0_t9B2i2Rdw",
+  "lat": 36.1771988,
+  "lng": -115.1352366,
+  "road": "ring",
+  "d": 20,
+  "label": "548 E McWilliams Ave",
+  "tried": 1
+ },
+ "las-vegas-gece#4": {
+  "pano": "O2XYfDU2X9woGzbQ_BAPgw",
+  "lat": 36.1351327,
+  "lng": -115.4269687,
+  "road": "ring",
+  "d": 20,
+  "label": "Red Rock Visitor Center Rd",
+  "tried": 1
+ },
+ "los-angeles#0": {
+  "pano": "CHm0yjM7MfRBIDGf7xgGWA",
+  "lat": 33.9851373,
+  "lng": -118.4721806,
+  "road": "ring",
+  "d": 45,
+  "label": "1932 Ocean Front Walk",
+  "tried": 11
+ },
+ "los-angeles#1": {
+  "pano": "0ZEjdu0f2GriqpJGQ3WlFw",
+  "lat": 34.0694897,
+  "lng": -118.402594,
+  "road": "ring",
+  "d": 20,
+  "label": "9476 Brighton Way",
+  "tried": 4
+ },
+ "los-angeles#2": {
+  "pano": "6Ibj3Taju87I9p2yRR_pfQ",
+  "lat": 34.1388553,
+  "lng": -118.3604931,
+  "road": "viewpoint",
+  "d": 0,
+  "label": "333 Universal Hollywood Dr",
+  "tried": 3
+ },
+ "los-angeles#3": {
+  "pano": "sUbWaD_JIUANXA9Go2AdKQ",
+  "lat": 34.1291152,
+  "lng": -118.3296459,
+  "road": "viewpoint",
+  "d": 0,
+  "label": "2701 Lake Hollywood Dr",
+  "tried": 1
+ },
+ "las-vegas-gece#2": {
+  "pano": "s04wh6JONtF9wHYWOYtkyg",
+  "lat": 36.1161686,
+  "lng": -115.1729425,
+  "road": "ring",
+  "d": 140,
+  "label": "3570 Las Vegas Blvd S",
+  "tried": 27
+ },
+ "los-angeles#5": {
+  "pano": "vmS1lPw-_PqVyhesFo6mng",
+  "lat": 34.0099138,
+  "lng": -118.4945141,
+  "road": "ring",
+  "d": 140,
+  "label": "52 Seaside Terrace",
+  "tried": 27
+ },
+ "los-angeles#6": {
+  "pano": "Rr2Rg53dDwWMztxAdgkECQ",
+  "lat": 34.1018048,
+  "lng": -118.3267381,
+  "road": "ring",
+  "d": 20,
+  "label": "1680 Vine St",
+  "tried": 1
+ },
+ "san-diego#0": {
+  "pano": "AgLSJ3RZ2fu10svuYVQZ9Q",
+  "lat": 32.7114677,
+  "lng": -117.1599302,
+  "road": "ring",
+  "d": 20,
+  "label": "599 Market St",
+  "tried": 7
+ },
+ "san-diego#1": {
+  "pano": "pCa7taAXSrOyY6y8TBZurQ",
+  "lat": 32.7152655,
+  "lng": -117.1730571,
+  "road": "ring",
+  "d": 250,
+  "label": "937 N Harbor Dr",
+  "tried": 34
+ },
+ "salt-lake#2": {
+  "none": true,
+  "tried": 43
+ },
+ "san-diego#2": {
+  "pano": "OGvGeV4iZMSVnvTUGguR8A",
+  "lat": 32.7554268,
+  "lng": -117.1977989,
+  "road": "ring",
+  "d": 80,
+  "label": "4060 Wallace St",
+  "tried": 24
+ },
+ "san-diego#4": {
+  "pano": "H7Ti8FM2I1VV7VFgVUI9rQ",
+  "lat": 32.8500292,
+  "lng": -117.2712627,
+  "road": "ring",
+  "d": 20,
+  "label": "1241 Coast Blvd",
+  "tried": 4
+ },
+ "pch#0": {
+  "pano": "mMNyaMj02MgHR0fbHCGD_A",
+  "lat": 36.371669,
+  "lng": -121.9019868,
+  "road": "ring",
+  "d": 20,
+  "label": "CA-1",
+  "tried": 1
+ },
+ "los-angeles#4": {
+  "pano": "Ohfae-QQcEe7ZpXXT1bBEQ",
+  "lat": 34.1203623,
+  "lng": -118.3004579,
+  "label": "2875 W Observatory Rd (manual)"
+ },
+ "san-diego#3": {
+  "pano": "cTEXC5U_UdrxlNRBQWLjlA",
+  "lat": 32.733826,
+  "lng": -117.1454387,
+  "road": "ring",
+  "d": 45,
+  "label": "2110 Zoo Pl",
+  "tried": 14
+ },
+ "san-francisco#0": {
+  "pano": "6CgdzwB8IzeMf983rZ7tLw",
+  "lat": 37.8081262,
+  "lng": -122.4177701,
+  "road": "ring",
+  "d": 20,
+  "label": "1 Al Scoma Way",
+  "tried": 1
+ },
+ "san-francisco#1": {
+  "pano": "jv_9rp9jhUQqnG9PcIVGCw",
+  "lat": 37.7700182,
+  "lng": -122.4468574,
+  "road": "ring",
+  "d": 20,
+  "label": "1489 Haight St",
+  "tried": 1
+ },
+ "san-francisco#2": {
+  "pano": "b75mkwS2CZuSB3w9UUpWnA",
+  "lat": 37.76093,
+  "lng": -122.4347894,
+  "road": "ring",
+  "d": 20,
+  "label": "4096 18th St",
+  "tried": 3
+ },
+ "pch#2": {
+  "pano": "GfNYTs-ZxZf7o3bmi8ie7w",
+  "lat": 36.5550594,
+  "lng": -121.9234544,
+  "road": "ring",
+  "d": 20,
+  "label": "360 Ocean Ave",
+  "tried": 6
+ },
+ "pch#1": {
+  "pano": "G_hzH2625_rbZXEBUDeCaQ",
+  "lat": 36.1598604,
+  "lng": -121.6723166,
+  "road": "ring",
+  "d": 250,
+  "label": "53034 Cabrillo Hwy",
+  "tried": 33
+ },
+ "san-francisco#5": {
+  "pano": "kvnIIIMdZHIqHFqmhGg3PQ",
+  "lat": 37.8020929,
+  "lng": -122.418568,
+  "road": "ring",
+  "d": 20,
+  "label": "1033 Lombard St",
+  "tried": 4
+ },
+ "san-francisco#6": {
+  "pano": "klasy9pPmc74z2iFLu6oIA",
+  "lat": 37.7760703,
+  "lng": -122.4329382,
+  "road": "ring",
+  "d": 20,
+  "label": "710 Steiner St",
+  "tried": 6
+ },
+ "san-francisco#7": {
+  "pano": "8yWcIT2LcQCpU_rY06oPGQ",
+  "lat": 37.7941149,
+  "lng": -122.407585,
+  "road": "ring",
+  "d": 20,
+  "label": "868 Clay St",
+  "tried": 2
+ },
+ "seattle#0": {
+  "pano": "mIepBP6SkkEjHQt_Z8mfFQ",
+  "lat": 47.6199781,
+  "lng": -122.348531,
+  "road": "ring",
+  "d": 80,
+  "label": "401 Broad St",
+  "tried": 20
+ },
+ "seattle#1": {
+  "pano": "NG0ouK5Wz9Uu4Q-_M3k6pw",
+  "lat": 47.6098495,
+  "lng": -122.341962,
+  "road": "ring",
+  "d": 20,
+  "label": "82 Stewart St",
+  "tried": 2
+ },
+ "seattle#2": {
+  "pano": "pmkM273v38BcX2jtOhHfww",
+  "lat": 47.6295702,
+  "lng": -122.3599267,
+  "road": "ring",
+  "d": 20,
+  "label": "213 W Highland Dr",
+  "tried": 1
+ },
+ "seattle#3": {
+  "pano": "1Ei0hgAU9k4ebaKIP7yMvw",
+  "lat": 47.6509479,
+  "lng": -122.3471329,
+  "road": "ring",
+  "d": 20,
+  "label": "871 N 36th St",
+  "tried": 4
+ },
+ "san-francisco#3": {
+  "pano": "gKrs8Pnj4Eey3hlNNDpAeA",
+  "lat": 37.8175791,
+  "lng": -122.4783609,
+  "road": "ring",
+  "d": 250,
+  "label": "Shoreline Hwy",
+  "tried": 37
+ },
+ "san-francisco#4": {
+  "pano": "dj0j-zMTBrKpMSheL72L-Q",
+  "lat": 37.8262766,
+  "lng": -122.4221921,
+  "label": "Alcatraz grounds (manual)"
+ },
+ "noel#0": {
+  "pano": "Onz2Ee-6WUuSKNi5V8-TAw",
+  "lat": 40.7590127,
+  "lng": -73.9783151,
+  "road": "ring",
+  "d": 45,
+  "label": "33 W 50th St",
+  "tried": 10
+ },
+ "seattle#4": {
+  "pano": "AwZsf9h_KgISKMeP0I7l7g",
+  "lat": 47.6640829,
+  "lng": -122.3978441,
+  "road": "ring",
+  "d": 140,
+  "label": "3126 W Commodore Way",
+  "tried": 29
+ }
+}

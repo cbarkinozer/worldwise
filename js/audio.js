@@ -19,16 +19,29 @@ const Sound = (() => {
       } catch (e) { ctx = null; }
     }
     ctx?.resume();
+    if (cur.el) wire(cur.el);
     if (musicOn && cur.el && cur.el.paused) cur.el.play().catch(() => {});
   }
   ['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, unlock, { capture: true }));
 
   // ---------- music ----------
+  // iOS Safari ignores HTMLMediaElement.volume, so once the AudioContext exists every <audio> is routed through a
+  // GainNode and fades drive that instead (all audio is same-origin, which createMediaElementSource requires)
+  function wire(el) {
+    if (!ctx || el._g) return;
+    try {
+      const g = ctx.createGain(); g.gain.value = el.volume;
+      ctx.createMediaElementSource(el).connect(g).connect(ctx.destination);
+      el._g = g; el.volume = 1;
+    } catch (e) { /* keep plain element volume */ }
+  }
+  const getVol = el => el._g ? el._g.gain.value : el.volume;
+  const setVol = (el, v) => { if (el._g) el._g.gain.value = v; else el.volume = v; };
   function fade(el, to, ms, done) {
-    const from = el.volume, t0 = performance.now();
+    const from = getVol(el), t0 = performance.now();
     const step = now => {
       const p = Math.min(1, (now - t0) / ms);
-      el.volume = Math.max(0, Math.min(1, from + (to - from) * p));
+      setVol(el, Math.max(0, Math.min(1, from + (to - from) * p)));
       p < 1 ? requestAnimationFrame(step) : done && done();
     };
     requestAnimationFrame(step);
@@ -42,6 +55,7 @@ const Sound = (() => {
     if (!m) return;
     const el = new Audio(m.src);
     el.loop = false; el.volume = 0; el.preload = 'auto';
+    wire(el);
     el.onended = () => { if (cur.el === el) cur = { key: null, el: null }; };
     cur.el = el;
     if (musicOn) el.play().then(() => fade(el, MUSIC_VOL, 1500)).catch(() => {});
@@ -64,7 +78,7 @@ const Sound = (() => {
     if (!m) return;
     stopSample();
     const el = sampleEl = new Audio(m.src);
-    el.volume = 0.8;
+    el.volume = 0.8; wire(el);
     el.play().catch(() => {});
     setTimeout(() => { if (sampleEl === el) fade(el, 0, 800, () => el.pause()); }, 8000);
   }

@@ -30,11 +30,15 @@ const App = (() => {
   }
 
   // looping muted clip from Wikimedia Commons (data/media.js), replacing the old drawn SVG scenes
-  function videoTag(v) {
+  // phones that can't play WebM (some iPhones) get the page photo instead of a black box
+  const canWebm = !!document.createElement('video').canPlayType('video/webm');
+  function videoTag(v, posterKey) {
     const m = (window.MEDIA || {})[v.k];
     if (!m) return '';
+    const poster = posterKey && (window.IMAGES || {})[posterKey];
+    if (!canWebm) return '';
     const artist = m.artist.length > 50 ? m.artist.slice(0, 50) + '…' : m.artist;
-    return `<figure class="vid"><video src="${m.src}" autoplay muted loop playsinline preload="auto"></video><figcaption>${v.c}</figcaption><div class="credit">Video: <a href="${m.page}" target="_blank" rel="noopener">${artist}</a> · ${m.license} · Wikimedia Commons</div></figure>`;
+    return `<figure class="vid"><video src="${m.src}" ${poster ? `poster="${poster.src}"` : ''} autoplay muted loop playsinline preload="${innerWidth < 820 ? 'metadata' : 'auto'}" onerror="this.closest('figure').remove()"></video><figcaption>${v.c}</figcaption><div class="credit">Video: <a href="${m.page}" target="_blank" rel="noopener">${artist}</a> · ${m.license} · Wikimedia Commons</div></figure>`;
   }
 
   // "Şehir künyesi": population + origins bar, religion, sports teams, food (tabs inside one box)
@@ -100,7 +104,7 @@ const App = (() => {
       if (p.image) h += imgTag(p.image, 'hero');
       if (p.aiImage) h += imgTag(p.aiImage, 'hero');
       if (p.flight && p.flight.why) h += `<div class="trip"><b>${MODE_ICON[p.flight.mode || 'plane']} Nasıl gittik? ${MODE_NAME[p.flight.mode || 'plane']}${p.flight.time ? ' · ' + p.flight.time : ''}</b><span>${p.flight.why}</span></div>`;
-      if (p.video) h += videoTag(p.video);
+      if (p.video) h += videoTag(p.video, p.image || (p.cards || []).find(c => c.img)?.img);
       if (p.scene) h += `<div data-scene="${p.scene}"></div>`;
       if (p.facts) h += `<div class="facts">${p.facts.map(([v, l]) => `<div class="fact"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('')}</div>`;
       if (p.body) h += `<div class="body">${p.body.map(x => `<p>${x}</p>`).join('')}</div>`;
@@ -171,7 +175,8 @@ const App = (() => {
     const prev = PAGES[cur], forward = i === cur + 1;
     cur = i;
     const p = PAGES[i];
-    if (!fromHash) history.replaceState(null, '', `#/${p.id}`);
+    // pushState so the phone's back button (Android) steps back a page instead of leaving the site
+    if (!fromHash) history.pushState(null, '', `#/${p.id}`);
     state.seen.add(p.id); if (i > 0) state.last = p.id; save();
     Sound.cut();
     Sound.music(musicFor(p));

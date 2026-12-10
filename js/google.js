@@ -18,7 +18,7 @@ const GoogleView = (() => {
   }
 
   const earthUrl = s => `https://earth.google.com/web/@${s.lat},${s.lng},${s.alt || 30}a,${s.range || 900}d,35y,${s.heading || 0}h,${s.tilt || 65}t,0r`;
-  const svUrl = s => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}`;
+  const svUrl = s => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}${s.svPano ? `&pano=${s.svPano}` : ''}`;
   const mapsUrl = s => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q || s.n)}`;
 
   function show(title, bodyHtml, footHtml) {
@@ -26,11 +26,19 @@ const GoogleView = (() => {
     document.getElementById('modal-body').innerHTML = bodyHtml;
     document.getElementById('modal-foot').innerHTML = footHtml;
     document.getElementById('modal').hidden = false;
+    // a history entry for the open modal, so the phone back button closes it instead of changing page
+    if (!history.state?.modal) history.pushState({ modal: 1 }, '', location.href);
   }
-  function close() {
+  function hide() {
     document.getElementById('modal').hidden = true;
     document.getElementById('modal-body').innerHTML = '';
   }
+  function close() {
+    if (document.getElementById('modal').hidden) return;
+    hide();
+    if (history.state?.modal) history.back();
+  }
+  window.addEventListener('popstate', () => { if (!history.state?.modal && !document.getElementById('modal').hidden) hide(); });
 
   const links = s => `<a href="${earthUrl(s)}" target="_blank" rel="noopener">Google Earth'te 3D aç ↗</a>
     <a href="${svUrl(s)}" target="_blank" rel="noopener">Street View'da aç ↗</a>
@@ -62,8 +70,13 @@ const GoogleView = (() => {
   // "Işınlan": inline Street View. Keyless uses the classic svembed endpoint (snaps to the nearest panorama).
   function openStreetView(s) {
     if (!key()) {
-      const lat = s.svLat || s.lat, lng = s.svLng || s.lng;
-      show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen src="https://maps.google.com/maps?q=&layer=c&cbll=${lat},${lng}&cbp=11,${s.svHeading ?? s.heading ?? 0},0,0,0&output=svembed"></iframe>`,
+      const lat = s.svLat || s.lat, lng = s.svLng || s.lng, hd = s.svHeading ?? s.heading ?? 0;
+      // svPano = a checked Google street panorama (tools/sv): open exactly that one, facing the landmark.
+      // Without it the embed snaps to the nearest panorama, which is often someone's indoor photo sphere.
+      const src = s.svPano
+        ? `https://www.google.com/maps/embed?pb=!4v1!6m8!1m7!1s${s.svPano}!2m2!1d${lat}!2d${lng}!3f${hd}!4f0!5f0.7820865974627469`
+        : `https://maps.google.com/maps?q=&layer=c&cbll=${lat},${lng}&cbp=11,${hd},0,0,0&output=svembed`;
+      show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen allow="accelerometer; gyroscope; fullscreen" src="${src}"></iframe>`,
         `<span>Sürükleyerek etrafına bak, oklara tıklayarak yürü.</span> ${links(s)}`);
       return;
     }

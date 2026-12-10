@@ -1,0 +1,1122 @@
+{
+ "lincoln-suikasti#1": {
+  "pano": "ZUxawpX6GcPfZtmsZQAZaw",
+  "lat": 38.8967981,
+  "lng": -77.0260063,
+  "road": "tertiary",
+  "d": 1,
+  "tried": 1
+ },
+ "lincoln-suikasti#0": {
+  "pano": "by1FW6Z1Loqx-4cBWItu2A",
+  "lat": 38.8967143,
+  "lng": -77.0259986,
+  "road": "tertiary",
+  "d": 25,
+  "tried": 2
+ },
+ "soguk-savas#0": {
+  "pano": "AMhR6KRcnf5KQ5IMgG4q8g",
+  "lat": 38.891545,
+  "lng": -77.047722,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "umuda-davet#1": {
+  "pano": "k0Di3QP1zwGUoTFEkQuv-Q",
+  "lat": 40.6995158,
+  "lng": -74.0392238,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "umuda-davet#0": {
+  "pano": "7OhAQ93cSqAR0I3Qk9cCDw",
+  "lat": 40.6890153,
+  "lng": -74.0440691,
+  "road": "service",
+  "d": 41,
+  "tried": 3
+ },
+ "kennedy-suikasti#0": {
+  "pano": "iMXv07Ctw_4gHSsBom9i6g",
+  "lat": 32.7799423,
+  "lng": -96.8082172,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "kennedy-suikasti#1": {
+  "pano": "ir-u5RRK2JPWVozPs3595Q",
+  "lat": 38.8816175,
+  "lng": -77.0713857,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "sivil-haklar#1": {
+  "pano": "__PVnPpj0uTqYb_zLelMzg",
+  "lat": 32.4055762,
+  "lng": -87.0186414,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "sivil-haklar#2": {
+  "pano": "bJeH55lzASggbjVrIL2tYw",
+  "lat": 38.8862602,
+  "lng": -77.0439687,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "lincoln-suikasti#2": {
+  "pano": "bZWsOv7_NO26jkSXFEaMCQ",
+  "lat": 38.8892848,
+  "lng": -77.0496951,
+  "road": "ring",
+  "d": 45,
+  "tried": 11
+ },
+ "11-eylul#1": {
+  "pano": "q_q3qB3a73kA5E3X_6zrsQ",
+  "lat": 38.8690108,
+  "lng": -77.0591594,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "11-eylul#0": {
+  "pano": "zKL6syedGawNj2CKU0i1-Q",
+  "lat": 40.7113732,
+  "lng": -74.0132462,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "sivil-haklar#0": {
+  "pano": "81-4Y6enHfh5roqjvlKV0g",
+  "lat": 35.1344927,
+  "lng": -90.0572132,
+  "road": "ring",
+  "d": 45,
+  "tried": 11
+ },
+ "nyc#1": {
+  "pano": "Onz2Ee-6WUuSKNi5V8-TAw",
+  "lat": 40.7590127,
+  "lng": -73.9783151,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "nyc#2": {
+  "pano": "y6Yr0q06OJNoEZp5LyxuqQ",
+  "lat": 40.7478591,
+  "lng": -74.0046063,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "nyc#3": {
+  "pano": "Pa3vuViZBm3PnhlVTFfZAQ",
+  "lat": 40.7062439,
+  "lng": -74.0092317,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "nyc#4": {
+  "pano": "F89CV7KSfhQwRfuOG-Hz7Q",
+  "lat": 40.7035092,
+  "lng": -73.9895694,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "nyc#0": {
+  "pano": "XptaTeLvnqjSAmm9YPYQoQ",
+  "lat": 40.7522095,
+  "lng": -73.9778783,
+  "road": "ring",
+  "d": 80,
+  "tried": 22
+ },
+ "nyc#5": {
+  "pano": "nWGis4po9CRxMW1_3tijyQ",
+  "lat": 40.5757888,
+  "lng": -73.9707139,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "manhattan#1": {
+  "pano": "WwR1vd6R_huxWU11PyoHGQ",
+  "lat": 40.7158107,
+  "lng": -73.9972883,
+  "road": "ring",
+  "d": 20,
+  "tried": 7
+ },
+ "manhattan#0": {
+  "pano": "Oq2_w5LH0CQFRrQDtvk_WA",
+  "lat": 40.7626829,
+  "lng": -73.9742292,
+  "road": "ring",
+  "d": 20,
+  "tried": 8
+ },
+ "manhattan#2": {
+  "pano": "7f8fVBi_GPtuoFB2zo4m_Q",
+  "lat": 40.7309303,
+  "lng": -73.9972002,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "manhattan#3": {
+  "pano": "tMRfus9M9XcuwFTQlf9hJg",
+  "lat": 40.7578968,
+  "lng": -73.9853065,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "manhattan#4": {
+  "pano": "b17XskhaUvDvFEHyLqI5IQ",
+  "lat": 40.7487473,
+  "lng": -73.9852999,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "manhattan#6": {
+  "pano": "eAwOnQ7vuktgN8p2La8mgw",
+  "lat": 40.7061765,
+  "lng": -73.996798,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "manhattan#7": {
+  "pano": "zKL6syedGawNj2CKU0i1-Q",
+  "lat": 40.7113732,
+  "lng": -74.0132462,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "manhattan#8": {
+  "pano": "_-whs4zuUrjlW_WuttuQlQ",
+  "lat": 40.7792481,
+  "lng": -73.9630252,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "nyc-yasam#0": {
+  "pano": "F_EhRZXosrYGj4z0oXeKnw",
+  "lat": 40.7224678,
+  "lng": -73.9873659,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "manhattan#5": {
+  "pano": "qoxGbULPiXwjZzJFyrdz6g",
+  "lat": 40.7739495,
+  "lng": -73.9703147,
+  "road": "ring",
+  "d": 45,
+  "tried": 11
+ },
+ "nyc-yasam#1": {
+  "pano": "Gi0exKy2u7FGJBZCDMkiGw",
+  "lat": 40.7360445,
+  "lng": -73.9905727,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "niagara#0": {
+  "pano": "AtDf_lt_32Yeq52aXm9NKA",
+  "lat": 43.0800316,
+  "lng": -79.074482,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "nyc-yasam#2": {
+  "pano": "mam9JwP0KwXmb1gaCkjXxQ",
+  "lat": 40.7588635,
+  "lng": -73.8301446,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "boston#1": {
+  "pano": "RtRUh0ii4rRMC0AMUymfSg",
+  "lat": 42.3578179,
+  "lng": -71.0700854,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "boston#2": {
+  "pano": "tF54CqtQbpEB2upQd2c4SA",
+  "lat": 42.3648228,
+  "lng": -71.0540557,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "boston#3": {
+  "pano": "HMw2CBqxUKaW-rhN-mTBtQ",
+  "lat": 42.355216,
+  "lng": -71.0655684,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "boston#0": {
+  "pano": "5e8kZgwpO9P8bFzmtkfowQ",
+  "lat": 42.3598956,
+  "lng": -71.054792,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "boston#4": {
+  "pano": "9hAra_dI12WDyeClFd7N-w",
+  "lat": 42.3746278,
+  "lng": -71.1185804,
+  "road": "ring",
+  "d": 20,
+  "tried": 8
+ },
+ "new-england#0": {
+  "pano": "IT2gtyxP2Y6PpFAM4XQwow",
+  "lat": 41.4695464,
+  "lng": -71.2995866,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "boston#5": {
+  "pano": "TBjhx_UkQaFhpI_44dhxgA",
+  "lat": 42.3471847,
+  "lng": -71.0971466,
+  "road": "ring",
+  "d": 80,
+  "tried": 17
+ },
+ "new-england#2": {
+  "pano": "1moQWrf4sMG2kohvZ4SX1Q",
+  "lat": 41.3541711,
+  "lng": -71.966493,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "new-england#3": {
+  "pano": "7L_4nbdhsn2WW97VNiw_4Q",
+  "lat": 42.5214767,
+  "lng": -70.8956534,
+  "road": "ring",
+  "d": 20,
+  "tried": 7
+ },
+ "philadelphia#0": {
+  "pano": "sIjvc3b3wUUzuY8YhQSteQ",
+  "lat": 39.9527798,
+  "lng": -75.1424252,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "philadelphia#1": {
+  "pano": "b4kBBpu470Os7r0t0pFCqA",
+  "lat": 39.9528843,
+  "lng": -75.1590568,
+  "road": "ring",
+  "d": 45,
+  "tried": 13
+ },
+ "new-england#1": {
+  "pano": "wsO_Bwcz-f-xuT9al-asdA",
+  "lat": 43.6230064,
+  "lng": -70.2089286,
+  "road": "ring",
+  "d": 80,
+  "tried": 23
+ },
+ "philadelphia#2": {
+  "pano": "ywje6wgpkr_RjgzpSns9_g",
+  "lat": 39.949165,
+  "lng": -75.1496193,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "philadelphia#3": {
+  "pano": "y_b7Q8iNCeC4wY2g-wQLkQ",
+  "lat": 39.949625,
+  "lng": -75.1500206,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "11-eylul#2": {
+  "pano": "EzhA8pQy8DQSErN8U_tVYw",
+  "lat": 40.0587938,
+  "lng": -78.9047259,
+  "road": "ring",
+  "d": 250,
+  "tried": 33
+ },
+ "washington-dc#0": {
+  "pano": "y5rB-WDZISoOxElKNAtcfQ",
+  "lat": 38.9057173,
+  "lng": -77.0630482,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "philadelphia#4": {
+  "pano": "TPi-at1d34XZGAtvZUhUTA",
+  "lat": 39.9656935,
+  "lng": -75.1808877,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "washington-dc#1": {
+  "pano": "ArsNre8wpb2aLif5u1IYWw",
+  "lat": 38.8889128,
+  "lng": -77.0259074,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "washington-dc#4": {
+  "pano": "sm3TeVA3nYzzidN7vsJL5A",
+  "lat": 38.8977845,
+  "lng": -77.0365004,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "washington-dc#6": {
+  "pano": "t89jgSSPooDjP08tltDNfQ",
+  "lat": 38.8896902,
+  "lng": -77.0352907,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "washington-dc#5": {
+  "pano": "bZWsOv7_NO26jkSXFEaMCQ",
+  "lat": 38.8892848,
+  "lng": -77.0496951,
+  "road": "ring",
+  "d": 45,
+  "tried": 11
+ },
+ "miami#0": {
+  "pano": "ehm-NyzCF6TAPCTp9ts7YA",
+  "lat": 25.8014527,
+  "lng": -80.1994288,
+  "road": "ring",
+  "d": 45,
+  "tried": 9
+ },
+ "washington-dc#2": {
+  "pano": "hbYzlAu7uC1fhiF0nHKWvQ",
+  "lat": 38.8821212,
+  "lng": -77.0364967,
+  "road": "ring",
+  "d": 80,
+  "tried": 17
+ },
+ "miami#2": {
+  "pano": "IabNSiAF2nYykwozLjfzKQ",
+  "lat": 25.7824503,
+  "lng": -80.1302027,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "miami#3": {
+  "pano": "160Fkg2bSGLWcDSym64Z4w",
+  "lat": 25.7653606,
+  "lng": -80.2192656,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "orlando#0": {
+  "pano": "JJnt_zXz8DcAAAQvwsDp5w",
+  "lat": 28.4195348,
+  "lng": -81.5810727,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "new-orleans#0": {
+  "pano": "_oOs76ShmeC7hNWSpZ1Maw",
+  "lat": 29.963913,
+  "lng": -90.0577904,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "new-orleans#1": {
+  "pano": "8d7Ayj8A55gtC1ovfcGepA",
+  "lat": 29.9288222,
+  "lng": -90.0844342,
+  "road": "ring",
+  "d": 20,
+  "tried": 5
+ },
+ "new-orleans#2": {
+  "pano": "GDr0XgRAbq5rutGJgEVhhw",
+  "lat": 29.9575019,
+  "lng": -90.061711,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "miami#1": {
+  "pano": "Gw5OqqR60-ON6LaGEvdPXQ",
+  "lat": 25.7775575,
+  "lng": -80.1872906,
+  "road": "ring",
+  "d": 80,
+  "tried": 22
+ },
+ "new-orleans#3": {
+  "pano": "BYGzsfB8Jhb50KMNvvexFg",
+  "lat": 29.957543,
+  "lng": -90.0627216,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "new-orleans#5": {
+  "pano": "lbLzCClSMtm3ZshnoYsOFg",
+  "lat": 29.9583385,
+  "lng": -90.0652946,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "new-orleans#4": {
+  "pano": "U4kVGj1eHmIdNriDsV0jwg",
+  "lat": 29.9588132,
+  "lng": -90.0649952,
+  "road": "ring",
+  "d": 20,
+  "tried": 5
+ },
+ "guney-kultur#0": {
+  "pano": "LuRH8PdBS1HQ9aKeyubPsg",
+  "lat": 35.139185,
+  "lng": -90.0523848,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "guney-kultur#1": {
+  "pano": "XPcu09DuoCp3lb8lCBr7LA",
+  "lat": 36.1607816,
+  "lng": -86.7771786,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "guney-kultur#2": {
+  "pano": "pDlH519HEFM5w9e4vHAQlA",
+  "lat": 32.0790764,
+  "lng": -81.0924922,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "houston#1": {
+  "pano": "6ARZGwARwcmEcD4_Jcfpdg",
+  "lat": 29.7598066,
+  "lng": -95.3697042,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "houston#2": {
+  "pano": "B6cSYxE4rUOplOcDdrBJRQ",
+  "lat": 29.7623949,
+  "lng": -95.3819409,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "teksas-sehirler#0": {
+  "pano": "cFTGv_XPHlC2BQqJe3uMWQ",
+  "lat": 30.2672791,
+  "lng": -97.7401636,
+  "road": "ring",
+  "d": 20,
+  "tried": 8
+ },
+ "teksas-sehirler#1": {
+  "pano": "5w7vWY_GMJBHZORov4rZow",
+  "lat": 32.7891983,
+  "lng": -97.3473343,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "teksas-sehirler#2": {
+  "pano": "4aNFsvEm2tJH-BBEr3Kv9g",
+  "lat": 29.4262355,
+  "lng": -98.4860715,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "teksas-sehirler#3": {
+  "pano": "CinikTno3gOQh_FluvGa-Q",
+  "lat": 29.4232045,
+  "lng": -98.4887413,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "teksas-sehirler#4": {
+  "pano": "9Pbx04rUnWP4qJUaZgF_0A",
+  "lat": 32.7787312,
+  "lng": -96.8081145,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "chicago#0": {
+  "pano": "-lxjaYV47ncxH1q3TO05Ug",
+  "lat": 41.8941437,
+  "lng": -87.6244279,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "washington-dc#3": {
+  "pano": "FQ_WKdWS3toHY3-mSF__pQ",
+  "lat": 38.8921289,
+  "lng": -77.0091489,
+  "road": "ring",
+  "d": 250,
+  "tried": 33
+ },
+ "chicago#2": {
+  "pano": "A2K72uMxUD-cCArwuUmw9g",
+  "lat": 41.887998,
+  "lng": -87.6257042,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "chicago#3": {
+  "pano": "ucT1eBFirmRXwVX6cj1DMQ",
+  "lat": 41.8829676,
+  "lng": -87.6229682,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "houston#0": {
+  "pano": "sbYZ532jHFrhE_9wiVyc2w",
+  "lat": 29.553241,
+  "lng": -95.0969247,
+  "road": "ring",
+  "d": 140,
+  "tried": 25
+ },
+ "chicago#1": {
+  "pano": "LfOeWPybNRHXCsoPE0HxwA",
+  "lat": 41.9484098,
+  "lng": -87.6543342,
+  "road": "ring",
+  "d": 80,
+  "tried": 19
+ },
+ "chicago#4": {
+  "pano": "Hhr_EJCqRjKPv_VsDsgYMw",
+  "lat": 41.8793357,
+  "lng": -87.6359428,
+  "road": "ring",
+  "d": 45,
+  "tried": 9
+ },
+ "orta-bati#0": {
+  "pano": "3ID4QWZkyfSKSm6HtF6xmQ",
+  "lat": 42.3313855,
+  "lng": -83.0455984,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "chicago#5": {
+  "pano": "s_lPO_14tlnvG89-zc-PoA",
+  "lat": 41.8921961,
+  "lng": -87.6085656,
+  "road": "ring",
+  "d": 45,
+  "tried": 9
+ },
+ "orta-bati#1": {
+  "pano": "8Z4z7ZMdHVsiKkaC9BVZqg",
+  "lat": 44.9808576,
+  "lng": -93.2531539,
+  "road": "ring",
+  "d": 45,
+  "tried": 9
+ },
+ "chicago#6": {
+  "pano": "AsjWcJ4-jOXdy1bRaeTP8A",
+  "lat": 41.8830689,
+  "lng": -87.6212524,
+  "road": "ring",
+  "d": 80,
+  "tried": 18
+ },
+ "denver#0": {
+  "pano": "NI9nid2tsjKEdKAg6_0qAw",
+  "lat": 39.7476005,
+  "lng": -104.9994953,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "denver#1": {
+  "pano": "ANbknmt-qYUeUCCoHa3YWg",
+  "lat": 39.7392687,
+  "lng": -104.9840315,
+  "road": "ring",
+  "d": 45,
+  "tried": 11
+ },
+ "orta-bati#3": {
+  "pano": "GzzT10Gs8bndWtR47A7_9Q",
+  "lat": 38.6241372,
+  "lng": -90.1840241,
+  "road": "ring",
+  "d": 80,
+  "tried": 20
+ },
+ "denver#2": {
+  "pano": "vDZEtk9gUYcwHzwdBALZmw",
+  "lat": 39.6658032,
+  "lng": -105.2057079,
+  "road": "ring",
+  "d": 45,
+  "tried": 9
+ },
+ "yellowstone#0": {
+  "pano": "wpI_fgDkS-G6LdXucdn3rw",
+  "lat": 44.4614463,
+  "lng": -110.8277359,
+  "road": "ring",
+  "d": 80,
+  "tried": 17
+ },
+ "orta-bati#2": {
+  "pano": "OoHfAsroF34M3lRqzsviTg",
+  "lat": 43.8781849,
+  "lng": -103.4578342,
+  "road": "ring",
+  "d": 140,
+  "tried": 28
+ },
+ "yellowstone#1": {
+  "pano": "1gxx0pIpUHeuqm3I9wsA1Q",
+  "lat": 44.5235344,
+  "lng": -110.8383894,
+  "road": "ring",
+  "d": 140,
+  "tried": 29
+ },
+ "yellowstone#2": {
+  "pano": "cEi5GmZoMIDJ5YSmP2S8wQ",
+  "lat": 44.7198023,
+  "lng": -110.4963049,
+  "road": "ring",
+  "d": 80,
+  "tried": 17
+ },
+ "salt-lake#1": {
+  "pano": "P5KpVAbRkIE-cvMmV6L0Eg",
+  "lat": 40.7775819,
+  "lng": -111.8881832,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "salt-lake#0": {
+  "pano": "13pdbQPlGcTi1ai0_z88mw",
+  "lat": 40.7715968,
+  "lng": -111.8898606,
+  "road": "ring",
+  "d": 250,
+  "tried": 34
+ },
+ "buyuk-kanyon#0": {
+  "pano": "AY_YsvVK1-6eKxnl44VJtA",
+  "lat": 36.0610238,
+  "lng": -112.1076465,
+  "road": "ring",
+  "d": 80,
+  "tried": 21
+ },
+ "las-vegas#0": {
+  "pano": "W1kXmNmceyjbituHcKkwTg",
+  "lat": 36.170862,
+  "lng": -115.1440569,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "las-vegas#1": {
+  "pano": "7_k1nYIJZSwd5fgucLodLA",
+  "lat": 36.1118146,
+  "lng": -115.1754288,
+  "road": "ring",
+  "d": 140,
+  "tried": 28
+ },
+ "las-vegas#2": {
+  "pano": "fsJFMzB_8-pFAIVfxyhXGA",
+  "lat": 36.1148951,
+  "lng": -115.1727415,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "las-vegas#3": {
+  "pano": "EmvHAgm8tFjidfqogkWCRg",
+  "lat": 36.082158,
+  "lng": -115.1725748,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "las-vegas-gece#0": {
+  "pano": "ngQj60aGGkFEaV1XcmR_bg",
+  "lat": 36.1222518,
+  "lng": -115.1626715,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "las-vegas-gece#1": {
+  "pano": "N9xBOBl9ZipSoa0cnrV12g",
+  "lat": 36.1176154,
+  "lng": -115.1679081,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "las-vegas-gece#2": {
+  "pano": "IZqSwVOO_p1h5SlOnPyplQ",
+  "lat": 36.1163569,
+  "lng": -115.1742882,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "las-vegas-gece#3": {
+  "pano": "y1rFAsWCW_z0_t9B2i2Rdw",
+  "lat": 36.1771988,
+  "lng": -115.1352366,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "las-vegas-gece#4": {
+  "pano": "O2XYfDU2X9woGzbQ_BAPgw",
+  "lat": 36.1351327,
+  "lng": -115.4269687,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "los-angeles#0": {
+  "pano": "rO_nxl2JVkP3piDHp0Hlsg",
+  "lat": 33.9849003,
+  "lng": -118.4727739,
+  "road": "ring",
+  "d": 20,
+  "tried": 3
+ },
+ "los-angeles#1": {
+  "pano": "1MJ6HUcAPSVu1BceYa155Q",
+  "lat": 34.0699188,
+  "lng": -118.4027951,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "los-angeles#5": {
+  "pano": "07KpspUph3RNrE6CY72uqA",
+  "lat": 34.0099852,
+  "lng": -118.4958542,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "los-angeles#6": {
+  "pano": "Rr2Rg53dDwWMztxAdgkECQ",
+  "lat": 34.1018048,
+  "lng": -118.3267381,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "los-angeles#4": {
+  "pano": "ZkAJB561rmbILIAhOPlZaA",
+  "lat": 34.120707,
+  "lng": -118.3003807,
+  "road": "ring",
+  "d": 250,
+  "tried": 33
+ },
+ "san-diego#1": {
+  "pano": "dPA1_0Mjqrv0vrLcs-n9Tg",
+  "lat": 32.7138599,
+  "lng": -117.1750909,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "san-diego#0": {
+  "pano": "AgLSJ3RZ2fu10svuYVQZ9Q",
+  "lat": 32.7114677,
+  "lng": -117.1599302,
+  "road": "ring",
+  "d": 20,
+  "tried": 7
+ },
+ "san-diego#2": {
+  "pano": "dG0bFNGOkbllZVGpnWCS9A",
+  "lat": 32.7551608,
+  "lng": -117.1967627,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "san-diego#4": {
+  "pano": "H7Ti8FM2I1VV7VFgVUI9rQ",
+  "lat": 32.8500292,
+  "lng": -117.2712627,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "pch#0": {
+  "pano": "mMNyaMj02MgHR0fbHCGD_A",
+  "lat": 36.371669,
+  "lng": -121.9019868,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "pch#1": {
+  "pano": "JJon_bUbKEZQNPFgPNvfMw",
+  "lat": 36.1575154,
+  "lng": -121.6717363,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "pch#2": {
+  "pano": "GfNYTs-ZxZf7o3bmi8ie7w",
+  "lat": 36.5550594,
+  "lng": -121.9234544,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "san-francisco#0": {
+  "pano": "6CgdzwB8IzeMf983rZ7tLw",
+  "lat": 37.8081262,
+  "lng": -122.4177701,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "san-francisco#1": {
+  "pano": "jv_9rp9jhUQqnG9PcIVGCw",
+  "lat": 37.7700182,
+  "lng": -122.4468574,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "san-francisco#2": {
+  "pano": "TCX_fUlrlE9tLoZ1ax9GzA",
+  "lat": 37.7611004,
+  "lng": -122.4347972,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "san-diego#3": {
+  "pano": "cTEXC5U_UdrxlNRBQWLjlA",
+  "lat": 32.733826,
+  "lng": -117.1454387,
+  "road": "ring",
+  "d": 45,
+  "tried": 14
+ },
+ "san-francisco#4": {
+  "pano": "yDgwfJqTU3RNWSTUamPGAg",
+  "lat": 37.8268443,
+  "lng": -122.4229895,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "san-francisco#5": {
+  "pano": "kvnIIIMdZHIqHFqmhGg3PQ",
+  "lat": 37.8020929,
+  "lng": -122.418568,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "san-francisco#6": {
+  "pano": "klasy9pPmc74z2iFLu6oIA",
+  "lat": 37.7760703,
+  "lng": -122.4329382,
+  "road": "ring",
+  "d": 20,
+  "tried": 6
+ },
+ "san-francisco#7": {
+  "pano": "8yWcIT2LcQCpU_rY06oPGQ",
+  "lat": 37.7941149,
+  "lng": -122.407585,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "seattle#0": {
+  "pano": "Svz6_7CwyijJ6RgjWROnCw",
+  "lat": 47.6202838,
+  "lng": -122.3492251,
+  "road": "ring",
+  "d": 20,
+  "tried": 5
+ },
+ "seattle#1": {
+  "pano": "I9LC9TAFgEknyuaL-z1TcA",
+  "lat": 47.6098198,
+  "lng": -122.3422276,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "seattle#2": {
+  "pano": "pmkM273v38BcX2jtOhHfww",
+  "lat": 47.6295702,
+  "lng": -122.3599267,
+  "road": "ring",
+  "d": 20,
+  "tried": 1
+ },
+ "seattle#3": {
+  "pano": "1Ei0hgAU9k4ebaKIP7yMvw",
+  "lat": 47.6509479,
+  "lng": -122.3471329,
+  "road": "ring",
+  "d": 20,
+  "tried": 4
+ },
+ "seattle#4": {
+  "pano": "EVmt-K7-CyxLxNRjrChClA",
+  "lat": 47.6656134,
+  "lng": -122.3973716,
+  "road": "ring",
+  "d": 20,
+  "tried": 2
+ },
+ "noel#0": {
+  "pano": "Onz2Ee-6WUuSKNi5V8-TAw",
+  "lat": 40.7590127,
+  "lng": -73.9783151,
+  "road": "ring",
+  "d": 45,
+  "tried": 10
+ },
+ "san-francisco#3": {
+  "pano": "AaWaqV2nFgT-OkzBMvRMUw",
+  "lat": 37.8193315,
+  "lng": -122.4790613,
+  "road": "ring",
+  "d": 80,
+  "tried": 22
+ },
+ "soguk-savas#1": {
+  "pano": "d_i4MFCKeXMkhNvopRtfpA",
+  "lat": 28.5236417,
+  "lng": -80.6791991,
+  "road": "viewpoint",
+  "d": 0,
+  "tried": 2
+ },
+ "orlando#1": {
+  "pano": "d_i4MFCKeXMkhNvopRtfpA",
+  "lat": 28.5236417,
+  "lng": -80.6791991,
+  "road": "viewpoint",
+  "d": 0,
+  "tried": 2
+ },
+ "buyuk-kanyon#2": {
+  "none": true,
+  "tried": 42
+ },
+ "las-vegas#4": {
+  "pano": "ftn7wVXtNPqq3fP4mmtjPg",
+  "lat": 36.0124876,
+  "lng": -114.7414804,
+  "road": "viewpoint",
+  "d": 0,
+  "tried": 2
+ },
+ "los-angeles#2": {
+  "pano": "OZVO0AXdxrwoh-lwv5rUWA",
+  "lat": 34.1370339,
+  "lng": -118.3589003,
+  "road": "viewpoint",
+  "d": 0,
+  "tried": 2
+ },
+ "los-angeles#3": {
+  "pano": "sUbWaD_JIUANXA9Go2AdKQ",
+  "lat": 34.1291152,
+  "lng": -118.3296459,
+  "road": "viewpoint",
+  "d": 0,
+  "tried": 1
+ },
+ "buyuk-kanyon#1": {
+  "none": true,
+  "tried": 43
+ },
+ "denver#3": {
+  "none": true,
+  "tried": 43
+ },
+ "salt-lake#2": {
+  "none": true,
+  "tried": 43
+ }
+}

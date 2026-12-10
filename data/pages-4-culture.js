@@ -337,7 +337,7 @@ window.PAGES.push(
     lead: "Şükran Günü biter bitmez ışıklar yanar, şarkılar başlar.",
     camera: { center: [-73.9787, 40.7587], zoom: 15.5, pitch: 55 },
     image: "rockefeller_tree",
-    spots: [{ n: "Rockefeller Center Noel Ağacı", lat: 40.7587, lng: -73.9787, heading: 0, range: 400, tilt: 60 }],
+    spots: [{ n: "Rockefeller Center Noel Ağacı", lat: 40.7587, lng: -73.9787, heading: 0, range: 400, tilt: 60, "svPano": "Onz2Ee-6WUuSKNi5V8-TAw", "svLat": 40.7590127, "svLng": -73.9783151, "svHeading": 223 }],
     cards: [
       { t: "Işıklar ve ağaç", d: "Evler, bahçeler, çatılar ışıklarla süslenir. Bazı mahalleler ışık yarışına girer. New York'ta Rockefeller Center'daki dev ağaç Aralık başında yakılır.", img: "christmas_lights" },
       { t: "Noel Baba (Santa Claus)", d: "24 Aralık gecesi bacadan inip ağacın altına hediye bırakır. Çocuklar ona süt ve kurabiye bırakır. Kökeni Anadolulu bir aziz: Myralı Aziz Nikolaos!" },

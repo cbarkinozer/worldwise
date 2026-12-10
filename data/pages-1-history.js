@@ -167,9 +167,9 @@ window.PAGES.push(
       "Lincoln'ün başlattığı iş tamamlandı: Aralık 1865'te Anayasa'nın 13. maddesi köleliği bütün ülkede yasakladı.",
     ],
     spots: [
-      { n: "Ford Tiyatrosu", lat: 38.8967, lng: -77.0257, heading: 90, range: 400, tilt: 60 },
-      { n: "Petersen Evi (Lincoln'ün öldüğü ev)", lat: 38.8968, lng: -77.0260, heading: 270, range: 300, tilt: 60 },
-      { n: "Lincoln Anıtı", lat: 38.8893, lng: -77.0502, heading: 270, range: 500, tilt: 60 },
+      { n: "Ford Tiyatrosu", lat: 38.8967, lng: -77.0257, heading: 90, range: 400, tilt: 60, "svPano": "by1FW6Z1Loqx-4cBWItu2A", "svLat": 38.8967143, "svLng": -77.0259986, "svHeading": 94 },
+      { n: "Petersen Evi (Lincoln'ün öldüğü ev)", lat: 38.8968, lng: -77.0260, heading: 270, range: 300, tilt: 60, "svPano": "ZUxawpX6GcPfZtmsZQAZaw", "svLat": 38.8967981, "svLng": -77.0260063 },
+      { n: "Lincoln Anıtı", lat: 38.8893, lng: -77.0502, heading: 270, range: 500, tilt: 60, "svPano": "hV1bAZXPEhNDyNm8cHUUpg", "svLat": 38.8901821, "svLng": -77.0502164, "svHeading": 179 },
     ],
     culture: { t: "Suikaste kurban giden dört başkan", d: [
       "Lincoln (1865), James Garfield (1881), William McKinley (1901) ve John F. Kennedy (1963). Bu yüzden ABD başkanları bugün Gizli Servis (Secret Service) tarafından korunur. Bu birim ilginç şekilde Lincoln'ün öldüğü gün sahte parayla mücadele için kurulmuştu.",
@@ -230,8 +230,8 @@ window.PAGES.push(
     camera: { center: [-74.0445, 40.6892], zoom: 14.5, pitch: 60, bearing: 30 },
     image: "statue",
     spots: [
-      { n: "Özgürlük Heykeli", lat: 40.6892, lng: -74.0445, heading: 30, range: 500, tilt: 65 },
-      { n: "Ellis Adası", lat: 40.6995, lng: -74.0396, heading: 200, range: 600, tilt: 60 },
+      { n: "Özgürlük Heykeli", lat: 40.6892, lng: -74.0445, heading: 30, range: 500, tilt: 65, "svPano": "5mjh9jBclhsCzCkpaE0K4g", "svLat": 40.6895863, "svLng": -74.0438014, "svHeading": 234 },
+      { n: "Ellis Adası", lat: 40.6995, lng: -74.0396, heading: 200, range: 600, tilt: 60, "svPano": "DTNcuLQFr_2UdW6J90VpwA", "svLat": 40.6995544, "svLng": -74.0391815, "svHeading": 260 },
     ],
     body: [
       "Heykel, Fransa'nın ABD'ye bağımsızlığın 100. yılı için hediyesi. Dış kaplamayı Bartholdi tasarladı, iç çelik iskeleti Eiffel Kulesi'nin mimarı Gustave Eiffel yaptı. Bakır kaplama zamanla oksitlenip bugünkü yeşil rengini aldı.",
@@ -312,7 +312,7 @@ window.PAGES.push(
       { t: "Berlin Duvarı", d: "Başkan Reagan 1987'de duvarın önünde seslendi: “Bay Gorbaçov, yıkın bu duvarı!”", img: "berlin_wall" },
     ],
     spots: [
-      { n: "Vietnam Gazileri Anıtı", lat: 38.8913, lng: -77.0477, heading: 0, range: 400, tilt: 60 },
+      { n: "Vietnam Gazileri Anıtı", lat: 38.8913, lng: -77.0477, heading: 0, range: 400, tilt: 60, "svPano": "nKVu4iNN4GSQBzc9_QNN3Q", "svLat": 38.8916157, "svLng": -77.0482947, "svHeading": 124 },
       { n: "Kennedy Uzay Merkezi", lat: 28.5729, lng: -80.649, heading: 0, range: 1500, tilt: 60 },
     ],
     tip: "Kore Savaşı'nda (1950–53) Türk tugayı Amerikan askerleriyle omuz omuza savaştı. Kunuri Muharebesi Amerikan askerî tarihinde de anılır.",
@@ -329,8 +329,8 @@ window.PAGES.push(
       "1968 de acı bir yıl oldu: Nisan'da Martin Luther King Jr., Haziran'da Kennedy'nin kardeşi Robert F. Kennedy suikaste kurban gitti.",
     ],
     spots: [
-      { n: "Dealey Plaza ve Altıncı Kat Müzesi", lat: 32.7798, lng: -96.8084, heading: 300, range: 400, tilt: 60 },
-      { n: "Arlington'daki ebedî ateş", lat: 38.8816, lng: -77.0716, heading: 270, range: 400, tilt: 60 },
+      { n: "Dealey Plaza ve Altıncı Kat Müzesi", lat: 32.7798, lng: -96.8084, heading: 300, range: 400, tilt: 60, "svPano": "8B4ddqQPXK8ykStjIogOLQ", "svLat": 32.7798679, "svLng": -96.8082317, "svHeading": 244 },
+      { n: "Arlington'daki ebedî ateş", lat: 38.8816, lng: -77.0716, heading: 270, range: 400, tilt: 60, "svPano": "7aJoTLY4zGPrlOM4Wurvmw", "svLat": 38.8811241, "svLng": -77.0710932, "svHeading": 320 },
     ],
     cards: [
       { t: "Altıncı Kat Müzesi", d: "Atışların yapıldığı depo binası bugün Kennedy'nin hayatını ve ölümünü anlatan bir müze.", img: "dealey" },
@@ -360,9 +360,9 @@ window.PAGES.push(
       { t: "Selma", d: "Edmund Pettus Köprüsü'ndeki saldırının görüntüleri televizyonda bütün ülkeyi sarstı.", img: "selma" },
     ],
     spots: [
-      { n: "Ulusal Sivil Haklar Müzesi (Lorraine Motel)", lat: 35.1345, lng: -90.0577, heading: 90, range: 300, tilt: 60 },
-      { n: "Edmund Pettus Köprüsü", lat: 32.4054, lng: -87.0187, heading: 180, range: 500, tilt: 60 },
-      { n: "Martin Luther King Jr. Anıtı", lat: 38.8862, lng: -77.0442, heading: 270, range: 300, tilt: 60 },
+      { n: "Ulusal Sivil Haklar Müzesi (Lorraine Motel)", lat: 35.1345, lng: -90.0577, heading: 90, range: 300, tilt: 60, "svPano": "J7e9yXtFAIteloCJTWry7w", "svLat": 35.1343385, "svLng": -90.0573241, "svHeading": 298 },
+      { n: "Edmund Pettus Köprüsü", lat: 32.4054, lng: -87.0187, heading: 180, range: 500, tilt: 60, "svPano": "cBQLlyRoUkgBpZEZisrgLw", "svLat": 32.4062337, "svLng": -87.019024, "svHeading": 162 },
+      { n: "Martin Luther King Jr. Anıtı", lat: 38.8862, lng: -77.0442, heading: 270, range: 300, tilt: 60, "svPano": "gGehErKijQU6rtvcYOvUTQ", "svLat": 38.8861996, "svLng": -77.0449319, "svHeading": 90 },
     ],
     culture: { t: "Bugün ırk konusunda nasıl konuşulur?", d: [
       "Irk, Amerika'da hâlâ en hassas konulardan biri. “African American” ya da “Black” demek uygundur. “Colored” gibi eski ifadeler ise çok kaba kabul edilir. N harfiyle başlayan aşağılayıcı kelimeyi, şarkı sözünde geçse bile asla kullanma.",
@@ -384,9 +384,9 @@ window.PAGES.push(
       { t: "Flight 93 Anıtı", d: "Pennsylvania'daki tarlada uçağı düşüren 40 yolcu ve mürettebat için yapılmış anıt.", img: "flight93" },
     ],
     spots: [
-      { n: "11 Eylül Anıtı ve Müzesi", lat: 40.7115, lng: -74.0134, heading: 0, range: 500, tilt: 60 },
-      { n: "Pentagon Anıtı", lat: 38.8690, lng: -77.0590, heading: 90, range: 500, tilt: 60 },
-      { n: "Flight 93 Ulusal Anıtı", lat: 40.0563, lng: -78.9045, heading: 0, range: 900, tilt: 60 },
+      { n: "11 Eylül Anıtı ve Müzesi", lat: 40.7115, lng: -74.0134, heading: 0, range: 500, tilt: 60, "svPano": "p-h-o7Rtoou8ocdvai-OTA", "svLat": 40.7114787, "svLng": -74.0143194, "svHeading": 88 },
+      { n: "Pentagon Anıtı", lat: 38.8690, lng: -77.0590, heading: 90, range: 500, tilt: 60, "svPano": "5vsoR1a8cVrBbHccYPqPRw", "svLat": 38.868969, "svLng": -77.0590563 },
+      { n: "Flight 93 Ulusal Anıtı", lat: 40.0563, lng: -78.9045, heading: 0, range: 900, tilt: 60, "svPano": "EzhA8pQy8DQSErN8U_tVYw", "svLat": 40.0587938, "svLng": -78.9047259, "svHeading": 176 },
     ],
     culture: { t: "Havalimanlarının nedeni", d: [
       "Amerikan havalimanlarındaki sıkı güvenlik bu günden kalma: Ayakkabıları çıkarmak, sıvıları 100 ml'lik şişelerde taşımak ve TSA denen güvenlik teşkilatı. Kuyruklar uzun olabilir, iç hat uçuşlarına bile en az 1,5-2 saat önce git.",
