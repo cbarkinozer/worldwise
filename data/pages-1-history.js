@@ -1,0 +1,210 @@
+// Bölüm 2: Tarih — dönüm noktaları
+window.PAGES.push(
+  {
+    id: "ilk-insanlar", music: null, part: "Bölüm 2 · Tarih", title: "İlk Amerikalılar",
+    lead: "Kıtanın ilk insanları en az 15-20 bin yıl önce Asya'dan yürüyerek geldi.",
+    mapScene: "bering",
+    image: "beringia",
+    body: [
+      "Buzul çağında deniz seviyesi o kadar düşüktü ki Sibirya ile Alaska arasında bir kara köprüsü oluştu. Buna <b>Beringia</b> denir. Avcı topluluklar hayvanları izleyerek bu köprüden geçti ve binlerce yıl içinde iki kıtaya yayıldı.",
+      "Avrupalılar geldiğinde Kuzey Amerika'da yüzlerce farklı dil konuşan yüzlerce halk yaşıyordu. Bunlara bugün <b>Yerli Amerikalılar</b> (Native Americans) denir. Kendi deyişleriyle ise <b>“First Nations”</b>, yani ilk uluslar.",
+    ],
+    tip: "Kolomb Hindistan'a vardığını sandığı için onlara “Indian” dedi. Bu yanlış isim yüzyıllarca kaldı. Bugün “Native American” demek daha doğru.",
+  },
+  {
+    id: "yerli-kulturler", music: null, part: "Bölüm 2 · Tarih", title: "Tek bir “Kızılderili” yok",
+    lead: "Çölde kerpiç köyler, ovada çadırlar, ormanda uzun evler: yerli kültürleri çok çeşitliydi.",
+    camera: { center: [-97, 39], zoom: 3.4 },
+    pins: [
+      { n: "Pueblo halkları", ll: [-106.5, 35.5] }, { n: "Lakota (Ova halkları)", ll: [-101, 44] },
+      { n: "Iroquois Konfederasyonu", ll: [-76, 43] }, { n: "Cherokee", ll: [-84, 35.3] }, { n: "Navajo (Diné)", ll: [-110, 36.3] },
+    ],
+    cards: [
+      { t: "Pueblo halkları (Güneybatı)", d: "Kerpiçten çok katlı köyler kurdular. New Mexico'daki Taos Pueblo yaklaşık 1.000 yıldır kesintisiz yaşanan bir yer.", img: "taos" },
+      { t: "Ova halkları", d: "Lakota, Cheyenne, Comanche. Bizonu avlayıp her parçasını kullanan, bizon sürülerinin peşinden at üstünde dolaşan kültürler. Filmlerdeki “tipi” çadırı onlarındır.", img: "tipi" },
+      { t: "Iroquois Konfederasyonu", d: "Altı ulusun barış içinde birleştiği, yazısız bir anayasası olan ittifak. Bazı tarihçiler ABD'nin kurucularını etkilediğini düşünür.", img: "iroquois" },
+      { t: "Gözyaşı Yolu", d: "1830'larda Cherokee gibi halklar topraklarından zorla sürüldü. Yolda binlerce kişi öldü. ABD tarihinin karanlık sayfalarından biri.", img: "trail_of_tears" },
+    ],
+    body: ["Bugün 570'ten fazla yerli ulus federal olarak tanınıyor. Birçoğunun kendi toprakları (reservation), kendi hükümeti ve polisi var. En büyüğü Navajo Ulusu, birkaç Avrupa ülkesinden daha büyük."],
+  },
+  {
+    id: "avrupalilar", music: "fife", part: "Bölüm 2 · Tarih", title: "Okyanusun öte yakasından gelenler",
+    lead: "1492'den sonra İspanyollar, Fransızlar, Hollandalılar ve İngilizler birbiri ardına geldi.",
+    mapScene: "europeans",
+    scene: "mayflower",
+    cards: [
+      { t: "1565 · St. Augustine", d: "İspanyolların Florida'da kurduğu şehir. Bugünkü ABD topraklarında Avrupalıların kurduğu, kesintisiz yaşanan en eski yer.", img: "castillo" },
+      { t: "1607 · Jamestown", d: "Virginia'da ilk kalıcı İngiliz yerleşimi. İlk kış açlık ve hastalıkla geçti. 1619'da buraya ilk köleleştirilmiş Afrikalılar getirildi.", img: "jamestown" },
+      { t: "1620 · Mayflower", d: "Dinî baskıdan kaçan 102 yolcu 66 günlük bir yolculukla Plymouth'a ulaştı. Onlara “Hacılar” (Pilgrims) denir.", img: "mayflower" },
+      { t: "1626 · Yeni Amsterdam", d: "Hollandalılar Manhattan'da bir ticaret kasabası kurdu. İngilizler 1664'te ele geçirip adını New York yaptı." },
+    ],
+  },
+  {
+    id: "13-koloni", music: "fife", part: "Bölüm 2 · Tarih", title: "On üç koloni",
+    lead: "1700'lerin ortasında Atlantik kıyısında İngiliz kraliyetine bağlı 13 koloni vardı.",
+    mapScene: "colonies",
+    body: [
+      "Kuzeyde ticaret ve balıkçılık, güneyde tütün ve pamuk tarlaları vardı. Güneydeki tarlalarda köleleştirilmiş Afrikalılar çalıştırılıyordu. Bu derin eşitsizlik ülkenin sonraki 200 yılını şekillendirecekti.",
+      "Koloniciler kendilerini İngiliz sayıyordu. Ama Londra'daki mecliste tek bir temsilcileri yoktu ve buna rağmen vergi ödüyorlardı. Meşhur slogan buradan doğdu: <b>“Temsil yoksa vergi de yok!”</b> (No taxation without representation)",
+    ],
+    image: "tea_party",
+    culture: { t: "Boston Çay Partisi (1773)", d: ["Çay vergisine kızan Bostonlular bir gece kılık değiştirip limandaki gemilere çıktı ve 342 sandık çayı denize döktü. Bu “parti” devrimin fitilini ateşledi."] },
+  },
+  {
+    id: "isyan-hakki", music: "yankee", part: "Bölüm 2 · Tarih", title: "İsyan hakkı: 4 Temmuz 1776",
+    lead: "“Bütün insanlar eşit yaratılmıştır…”",
+    camera: { center: [-75.15, 39.95], zoom: 13, pitch: 45 },
+    scene: "bell",
+    body: [
+      "1775'te Lexington'da ilk kurşunlar atıldı. Bir yıl sonra Philadelphia'da toplanan temsilciler <b>Bağımsızlık Bildirgesi</b>'ni kabul etti. Metnin büyük kısmını Thomas Jefferson yazdı.",
+      "Bildirgenin en devrimci fikri şuydu: Bir hükümet halkın haklarını çiğnerse, halkın onu değiştirme ya da kaldırma hakkı vardır. Yani bir tür <b>isyan hakkı</b>.",
+      "Ama bağımsızlığı ilan etmek yetmezdi. Onu savaşarak kazanmak gerekiyordu.",
+    ],
+    culture: {
+      t: "Özgürlük Çanı", img: "liberty_bell",
+      d: [
+        "Çan 1752'de Londra'dan geldi ve ilk çalındığında çatladı. Philadelphialı iki usta onu eritip yeniden döktü. Üzerinde İncil'den bir cümle yazar: “Ülkenin her yerinde, bütün halka özgürlüğü ilan edin.”",
+        "“Özgürlük Çanı” adını 1830'larda köleliğe karşı savaşanlar koydu. Bugün Philadelphia'da ücretsiz ziyaret edebilirsin. Ünlü çatlağı hâlâ duruyor.",
+      ],
+    },
+  },
+  {
+    id: "bagimsizlik-savasi", music: "grenadiers", part: "Bölüm 2 · Tarih", title: "Bağımsızlık Savaşı (1775–1783)",
+    lead: "Bir avuç koloni, dönemin süper gücüne karşı. Haritada savaşın kilit anlarını izle.",
+    mapScene: "revwar",
+    image: "delaware", aiImage: "ai_revwar",
+    body: [
+      "Kolonilerin düzenli bir ordusu yoktu. Çiftçilerden ve zanaatkârlardan oluşan milisleri George Washington bir orduya dönüştürdü. Karşılarında dünyanın en güçlü donanması ve iyi eğitimli İngiliz askerleri vardı. Bunlara kiralık Alman (Hessen) askerleri de katılmıştı.",
+      "Washington pek çok muharebeyi kaybetti ama ordusunu ayakta tutmayı başardı. Asıl kırılma, Fransa'nın Amerikalıların yanında savaşa girmesiyle geldi.",
+    ],
+    cards: [
+      { t: "1775 · Lexington ve Concord", d: "İngiliz askerleri bir silah deposuna baskın yapınca köylü milisler karşı koydu. Şair Emerson buna “dünyanın her yerinde duyulan kurşun” dedi.", img: "lexington" },
+      { t: "1775 · Bunker Hill", d: "Boston'a bakan tepede İngilizler kazandı ama yaklaşık bin kayıp verdi. Amerikalılar dayanabileceklerini gördü.", img: "bunker_hill" },
+      { t: "1776 · Delaware'ı geçiş", d: "Noel gecesi Washington ordusunu buzlu nehirden geçirip Trenton'daki Hessen askerlerini bastı. Moral bozukluğunu bitiren baskın.", img: "delaware" },
+      { t: "1777 · Saratoga", d: "Bütün bir İngiliz ordusu teslim oldu. Bu zafer Fransa'yı ikna etti ve savaş dünya savaşına dönüştü.", img: "saratoga" },
+      { t: "1781 · Yorktown", d: "Washington ve Fransız General Rochambeau karadan, Fransız donanması denizden kuşattı. İngiliz komutan Cornwallis teslim oldu.", img: "yorktown" },
+    ],
+    culture: { t: "Herkes aynı tarafta değildi", d: ["Kolonicilerin belki beşte biri krala sadık kaldı (Loyalists). Savaştan sonra pek çoğu Kanada'ya taşındı. Bazı yerli halklar ve köleleştirilmiş Afrikalılar da kendilerine özgürlük vaat eden İngilizlerin safında savaştı. Fransa, İspanya ve Hollanda ise Amerikalıları destekledi."] },
+  },
+  {
+    id: "anayasa", music: "hail", part: "Bölüm 2 · Tarih", title: "“Biz, halk…”",
+    lead: "1787'de yazılan ABD Anayasası, dünyada hâlâ yürürlükte olan en eski yazılı ulusal anayasa.",
+    camera: { center: [-77.03, 38.89], zoom: 12, pitch: 40 },
+    image: "constitution",
+    cards: [
+      { t: "Üç güç, birbirini denetler", d: "Kongre yasa yapar, Başkan uygular, Yüksek Mahkeme denetler. Hiçbiri tek başına her şeye karar veremez (checks and balances)." },
+      { t: "İlk başkan: George Washington", d: "İki dönem görev yapıp gönüllü olarak bıraktı. Bu gelenek 1951'de anayasaya yazıldı: bir başkan en fazla iki dönem seçilebilir.", img: "washington" },
+      { t: "Haklar Bildirgesi (1791)", d: "İlk 10 değişiklik: ifade, din ve basın özgürlüğü, silah taşıma hakkı, adil yargılanma… Amerikalılar “First Amendment” lafını çok sık kullanır." },
+    ],
+  },
+  {
+    id: "beyaz-saray-yangini", music: "grenadiers", part: "Bölüm 2 · Tarih", title: "Beyaz Saray yanıyor!",
+    lead: "1814'te İngiliz askerleri Washington'a girip başkanlık konağını ateşe verdi.",
+    camera: { center: [-77.0365, 38.8977], zoom: 15.5, pitch: 55, bearing: -20 },
+    scene: "whfire",
+    body: [
+      "1812 Savaşı'nda ABD ile İngiltere yeniden karşı karşıya geldi. 24 Ağustos 1814'te İngilizler başkente girdi, Kongre binasını ve başkanlık konağını yaktı.",
+      "First Lady Dolley Madison kaçmadan önce George Washington'un dev portresini çerçevesinden kestirip kurtardı. Ertesi gün kopan şiddetli bir fırtına yangınları söndürdü.",
+    ],
+    image: "wh_burning",
+    culture: {
+      t: "İşin doğrusu: Neden “Beyaz” Saray?",
+      d: ["Yaygın efsaneye göre bina, yanık izlerini gizlemek için beyaza boyandı. Aslında taş duvarlar 1798'den beri kireçle beyaza boyanıyordu. “White House” adı halk arasında zaten kullanılıyordu. 1901'de Başkan Theodore Roosevelt bu adı resmîleştirdi."],
+    },
+  },
+  {
+    id: "buyuyen-ulke", music: "yankee", part: "Bölüm 2 · Tarih", title: "Ülke batıya doğru büyüyor",
+    lead: "13 koloniyle başlayan ülke bir asırda okyanustan okyanusa uzandı.",
+    mapScene: "growth",
+    widgets: [{ type: "legend", items: [["#2a78d6", "1776 · İlk 13 koloni (ve hemen çevresi)"], ["#5b9be6", "1783 · Paris Antlaşması"], ["#eb6834", "1803 · Louisiana: Fransa'dan 15 milyon dolara"], ["#1baf7a", "1819 · Florida (İspanya'dan)"], ["#eda100", "1845 · Teksas"], ["#008300", "1846 · Oregon (İngiltere ile anlaşma)"], ["#e87ba4", "1848 · Meksika'dan alınan topraklar"], ["#6250d6", "1867 · Alaska: Rusya'dan 7,2 milyon dolara"], ["#e34948", "1898 · Hawaii"]] }],
+    body: [
+      "1803'te Napolyon dev Louisiana bölgesini sattı ve ülke bir gecede ikiye katlandı. Ardından Lewis ve Clark seferi Pasifik'e kadar yürüyüp yolları haritaya geçirdi.",
+      "Amerikalıların çoğu batıya yayılmayı bir “kader” olarak görüyordu (Manifest Destiny). Bu genişleme yerli halklar ve Meksika için savaş ve kayıp demekti. <span class='muted'>Haritadaki eyalet sınırları yaklaşıktır.</span>",
+    ],
+  },
+  {
+    id: "ic-savas", music: "bonnieblue", part: "Bölüm 2 · Tarih", title: "Kardeş kavgası: İç Savaş", tocTitle: "İç Savaş: neden?",
+    lead: "1861–1865: Kölelik yüzünden ülke ikiye bölündü.",
+    mapScene: "civilwar",
+    image: "lincoln",
+    body: [
+      "Kuzey eyaletleri köleliği yasaklamıştı. Güney ekonomisi ise köle emeğine dayanıyordu. Abraham Lincoln 1860'ta başkan seçilince 11 güney eyaleti ayrılıp <b>Konfederasyon</b>'u kurdu.",
+      "Dört yıl süren savaşta 600 binden fazla asker öldü. ABD'nin bütün savaşları içinde en kanlısı. Kuzey (Birlik) kazandı ve 1865'te anayasaya eklenen 13. değişiklikle kölelik kaldırıldı.",
+      "Lincoln savaşın bitiminden birkaç gün sonra bir tiyatroda suikasta kurban gitti. Bugün en sevilen başkanlardan biri. Onu 5 dolarlık banknotta ve Washington'daki dev anıtında görebilirsin.",
+    ],
+  },
+  {
+    id: "ic-savas-cepheler", music: "battlehymn", part: "Bölüm 2 · Tarih", title: "İç Savaş: cepheler",
+    lead: "Dört yıl, onlarca büyük muharebe. Haritada savaşın akışını izle.",
+    mapScene: "civilbattles",
+    image: "gettysburg", aiImage: "ai_gettysburg",
+    body: [
+      "Kuzey'in nüfusu, fabrikaları ve demiryolları daha fazlaydı. Güney'in ise yetenekli generalleri vardı ve kendi topraklarında savaşıyordu. İlk iki yıl Güney'in General Robert E. Lee'si birçok zafer kazandı.",
+      "1863 yazında her şey değişti: Lee'nin kuzeye saldırısı Gettysburg'da durduruldu, aynı günlerde Mississippi Nehri Kuzey'in kontrolüne geçti. General Grant ve Sherman Güney'i adım adım kuşattı.",
+    ],
+    cards: [
+      { t: "Fort Sumter (1861)", d: "Güney Carolina'daki bir federal kaleye açılan ateşle savaş başladı.", img: "fort_sumter" },
+      { t: "Antietam (1862)", d: "Tek bir günde yaklaşık 23 bin asker öldü ya da yaralandı. Lincoln bu muharebeden sonra kölelerin özgürlüğünü ilan etti.", img: "antietam" },
+      { t: "Gettysburg (1863)", d: "Üç günlük muharebe savaşın dönüm noktası oldu. Lincoln burada iki dakikalık ünlü konuşmasını yaptı: “Halkın, halk tarafından, halk için hükümeti yeryüzünden silinmeyecek.”", img: "gettysburg" },
+      { t: "Denize Yürüyüş (1864)", d: "General Sherman Atlanta'dan Savannah'ya kadar demiryollarını, tarlaları ve depoları yakarak ilerledi. Güney'in savaşma gücü kırıldı.", img: "sherman" },
+      { t: "Appomattox (1865)", d: "Lee, Virginia'da küçük bir köy evinde Grant'e teslim oldu. Grant, Güney askerlerinin atlarıyla evlerine dönmesine izin verdi.", img: "appomattox" },
+    ],
+    culture: { t: "Bugün hâlâ hissediliyor", d: ["Savaş alanları bugün milli park. Binlerce kişi hobi olarak dönemin üniformalarını giyip muharebeleri canlandırır (reenactment). Konfederasyon bayrağı ve heykelleri ise hâlâ hararetli tartışma konusu: Kimine göre Güney mirası, kimine göre köleliğin simgesi. Bu konuyu açarken dikkatli ol."] },
+  },
+  {
+    id: "demiryolu", music: "johnny", part: "Bölüm 2 · Tarih", title: "Okyanustan okyanusa demiryolu",
+    lead: "10 Mayıs 1869'da doğudan ve batıdan döşenen iki hat Utah'ta buluştu.",
+    mapScene: "railroad",
+    image: "golden_spike",
+    body: [
+      "Bir hat Omaha'dan batıya, diğeri Sacramento'dan doğuya doğru inşa edildi. Sierra Nevada dağlarını delen işçilerin çoğu Çinliydi, ovaları geçenlerin çoğu İrlandalı. Son raya törenle bir <b>altın çivi</b> çakıldı.",
+      "Önceden aylar süren kıtalar arası yolculuk bir haftaya indi. Batı hızla nüfuslandı. Kovboylar, sığır sürüleri ve “Vahşi Batı” efsanesi bu döneme ait.",
+    ],
+  },
+  {
+    id: "buyuk-yangin", music: null, part: "Bölüm 2 · Tarih", title: "Büyük Chicago Yangını",
+    lead: "1871'de iki gün süren yangın, ahşap evlerle dolu Chicago'nun kalbini kül etti.",
+    mapScene: "chicagofire",
+    image: "chicago_fire",
+    body: [
+      "Kuru bir sonbahar ve sert rüzgâr… Yangın şehrin güneybatısındaki bir ahırda başladı ve nehri bile aşarak kuzeye yayıldı. Yaklaşık 300 kişi öldü, 100 bin kişi evsiz kaldı.",
+      "Ama hikâye mutlu bitiyor: Chicago küllerinden yeniden doğdu. Mimarlar şehri taş ve çelikle yeniden kurdu. Dünyanın ilk gökdeleni 1885'te burada yükseldi.",
+    ],
+    culture: { t: "İşin doğrusu: O'Leary'nin ineği", d: ["Efsaneye göre yangını Bayan O'Leary'nin ineği bir gaz lambasını devirerek çıkardı. Bunu bir gazeteci uydurduğunu sonradan itiraf etti. Chicago belediye meclisi 1997'de Bayan O'Leary'yi ve ineğini resmen akladı!"] },
+  },
+  {
+    id: "umuda-davet", music: "america", part: "Bölüm 2 · Tarih", title: "Umuda davet: Özgürlük Heykeli",
+    lead: "1886'dan beri New York limanında, meşalesi elinde bir kadın gelenleri karşılıyor.",
+    camera: { center: [-74.0445, 40.6892], zoom: 14.5, pitch: 60, bearing: 30 },
+    image: "statue",
+    spots: [
+      { n: "Özgürlük Heykeli", lat: 40.6892, lng: -74.0445, heading: 30, range: 500, tilt: 65 },
+      { n: "Ellis Adası", lat: 40.6995, lng: -74.0396, heading: 200, range: 600, tilt: 60 },
+    ],
+    body: [
+      "Heykel, Fransa'nın ABD'ye bağımsızlığın 100. yılı için hediyesi. Dış kaplamayı Bartholdi tasarladı, iç çelik iskeleti Eiffel Kulesi'nin mimarı Gustave Eiffel yaptı. Bakır kaplama zamanla oksitlenip bugünkü yeşil rengini aldı.",
+      "Hemen yanındaki <b>Ellis Adası</b>, 1892–1954 arasında Avrupa'dan gelen yaklaşık 12 milyon kişinin ilk adım attığı yerdi. Bugün bir müze. Ziyaretçiler kayıtlarda büyük büyükanne ve dedelerinin isimlerini arıyor.",
+      "Heykelin kaidesinde Emma Lazarus'un şiiri yazılı: <i>“Bana yorgunlarını, yoksullarını, özgürce nefes almak için can atan kalabalıklarını verin…”</i> Ülkenin kendini nasıl gördüğünü anlatan en ünlü dizelerden biri.",
+    ],
+  },
+  {
+    id: "modern-cag", music: "sousa", part: "Bölüm 2 · Tarih", title: "20. yüzyıl ve sonrası",
+    lead: "Bir asırda dünyanın en büyük ekonomisi ve süper gücü.",
+    camera: { center: [-95, 38], zoom: 3 },
+    scene: "rocket",
+    cards: [
+      { t: "1929 · Büyük Buhran", d: "Borsa çöktü, milyonlar işsiz kaldı. Başkan Roosevelt'in “New Deal” programı devletin ekonomideki rolünü büyüttü.", img: "depression" },
+      { t: "1941–45 · II. Dünya Savaşı", d: "Pearl Harbor baskınından sonra ABD savaşa girdi ve savaştan süper güç olarak çıktı. Ardından Sovyetlerle Soğuk Savaş başladı." },
+      { t: "1963 · “Bir hayalim var”", d: "Martin Luther King Jr. Washington'da 250 bin kişiye seslendi. 1964'te ırk ayrımcılığını yasaklayan Sivil Haklar Yasası çıktı.", img: "mlk" },
+      { t: "1969 · Ay'a ilk adım", d: "Apollo 11 ile Neil Armstrong Ay'a ayak bastı: “İnsan için küçük, insanlık için dev bir adım.”", img: "moon" },
+      { t: "2001 · 11 Eylül", d: "New York'taki İkiz Kuleler'e yapılan saldırılar ülkeyi derinden sarstı. Yerlerinde bugün bir anıt ve One World Trade Center var.", img: "wtc_memorial" },
+      { t: "2026 · 250. yaş", d: "ABD bu yıl 4 Temmuz'da bağımsızlığının 250. yılını kutladı." },
+    ],
+    quiz: [
+      { q: "Bağımsızlık Bildirgesi hangi şehirde kabul edildi?", o: ["Boston", "Philadelphia", "New York"], a: 1 },
+      { q: "Louisiana bölgesi kimden satın alındı?", o: ["İspanya", "Fransa", "Rusya"], a: 1, ex: "Napolyon 1803'te 15 milyon dolara sattı. Alaska ise Rusya'dan alındı." },
+      { q: "Beyaz Saray neden beyazdır?", o: ["Yanık izlerini gizlemek için", "1798'den beri kireçle boyandığı için", "Mermerden yapıldığı için"], a: 1, ex: "Yanık izi hikâyesi efsane. Bina yangından önce de beyazdı." },
+    ],
+    stamp: { id: "tarih", label: "Tarih", e: "📜" },
+  },
+);

@@ -1,0 +1,54 @@
+# key|kind|Commons search query|substring the file title must contain
+# kind: video (muted looping clip in the panel), music (scene track), sound (short effect for map critters)
+# Streamed from upload.wikimedia.org by the reader's browser (hotlinked), resolved by tools/resolve_media.py.
+v_oldfaithful|video|Old Faithful eruption|timelapse (36948540241)
+v_apollo|video|Apollo 11 launch|Jack King
+v_fireworks|video|fireworks Fourth of July|Buffalo, New York
+v_cablecar|video|San Francisco cable car|Cable Car Rotation
+v_niagara|video|Niagara Falls|From the base of Niagara Falls
+v_grandcanyon|video|Grand Canyon|Aerial over Rim and Canyon2010
+v_bison|video|bison Yellowstone|Yellowstone Bison.webm
+v_goldengate|video|Golden Gate Bridge|Timelapse
+v_nyc1905|video|Times Square|Bryant Park and Hippodrome
+v_ggopening|video|Golden Gate Bridge|Opening - (1936)
+m_sousa|music|Stars and Stripes Forever|John Philip Sousa - Stars and Stripes Forever.ogg
+m_libertybell|music|Liberty Bell March Sousa|The Liberty Bell March (1893)
+m_washpost|music|Washington Post March|U.S. Army Band.ogg
+m_semperfi|music|Semper Fidelis Marine Band|Semper Fidelis.ogg
+m_ballgame|music|Take Me Out to the Ball Game 1908|MeekerBallGame
+m_memphis|music|Memphis Blues|The Memphis Blues by W.C. Handy (1912)
+m_stlouis|music|St. Louis Blues Bessie Smith|Bessie Smith and Louis Armstrong
+m_mapleleaf|music|Maple Leaf Rag|played by Scott Joplin 1916 V2
+m_entertainer|music|The Entertainer Joplin|The Entertainer - 1902 - By Scott Joplin
+m_swinglow|music|Swing Low Sweet Chariot Fisk|(1909)
+m_overthere|music|Over There 1917|Over There (1917).mp3
+m_susanna|music|Oh Susanna|Oh Susanna1917
+m_clementine|music|Clementine|(pianoforte)
+m_cielito|music|Cielito Lindo|Anonimo - Cielito lindo
+m_arkansas|music|Arkansas Traveler|Edison Re-Creation
+m_amazing|music|Amazing Grace band|Amazing Grace US Marine Band
+m_wallstreet|music|New York City street sounds|Wall Street Rag
+m_atlantarag|music|cow moo|Atlanta Rag
+m_michigan|music|cow moo|I Want to Go Back to Michigan
+m_tinroof|music|Memphis Blues|Tin Roof Blues
+m_marionette|music|Over There 1917|Marionette by Felix Arndt
+m_yellowrose|music|Yellow Rose of Texas|Anonimo
+m_homerange|music|Home on the Range|Home on the range.ogg
+m_shenandoah|music|Shenandoah|Shenandoah.ogg
+m_redriver|music|Red River Valley|violini
+m_aloha|music|Aloha Oe|William Smith
+m_jingle|music|Jingle Bells|One Horse Open Sleigh
+m_ragtime|music|Goin Some Pomeroy|Pomeroy
+m_california|music|California Here I Come|Golden Gate Orchestra
+m_sousa2|music|Stars and Stripes Forever Marine Band|USMC stars stripes forever
+s_elk|sound|elk bugle|American Elk Bugling
+s_wolf|sound|wolf howl|Wolf howls.ogg
+s_gator|sound|alligator bellow|Alligatorbellowedit
+s_loon|sound|loon call|Yellowstone sound library - Common Loon
+s_eagle|sound|Yellowstone sound library bald eagle|Bald Eagle - 003
+s_grizzly|sound|Yellowstone sound library grizzly|Grizzly Bears Roar
+s_rattle|sound|rattlesnake|Rattlesnake.ogg
+s_cow|sound|cow moo|Single Cow Moo
+s_bison|sound|bison grunt|bison.grunting
+s_trainhorn|sound|train horn|Nathan Airchime K5LA
+s_whip|sound|whippoorwill|XC103418.mp3

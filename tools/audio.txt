@@ -1,0 +1,23 @@
+# key|Commons search query|substring the chosen file title must contain
+# All public domain (US federal band recordings or pre-1926 US recordings) unless the credits page says otherwise.
+america|America the Beautiful band|1950s
+grenadiers|British Grenadiers|British Grenadiers.ogg
+fife|fife and drum|The Presidents March
+yankee|Yankee Doodle band|(choral)
+hail|Hail to the Chief|hail to the chief (long version)
+battlehymn|Battle Hymn of the Republic|US Air Force Band.ogg
+johnny|When Johnny Comes Marching Home|1898
+bonnieblue|Bonnie Blue Flag|midi
+sousa|Stars and Stripes Forever Marine Band|John Philip Sousa - Stars
+rhapsody|Rhapsody in Blue 1924|Part 01
+broadway|Give My Regards to Broadway|Cohan
+livery|Livery Stable Blues|hiss reduction
+tigerrag|Tiger Rag Original Dixieland|Tiger Rag ODJB
+yellowrose|Yellow Rose of Texas|Anonimo
+homerange|Home on the Range|Home on the range.ogg
+shenandoah|Shenandoah|Shenandoah.ogg
+redriver|Red River Valley|violini
+aloha|Aloha Oe|William Smith
+jingle|Jingle Bells|One Horse Open Sleigh
+ragtime|Goin Some Pomeroy|Pomeroy
+california|California Here I Come|Golden Gate Orchestra
