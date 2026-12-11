@@ -1,13 +1,14 @@
-"""Download the music + sound entries of data/media.js into audio/ (slowly, with backoff), loudness-normalize them
-with ffmpeg and point data/media.js at the local copy. Videos stay hotlinked. Re-runnable: skips local entries.
-Usage: python tools/localize_media.py [priority keys...]
+"""Download the music + sound entries of data/<country>/media.js into audio/ (slowly, with backoff), loudness-normalize
+them with ffmpeg and point media.js at the local copy. Videos stay hotlinked. Re-runnable: skips local entries.
+Usage: python tools/localize_media.py [--country=us] [--redo=key1,key2] [priority keys...]
 """
 import json, pathlib, subprocess, sys, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FFMPEG = r"C:\ffmpeg\ffmpeg-2024-09-12-git-504c1ffcd8-full_build\bin\ffmpeg.exe"
 UA = "worldwise-medialocal/0.1 (static educational site; low volume)"
-MEDIA_JS = ROOT / "data" / "media.js"
+COUNTRY = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--country=")), "us")
+MEDIA_JS = ROOT / "data" / COUNTRY / "media.js"
 TMP = ROOT / "audio" / "_dl.tmp"
 
 
@@ -34,19 +35,24 @@ def download(url):
 
 def main():
     media = load()
-    first = sys.argv[1:]  # optional keys to fetch first
+    first = [a for a in sys.argv[1:] if not a.startswith("--")]  # optional keys to fetch first
+    redo = set(next((a.split("=", 1)[1].split(",") for a in sys.argv[1:] if a.startswith("--redo=")), []))
     order = [k for k in first if k in media] + [k for k in media if k not in first]
     for key in order:
         m = media[key]
-        if m["kind"] == "video" or m["src"].startswith("audio/"):
+        if m["kind"] == "video" or (m["src"].startswith("audio/") and key not in redo):
             continue
+        if key in redo:  # re-encode from the original (e.g. after adding "start"/"clean")
+            m["src"] = m["remote"]
         print("get ", key, flush=True)
         if not download(m["src"]):
             print("FAIL", key, flush=True)
             continue
         out = ROOT / "audio" / f"{key}.mp3"
         sec = "95" if m["kind"] == "music" else "12"
-        r = subprocess.run([FFMPEG, "-y", "-v", "error", "-i", str(TMP), "-t", sec, "-af", "loudnorm=I=-16:TP=-1.5",
+        # optional per-entry "start" (seconds to skip, e.g. a noisy lead-in) and "clean" (de-click/de-hiss old 78s)
+        af = ("afade=t=in:d=0.3," if m.get("start") else "") +              ("highpass=f=60,adeclick=w=55:o=75,afftdn=nr=18:nf=-38:tn=1,lowpass=f=7000," if m.get("clean") else "") + "loudnorm=I=-16:TP=-1.5"
+        r = subprocess.run([FFMPEG, "-y", "-v", "error", "-ss", str(m.get("start", 0)), "-i", str(TMP), "-t", sec, "-vn", "-af", af,
                             "-ac", "1", "-b:a", "64k", str(out)], capture_output=True, text=True)
         if r.returncode:
             print("FAIL", key, "ffmpeg", r.stderr[:200], flush=True)

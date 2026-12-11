@@ -1,0 +1,1003 @@
+[
+ {
+  "page": "roma-bizans",
+  "i": 0,
+  "n": "Ayasofya",
+  "lat": 41.0086,
+  "lng": 28.9802
+ },
+ {
+  "page": "roma-bizans",
+  "i": 1,
+  "n": "Yerebatan Sarnıcı",
+  "lat": 41.0084,
+  "lng": 28.9779
+ },
+ {
+  "page": "roma-bizans",
+  "i": 2,
+  "n": "Hipodrom (Sultanahmet Meydanı)",
+  "lat": 41.0062,
+  "lng": 28.9753
+ },
+ {
+  "page": "roma-bizans",
+  "i": 3,
+  "n": "Theodosius Surları (Topkapı)",
+  "lat": 41.0186,
+  "lng": 28.9228
+ },
+ {
+  "page": "roma-bizans",
+  "i": 4,
+  "n": "Kariye (Khora)",
+  "lat": 41.0312,
+  "lng": 28.9389
+ },
+ {
+  "page": "fetih",
+  "i": 0,
+  "n": "Rumeli Hisarı",
+  "lat": 41.0847,
+  "lng": 29.0561
+ },
+ {
+  "page": "fetih",
+  "i": 1,
+  "n": "Fatih Camii",
+  "lat": 41.0195,
+  "lng": 28.9496
+ },
+ {
+  "page": "fetih",
+  "i": 2,
+  "n": "Topkapı (Top Kapısı) surları",
+  "lat": 41.0186,
+  "lng": 28.9228
+ },
+ {
+  "page": "canakkale-savasi",
+  "i": 0,
+  "n": "Çanakkale Şehitleri Abidesi",
+  "lat": 40.0468,
+  "lng": 26.2195
+ },
+ {
+  "page": "canakkale-savasi",
+  "i": 1,
+  "n": "Anzak Koyu (Arıburnu)",
+  "lat": 40.2397,
+  "lng": 26.2783
+ },
+ {
+  "page": "canakkale-savasi",
+  "i": 2,
+  "n": "Conkbayırı",
+  "lat": 40.2463,
+  "lng": 26.3236
+ },
+ {
+  "page": "canakkale-savasi",
+  "i": 3,
+  "n": "Kilitbahir Kalesi",
+  "lat": 40.1476,
+  "lng": 26.3812
+ },
+ {
+  "page": "kurtulus",
+  "i": 0,
+  "n": "Kocatepe",
+  "lat": 38.6861,
+  "lng": 30.4806
+ },
+ {
+  "page": "kurtulus",
+  "i": 1,
+  "n": "TBMM I. Meclis binası (Ulus)",
+  "lat": 39.9415,
+  "lng": 32.8531
+ },
+ {
+  "page": "cumhuriyet",
+  "i": 0,
+  "n": "Anıtkabir",
+  "lat": 39.925,
+  "lng": 32.8369
+ },
+ {
+  "page": "cumhuriyet",
+  "i": 1,
+  "n": "Cumhuriyet Müzesi (II. Meclis)",
+  "lat": 39.9402,
+  "lng": 32.8531
+ },
+ {
+  "page": "istanbul",
+  "i": 0,
+  "n": "Galata Kulesi",
+  "lat": 41.0256,
+  "lng": 28.9742
+ },
+ {
+  "page": "istanbul",
+  "i": 1,
+  "n": "Kız Kulesi",
+  "lat": 41.0211,
+  "lng": 29.0041
+ },
+ {
+  "page": "istanbul",
+  "i": 2,
+  "n": "Ortaköy Camii",
+  "lat": 41.0473,
+  "lng": 29.027
+ },
+ {
+  "page": "istanbul",
+  "i": 3,
+  "n": "Eminönü ve Yeni Cami",
+  "lat": 41.0168,
+  "lng": 28.9711
+ },
+ {
+  "page": "istanbul",
+  "i": 4,
+  "n": "Balat",
+  "lat": 41.0295,
+  "lng": 28.948
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 0,
+  "n": "Ayasofya",
+  "lat": 41.0086,
+  "lng": 28.9802
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 1,
+  "n": "Sultanahmet Camii",
+  "lat": 41.0054,
+  "lng": 28.9768
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 2,
+  "n": "Topkapı Sarayı",
+  "lat": 41.0115,
+  "lng": 28.9834
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 3,
+  "n": "Kapalıçarşı",
+  "lat": 41.0107,
+  "lng": 28.968
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 4,
+  "n": "Süleymaniye Camii",
+  "lat": 41.0162,
+  "lng": 28.9639
+ },
+ {
+  "page": "tarihi-yarimada",
+  "i": 5,
+  "n": "Mısır Çarşısı",
+  "lat": 41.0166,
+  "lng": 28.9706
+ },
+ {
+  "page": "bogaz",
+  "i": 0,
+  "n": "Dolmabahçe Sarayı",
+  "lat": 41.0391,
+  "lng": 29.0003
+ },
+ {
+  "page": "bogaz",
+  "i": 1,
+  "n": "Rumeli Hisarı",
+  "lat": 41.0847,
+  "lng": 29.0561
+ },
+ {
+  "page": "bogaz",
+  "i": 2,
+  "n": "Bebek",
+  "lat": 41.0771,
+  "lng": 29.0435
+ },
+ {
+  "page": "bogaz",
+  "i": 3,
+  "n": "Anadolu Kavağı ve Yoros Kalesi",
+  "lat": 41.1787,
+  "lng": 29.0889
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 0,
+  "n": "İstiklal Caddesi",
+  "lat": 41.0335,
+  "lng": 28.9779
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 1,
+  "n": "Taksim Meydanı",
+  "lat": 41.037,
+  "lng": 28.985
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 2,
+  "n": "Karaköy",
+  "lat": 41.0232,
+  "lng": 28.9767
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 3,
+  "n": "Kadıköy çarşısı",
+  "lat": 40.9905,
+  "lng": 29.0255
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 4,
+  "n": "Moda sahili",
+  "lat": 40.981,
+  "lng": 29.0262
+ },
+ {
+  "page": "beyoglu-kadikoy",
+  "i": 5,
+  "n": "Büyükada",
+  "lat": 40.8714,
+  "lng": 29.1268
+ },
+ {
+  "page": "canakkale",
+  "i": 0,
+  "n": "Truva antik kenti",
+  "lat": 39.9575,
+  "lng": 26.2389
+ },
+ {
+  "page": "canakkale",
+  "i": 1,
+  "n": "Truva atı (kordon)",
+  "lat": 40.1513,
+  "lng": 26.4025
+ },
+ {
+  "page": "canakkale",
+  "i": 2,
+  "n": "Çanakkale Şehitleri Abidesi",
+  "lat": 40.0468,
+  "lng": 26.2195
+ },
+ {
+  "page": "canakkale",
+  "i": 3,
+  "n": "Kilitbahir Kalesi",
+  "lat": 40.1476,
+  "lng": 26.3812
+ },
+ {
+  "page": "bursa",
+  "i": 0,
+  "n": "Ulu Cami",
+  "lat": 40.184,
+  "lng": 29.0619
+ },
+ {
+  "page": "bursa",
+  "i": 1,
+  "n": "Koza Han",
+  "lat": 40.1836,
+  "lng": 29.064
+ },
+ {
+  "page": "bursa",
+  "i": 2,
+  "n": "Yeşil Cami ve Yeşil Türbe",
+  "lat": 40.1817,
+  "lng": 29.0742
+ },
+ {
+  "page": "bursa",
+  "i": 3,
+  "n": "Cumalıkızık köyü",
+  "lat": 40.176,
+  "lng": 29.172
+ },
+ {
+  "page": "bursa",
+  "i": 4,
+  "n": "Osman ve Orhan Gazi türbeleri",
+  "lat": 40.188,
+  "lng": 29.058
+ },
+ {
+  "page": "izmir",
+  "i": 0,
+  "n": "Saat Kulesi (Konak)",
+  "lat": 38.4189,
+  "lng": 27.1287
+ },
+ {
+  "page": "izmir",
+  "i": 1,
+  "n": "Kemeraltı Çarşısı",
+  "lat": 38.418,
+  "lng": 27.132
+ },
+ {
+  "page": "izmir",
+  "i": 2,
+  "n": "Kordon (Alsancak)",
+  "lat": 38.438,
+  "lng": 27.141
+ },
+ {
+  "page": "izmir",
+  "i": 3,
+  "n": "Tarihî Asansör",
+  "lat": 38.4106,
+  "lng": 27.1236
+ },
+ {
+  "page": "izmir",
+  "i": 4,
+  "n": "Alaçatı",
+  "lat": 38.282,
+  "lng": 26.375
+ },
+ {
+  "page": "efes",
+  "i": 0,
+  "n": "Celsus Kütüphanesi",
+  "lat": 37.9393,
+  "lng": 27.3409
+ },
+ {
+  "page": "efes",
+  "i": 1,
+  "n": "Büyük Tiyatro",
+  "lat": 37.9413,
+  "lng": 27.342
+ },
+ {
+  "page": "efes",
+  "i": 2,
+  "n": "Artemis Tapınağı kalıntısı",
+  "lat": 37.9497,
+  "lng": 27.3639
+ },
+ {
+  "page": "efes",
+  "i": 3,
+  "n": "Meryem Ana Evi",
+  "lat": 37.9116,
+  "lng": 27.3335
+ },
+ {
+  "page": "efes",
+  "i": 4,
+  "n": "Şirince köyü",
+  "lat": 37.944,
+  "lng": 27.433
+ },
+ {
+  "page": "aydin",
+  "i": 0,
+  "n": "Kuşadası Güvercinada",
+  "lat": 37.8628,
+  "lng": 27.2541
+ },
+ {
+  "page": "aydin",
+  "i": 1,
+  "n": "Didyma Apollon Tapınağı",
+  "lat": 37.385,
+  "lng": 27.256
+ },
+ {
+  "page": "aydin",
+  "i": 2,
+  "n": "Priene",
+  "lat": 37.6596,
+  "lng": 27.2973
+ },
+ {
+  "page": "aydin",
+  "i": 3,
+  "n": "Milet tiyatrosu",
+  "lat": 37.53,
+  "lng": 27.278
+ },
+ {
+  "page": "aydin",
+  "i": 4,
+  "n": "Afrodisias",
+  "lat": 37.7088,
+  "lng": 28.7236
+ },
+ {
+  "page": "pamukkale",
+  "i": 0,
+  "n": "Travertenler",
+  "lat": 37.9204,
+  "lng": 29.121
+ },
+ {
+  "page": "pamukkale",
+  "i": 1,
+  "n": "Antik havuz (Kleopatra Havuzu)",
+  "lat": 37.9256,
+  "lng": 29.1253
+ },
+ {
+  "page": "pamukkale",
+  "i": 2,
+  "n": "Hierapolis tiyatrosu",
+  "lat": 37.9268,
+  "lng": 29.1265
+ },
+ {
+  "page": "bodrum",
+  "i": 0,
+  "n": "Bodrum Kalesi",
+  "lat": 37.0319,
+  "lng": 27.429
+ },
+ {
+  "page": "bodrum",
+  "i": 1,
+  "n": "Halikarnas Mozolesi",
+  "lat": 37.038,
+  "lng": 27.424
+ },
+ {
+  "page": "bodrum",
+  "i": 2,
+  "n": "Bodrum yat limanı",
+  "lat": 37.0355,
+  "lng": 27.4245
+ },
+ {
+  "page": "bodrum",
+  "i": 3,
+  "n": "Gümüşlük",
+  "lat": 37.0558,
+  "lng": 27.2333
+ },
+ {
+  "page": "fethiye",
+  "i": 0,
+  "n": "Ölüdeniz lagünü",
+  "lat": 36.55,
+  "lng": 29.115
+ },
+ {
+  "page": "fethiye",
+  "i": 1,
+  "n": "Kayaköy",
+  "lat": 36.577,
+  "lng": 29.087
+ },
+ {
+  "page": "fethiye",
+  "i": 2,
+  "n": "Amintas kaya mezarı",
+  "lat": 36.6185,
+  "lng": 29.123
+ },
+ {
+  "page": "fethiye",
+  "i": 3,
+  "n": "Dalyan kaya mezarları",
+  "lat": 36.832,
+  "lng": 28.638
+ },
+ {
+  "page": "fethiye",
+  "i": 4,
+  "n": "İztuzu plajı",
+  "lat": 36.79,
+  "lng": 28.615
+ },
+ {
+  "page": "kas",
+  "i": 0,
+  "n": "Kaputaş plajı",
+  "lat": 36.229,
+  "lng": 29.449
+ },
+ {
+  "page": "kas",
+  "i": 1,
+  "n": "Kaş limanı",
+  "lat": 36.2,
+  "lng": 29.638
+ },
+ {
+  "page": "kas",
+  "i": 2,
+  "n": "Kekova ve Kaleköy (Simena)",
+  "lat": 36.188,
+  "lng": 29.859
+ },
+ {
+  "page": "kas",
+  "i": 3,
+  "n": "Patara",
+  "lat": 36.263,
+  "lng": 29.315
+ },
+ {
+  "page": "kas",
+  "i": 4,
+  "n": "Demre, Aziz Nikolaos Kilisesi",
+  "lat": 36.244,
+  "lng": 29.985
+ },
+ {
+  "page": "kas",
+  "i": 5,
+  "n": "Olimpos ve Çıralı",
+  "lat": 36.396,
+  "lng": 30.473
+ },
+ {
+  "page": "antalya",
+  "i": 0,
+  "n": "Kaleiçi ve Yivli Minare",
+  "lat": 36.887,
+  "lng": 30.704
+ },
+ {
+  "page": "antalya",
+  "i": 1,
+  "n": "Hadrian Kapısı",
+  "lat": 36.8855,
+  "lng": 30.7083
+ },
+ {
+  "page": "antalya",
+  "i": 2,
+  "n": "Düden Şelalesi (Lara)",
+  "lat": 36.853,
+  "lng": 30.782
+ },
+ {
+  "page": "antalya",
+  "i": 3,
+  "n": "Konyaaltı plajı",
+  "lat": 36.865,
+  "lng": 30.64
+ },
+ {
+  "page": "antalya",
+  "i": 4,
+  "n": "Aspendos tiyatrosu",
+  "lat": 36.9389,
+  "lng": 31.1722
+ },
+ {
+  "page": "antalya",
+  "i": 5,
+  "n": "Side, Apollon Tapınağı",
+  "lat": 36.765,
+  "lng": 31.388
+ },
+ {
+  "page": "konya",
+  "i": 0,
+  "n": "Mevlana Müzesi",
+  "lat": 37.8708,
+  "lng": 32.5048
+ },
+ {
+  "page": "konya",
+  "i": 1,
+  "n": "Alaeddin Tepesi",
+  "lat": 37.8735,
+  "lng": 32.493
+ },
+ {
+  "page": "konya",
+  "i": 2,
+  "n": "Karatay Medresesi",
+  "lat": 37.8745,
+  "lng": 32.496
+ },
+ {
+  "page": "konya",
+  "i": 3,
+  "n": "Çatalhöyük",
+  "lat": 37.667,
+  "lng": 32.828
+ },
+ {
+  "page": "ankara",
+  "i": 0,
+  "n": "Anıtkabir",
+  "lat": 39.925,
+  "lng": 32.8369
+ },
+ {
+  "page": "ankara",
+  "i": 1,
+  "n": "Ankara Kalesi",
+  "lat": 39.941,
+  "lng": 32.864
+ },
+ {
+  "page": "ankara",
+  "i": 2,
+  "n": "Anadolu Medeniyetleri Müzesi",
+  "lat": 39.9385,
+  "lng": 32.862
+ },
+ {
+  "page": "ankara",
+  "i": 3,
+  "n": "Hamamönü",
+  "lat": 39.934,
+  "lng": 32.864
+ },
+ {
+  "page": "ankara",
+  "i": 4,
+  "n": "Kocatepe Camii",
+  "lat": 39.9167,
+  "lng": 32.86
+ },
+ {
+  "page": "ankara",
+  "i": 5,
+  "n": "TBMM",
+  "lat": 39.9113,
+  "lng": 32.8507
+ },
+ {
+  "page": "tuz-golu",
+  "i": 0,
+  "n": "Tuz Gölü kıyısı (Şereflikoçhisar)",
+  "lat": 38.826,
+  "lng": 33.588
+ },
+ {
+  "page": "kapadokya",
+  "i": 0,
+  "n": "Göreme Açık Hava Müzesi",
+  "lat": 38.64,
+  "lng": 34.845
+ },
+ {
+  "page": "kapadokya",
+  "i": 1,
+  "n": "Uçhisar Kalesi",
+  "lat": 38.63,
+  "lng": 34.804
+ },
+ {
+  "page": "kapadokya",
+  "i": 2,
+  "n": "Paşabağ (Rahipler Vadisi)",
+  "lat": 38.672,
+  "lng": 34.854
+ },
+ {
+  "page": "kapadokya",
+  "i": 3,
+  "n": "Derinkuyu Yeraltı Şehri",
+  "lat": 38.374,
+  "lng": 34.735
+ },
+ {
+  "page": "kapadokya",
+  "i": 4,
+  "n": "Avanos",
+  "lat": 38.715,
+  "lng": 34.847
+ },
+ {
+  "page": "hatay",
+  "i": 0,
+  "n": "Aziz Petrus Kilisesi (St. Pierre)",
+  "lat": 36.2112,
+  "lng": 36.177
+ },
+ {
+  "page": "hatay",
+  "i": 1,
+  "n": "Habib-i Neccar Camii",
+  "lat": 36.2045,
+  "lng": 36.161
+ },
+ {
+  "page": "hatay",
+  "i": 2,
+  "n": "Uzun Çarşı",
+  "lat": 36.203,
+  "lng": 36.16
+ },
+ {
+  "page": "hatay",
+  "i": 3,
+  "n": "Titus Tüneli (Samandağ)",
+  "lat": 36.124,
+  "lng": 35.925
+ },
+ {
+  "page": "gaziantep",
+  "i": 0,
+  "n": "Gaziantep Kalesi",
+  "lat": 37.066,
+  "lng": 37.383
+ },
+ {
+  "page": "gaziantep",
+  "i": 1,
+  "n": "Zeugma Mozaik Müzesi",
+  "lat": 37.0792,
+  "lng": 37.384
+ },
+ {
+  "page": "gaziantep",
+  "i": 2,
+  "n": "Bakırcılar Çarşısı",
+  "lat": 37.063,
+  "lng": 37.3825
+ },
+ {
+  "page": "gaziantep",
+  "i": 3,
+  "n": "Zeugma antik kenti (Belkıs)",
+  "lat": 37.056,
+  "lng": 37.866
+ },
+ {
+  "page": "sanliurfa",
+  "i": 0,
+  "n": "Balıklıgöl",
+  "lat": 37.149,
+  "lng": 38.784
+ },
+ {
+  "page": "sanliurfa",
+  "i": 1,
+  "n": "Urfa Kalesi",
+  "lat": 37.1468,
+  "lng": 38.786
+ },
+ {
+  "page": "sanliurfa",
+  "i": 2,
+  "n": "Göbeklitepe",
+  "lat": 37.2233,
+  "lng": 38.9225
+ },
+ {
+  "page": "sanliurfa",
+  "i": 3,
+  "n": "Harran kümbet evleri",
+  "lat": 36.865,
+  "lng": 39.03
+ },
+ {
+  "page": "sanliurfa",
+  "i": 4,
+  "n": "Atatürk Barajı",
+  "lat": 37.481,
+  "lng": 38.318
+ },
+ {
+  "page": "mardin",
+  "i": 0,
+  "n": "Zinciriye Medresesi",
+  "lat": 37.3125,
+  "lng": 40.734
+ },
+ {
+  "page": "mardin",
+  "i": 1,
+  "n": "Mardin Ulu Camii",
+  "lat": 37.3115,
+  "lng": 40.7369
+ },
+ {
+  "page": "mardin",
+  "i": 2,
+  "n": "Deyrulzafaran Manastırı",
+  "lat": 37.2973,
+  "lng": 40.7915
+ },
+ {
+  "page": "mardin",
+  "i": 3,
+  "n": "Midyat",
+  "lat": 37.418,
+  "lng": 41.338
+ },
+ {
+  "page": "mardin",
+  "i": 4,
+  "n": "Dara antik kenti",
+  "lat": 37.174,
+  "lng": 40.947
+ },
+ {
+  "page": "diyarbakir",
+  "i": 0,
+  "n": "Diyarbakır Ulu Camii",
+  "lat": 37.9105,
+  "lng": 40.236
+ },
+ {
+  "page": "diyarbakir",
+  "i": 1,
+  "n": "Hasan Paşa Hanı",
+  "lat": 37.911,
+  "lng": 40.237
+ },
+ {
+  "page": "diyarbakir",
+  "i": 2,
+  "n": "Dağkapı ve surlar",
+  "lat": 37.9168,
+  "lng": 40.2365
+ },
+ {
+  "page": "diyarbakir",
+  "i": 3,
+  "n": "On Gözlü Köprü",
+  "lat": 37.883,
+  "lng": 40.239
+ },
+ {
+  "page": "diyarbakir",
+  "i": 4,
+  "n": "Surp Giragos Kilisesi",
+  "lat": 37.909,
+  "lng": 40.241
+ },
+ {
+  "page": "van",
+  "i": 0,
+  "n": "Van Kalesi",
+  "lat": 38.503,
+  "lng": 43.342
+ },
+ {
+  "page": "van",
+  "i": 1,
+  "n": "Akdamar Adası",
+  "lat": 38.341,
+  "lng": 43.036
+ },
+ {
+  "page": "van",
+  "i": 2,
+  "n": "Muradiye Şelalesi",
+  "lat": 39.031,
+  "lng": 43.777
+ },
+ {
+  "page": "van",
+  "i": 3,
+  "n": "İshak Paşa Sarayı (Doğubayazıt)",
+  "lat": 39.52,
+  "lng": 44.129
+ },
+ {
+  "page": "erzurum",
+  "i": 0,
+  "n": "Çifte Minareli Medrese",
+  "lat": 39.9036,
+  "lng": 41.2778
+ },
+ {
+  "page": "erzurum",
+  "i": 1,
+  "n": "Üç Kümbetler",
+  "lat": 39.902,
+  "lng": 41.28
+ },
+ {
+  "page": "erzurum",
+  "i": 2,
+  "n": "Yakutiye Medresesi",
+  "lat": 39.905,
+  "lng": 41.273
+ },
+ {
+  "page": "erzurum",
+  "i": 3,
+  "n": "Palandöken",
+  "lat": 39.845,
+  "lng": 41.285
+ },
+ {
+  "page": "rize",
+  "i": 0,
+  "n": "Ayder Yaylası",
+  "lat": 40.953,
+  "lng": 41.102
+ },
+ {
+  "page": "rize",
+  "i": 1,
+  "n": "Zilkale",
+  "lat": 40.8053,
+  "lng": 41.0126
+ },
+ {
+  "page": "rize",
+  "i": 2,
+  "n": "Ziraat Botanik Çay Bahçesi",
+  "lat": 41.017,
+  "lng": 40.515
+ },
+ {
+  "page": "rize",
+  "i": 3,
+  "n": "Çamlıhemşin taş köprüleri",
+  "lat": 41.047,
+  "lng": 41.004
+ },
+ {
+  "page": "trabzon",
+  "i": 0,
+  "n": "Sümela Manastırı",
+  "lat": 40.69,
+  "lng": 39.658
+ },
+ {
+  "page": "trabzon",
+  "i": 1,
+  "n": "Uzungöl",
+  "lat": 40.619,
+  "lng": 40.29
+ },
+ {
+  "page": "trabzon",
+  "i": 2,
+  "n": "Trabzon Ayasofya",
+  "lat": 41.003,
+  "lng": 39.688
+ },
+ {
+  "page": "trabzon",
+  "i": 3,
+  "n": "Boztepe",
+  "lat": 40.996,
+  "lng": 39.735
+ },
+ {
+  "page": "trabzon",
+  "i": 4,
+  "n": "Atatürk Köşkü",
+  "lat": 40.9932,
+  "lng": 39.6863
+ },
+ {
+  "page": "gelenekler",
+  "i": 0,
+  "n": "Çemberlitaş Hamamı",
+  "lat": 41.0085,
+  "lng": 28.9715
+ },
+ {
+  "page": "gelenekler",
+  "i": 1,
+  "n": "Süleymaniye Hamamı",
+  "lat": 41.0158,
+  "lng": 28.9655
+ }
+]

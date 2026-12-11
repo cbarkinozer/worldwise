@@ -1,0 +1,173 @@
+// Kapak ve Bölüm 1: Temeller
+window.PAGES = [
+  {
+    id: "kapak", music: null, type: "cover", part: "Başlangıç", title: "Thames'ten Hadrian Duvarı'na İngiltere", tocTitle: "Kapak",
+    lead: "Londra'nın saraylarından Cornwall'ın balıkçı köylerine, Oxford'un kolejlerinden Manchester'ın fabrikalarına, York'un surlarından Göller Bölgesi'nin tepelerine uzanan bir yolculuk.",
+    body: [
+      "Kısa paragraflar, haritada tren ve araba yolculukları, sokak seviyesinden şehir turları, tarihten mini animasyonlar ve küçük quizler. Her durağın sonunda pasaportuna bir damga kazanırsın.",
+      "<span class='muted'>İpucu: Klavyede ← → tuşlarıyla da ilerleyebilirsin. Haritadaki mavi işaretlere dokununca o yeri kuşbakışı ya da sokaktan görürsün.</span>",
+    ],
+    camera: { center: [-2, 53], zoom: 4.9 },
+  },
+  {
+    id: "yola-cikis", music: "km_carefree", part: "Başlangıç", title: "Yolculuk İstanbul'dan başlıyor",
+    lead: "Her yolculuğumuz gibi bu da İstanbul'dan başlıyor. Dört saatlik bir uçuşla Londra'ya iniyor, ülkeyi güneyden kuzeye trenle ve arabayla geçiyoruz.",
+    camera: { center: [-2.2, 52.9], zoom: 5.3 },
+    mapScene: "england-route",
+    pins: [
+      { n: "1 Londra", ll: [-.1276, 51.5072] }, { n: "2 Cambridge · Canterbury · Dover · Brighton · Portsmouth", ll: [.4, 51.2] },
+      { n: "3 Stonehenge · Cornwall · Bristol · Bath", ll: [-3.6, 50.9] }, { n: "4 Cotswolds · Oxford · Stratford · Birmingham", ll: [-1.6, 52.1] },
+      { n: "5 Liverpool · Manchester · Peak District", ll: [-2.5, 53.45] }, { n: "6 York · Whitby · Durham · Newcastle", ll: [-1.2, 54.4] },
+      { n: "7 Hadrian Duvarı · Göller Bölgesi", ll: [-2.9, 54.75] },
+    ],
+    facts: [["~3.000 km", "rayda ve karayolunda"], ["7", "durak, 25 şehir ve kasaba"], ["9", "bölgenin hepsi"]],
+    body: [
+      "Önce Londra: Westminster, Thames'te tekne yolculuğu, müzeler ve mahalleler. Sonra trenle Cambridge'e, oradan güneydoğu kıyısına: Canterbury, Dover'ın beyaz kayalıkları, Brighton ve Portsmouth.",
+      "Batıya dönüp Stonehenge'i görüyor, trenle Cornwall'ın ucuna kadar iniyoruz. Dönüşte Bristol, Bath ve Cotswolds köyleri; ardından Oxford, Shakespeare'in kasabası Stratford ve Birmingham.",
+      "Kuzeyde sanayi devriminin şehirleri Liverpool ve Manchester, Peak District'in tepeleri, York, Whitby, Durham ve Newcastle bizi bekliyor. Hadrian Duvarı'ndan sonra Göller Bölgesi'nde mola veriyor, Manchester Havalimanı'ndan İstanbul'a dönüyoruz.",
+      "Haritadaki renkler araçları gösterir: lacivert tren, yeşil araba, kahverengi otobüs, mavi tekne. Göstergeden kaç kilometre gittiğimizi izleyebilirsin.",
+    ],
+    tip: "İngiltere'de şehirlerarası yolculuğun yıldızı trendir. Biletler erken alınınca çok ucuzlar; aynı güzergâh günü gelince birkaç katına çıkabilir.",
+  },
+
+  // ---------------- Bölüm 1: Temeller ----------------
+  {
+    id: "uc-ad", music: "km_village_consort", part: "Bölüm 1 · Temeller", title: "İngiltere, Britanya, Birleşik Krallık",
+    lead: "Türkçede hepsine “İngiltere” deriz. Oysa bunlar üç ayrı şey, ve bu rehber yalnızca birini anlatıyor: İngiltere'yi (England).",
+    camera: { center: [-3.6, 54.6], zoom: 4.7 },
+    image: "union_flag",
+    pins: [
+      { n: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 İngiltere · Londra", ll: [-.1276, 51.5072] }, { n: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 İskoçya · Edinburgh", ll: [-3.19, 55.95] },
+      { n: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Galler · Cardiff", ll: [-3.18, 51.48] }, { n: "Kuzey İrlanda · Belfast", ll: [-5.93, 54.6] },
+      { n: "🇮🇪 İrlanda Cumhuriyeti (ayrı devlet)", ll: [-6.26, 53.35] },
+    ],
+    body: [
+      "<b>İngiltere (England)</b>, Büyük Britanya adasının güneyini ve ortasını kaplayan ülkedir. Adı adaya 5. yüzyılda yerleşen Angle'lardan gelir: “Angle'ların ülkesi”.",
+      "<b>Büyük Britanya (Great Britain)</b> adanın adıdır: İngiltere, İskoçya ve Galler. <b>Birleşik Krallık (United Kingdom)</b> ise bu üçüne Kuzey İrlanda'nın eklenmesiyle oluşan devlettir. Başkenti Londra, kralı III. Charles.",
+      "İskoçya, Galler ve Kuzey İrlanda'nın kendi parlamentoları ve hükümetleri var. İngiltere'nin yok: İngiltere'nin işlerine doğrudan Londra'daki Birleşik Krallık parlamentosu bakar.",
+      "Türkçedeki “İngiliz” kelimesi de karışıktır. Bir İskoç'a “İngiliz” demek, bir Kanadalıya “Amerikalı” demek gibidir. Emin değilsen “Britanyalı” (British) de.",
+    ],
+    cards: [
+      { t: "İskoçya", d: "Adanın kuzeyi. Kendi parlamentosu, hukuk sistemi ve banknotları var. Edinburgh, Glasgow, gaydalar ve viski. 2014'teki referandumda bağımsızlığa “hayır” dedi.", img: "edinburgh" },
+      { t: "Galler", d: "Batıdaki dağlık ülke. Halkın yaklaşık beşte biri Galce konuşur; tabelalar iki dillidir. Bayrağında kırmızı ejderha var.", img: "snowdon" },
+      { t: "Kuzey İrlanda", d: "İrlanda adasının kuzeydoğusu. Titanic başkent Belfast'ta yapıldı. Kuzeyindeki Dev Geçidi'nin altıgen bazalt sütunları ünlüdür.", img: "giants_causeway" },
+      { t: "Union Jack", d: "Birleşik Krallık bayrağı üç haçın birleşimidir: İngiltere'nin St George, İskoçya'nın St Andrew ve İrlanda'nın St Patrick haçı. Galler bayrağa hiç eklenmedi.", img: "union_flag" },
+    ],
+    tip: "Futbolda dört ülkenin ayrı milli takımı vardır: İngiltere, İskoçya, Galler ve Kuzey İrlanda. Olimpiyatlarda ise hepsi tek takım olarak yarışır: Team GB.",
+  },
+  {
+    id: "bir-bakista", music: "gb_holst_suite", part: "Bölüm 1 · Temeller", title: "İngiltere bir bakışta",
+    lead: "Türkiye'nin altıda biri büyüklüğünde bir ülke; ama nüfusu Türkiye'ninkinin üçte ikisine yaklaşıyor.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    image: "england_flag",
+    facts: [["~57 milyon", "nüfus (Birleşik Krallık: ~69 milyon)"], ["130.279 km²", "yüzölçümü"], ["9", "resmî bölge"], ["Londra", "başkent ve en büyük şehir"]],
+    body: [
+      "İngiltere Birleşik Krallık nüfusunun yaklaşık %84'ünü barındırır ve Avrupa'nın en kalabalık bölgelerinden biridir. En büyük şehirleri arasında Londra, Birmingham, Leeds, Sheffield, Manchester, Liverpool ve Bristol var.",
+      "Para birimi sterlin (£), resmî dili İngilizce. Devlet anayasal monarşidir: Kral törensel olarak devletin başıdır, ülkeyi seçilmiş parlamento ve başbakan yönetir.",
+      "İngiltere'de hiçbir yer denize 120 km'den uzak değildir. Bu yüzden deniz, balıkçılık ve donanma tarihin her sayfasındadır.",
+      "Ülke küçük ama çok çeşitlidir: güneyin yumuşak yeşil tepeleri ile kuzeyin taş duvarlı yaylaları, Londra'nın gökdelenleri ile Cotswolds'un saman çatılı evleri aynı gün içinde görülebilir.",
+    ],
+    cards: [
+      { t: "St George haçı", d: "Beyaz zemin üstünde kırmızı haç İngiltere'nin bayrağıdır. Futbol maçlarında ve 23 Nisan'da her yerde görürsün.", img: "england_flag" },
+      { t: "Üç aslan", d: "1198'de Aslan Yürekli Richard'ın armasında yer aldı. Bugün İngiltere futbol ve kriket takımlarının sembolü; taraftarlar takıma “Three Lions” der.", img: "royal_arms" },
+      { t: "Tudor gülü", d: "Güllerin Savaşı'nda kırmızı gül (Lancaster) ile beyaz gülün (York) evliliğinin simgesi. İngiltere'nin ulusal çiçeği güldür.", img: "tudor_rose" },
+    ],
+  },
+  {
+    id: "bayrak", music: "gb_gstk", part: "Bölüm 1 · Temeller", title: "Aziz George, ejderha ve 23 Nisan",
+    lead: "İngiltere'nin koruyucu azizi Aziz George, rivayete göre Kapadokya'da doğmuş bir Romalı askerdir.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    image: "st_george",
+    body: [
+      "Efsaneye göre George bir kasabayı korkutan ejderhayı öldürüp prensesi kurtardı. Haçlı Seferleri sırasında İngiliz askerleri onu benimsedi; 14. yüzyılda İngiltere'nin koruyucu azizi oldu.",
+      "<b>St George's Day</b> 23 Nisan'dır. Aynı tarih Shakespeare'in doğum ve ölüm günü olarak da anılır. Türkiye'de ise 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı.",
+      "İngiltere'nin resmî bir milli marşı yoktur. Maçlarda Birleşik Krallık'ın marşı <b>God Save the King</b> çalınır; bu sayfada onun 1930'lardan kalma enstrümantal bir kaydını dinliyorsun. Birçok kişi William Blake'in şiirinden bestelenen <b>Jerusalem</b>'i İngiltere'nin asıl marşı sayar.",
+    ],
+    cards: [
+      { t: "God Save the King", d: "Kral ya da kraliçe değişince sözler de değişir: 2022'ye kadar “God Save the Queen” söyleniyordu. Ezgisi 1740'lardan kalmadır.", img: null },
+      { t: "Jerusalem", d: "Blake'in 1804 tarihli şiiri, Hubert Parry'nin 1916'daki bestesiyle İngiltere'nin gayriresmî marşı oldu. Rugby ve kriket maçlarında hep birlikte söylenir.", img: null },
+      { t: "Aslan, meşe, buldog", d: "Ulusal hayvan aslan, ulusal ağaç meşedir. Gazetelerde İngiltere'yi simgeleyen tombul adam John Bull ise yanında hep bir buldogla çizilir.", img: null },
+    ],
+    tip: "23 Nisan İngiltere'de resmî tatil değildir. Bazı pub'lar o akşam bayrak asar, okullarda Aziz George ve ejderha masalı anlatılır.",
+  },
+  {
+    id: "bolgeler", music: "km_wholesome", part: "Bölüm 1 · Temeller", title: "Dokuz bölge, bir “Kuzey-Güney” farkı",
+    lead: "İngiltere resmî olarak dokuz bölgeye ayrılır. Ama insanlar kendini çoğunlukla “kuzeyli” ya da “güneyli” diye tanımlar.",
+    mapScene: "regions",
+    body: [
+      "Bölgeler istatistik ve planlama içindir; Londra dışında seçilmiş yönetimleri yoktur. Gündelik hayatta önemli olan <b>county</b>'lerdir (kontluklar): Kent, Yorkshire, Cornwall, Devon... Mektup adreslerinde ve kriket takımlarında hâlâ yaşarlar.",
+      "“Kuzey-Güney ayrımı” sık duyacağın bir sözdür: Londra ve güneydoğu daha zengin ve pahalı; kuzey eski sanayi şehirleri, daha ucuz evler ve daha samimi insanlarla anılır. Aksanlar da kuzeye çıktıkça belirginleşir.",
+      "Bir bölgeye dokun ya da haritada seç.",
+    ],
+    widgets: [{
+      type: "regions", items: [
+        { id: "lon", name: "Londra", text: "8,8 milyon nüfuslu başkent. Kendi belediye başkanı ve meclisi olan tek bölge. Ülke ekonomisinin yaklaşık beşte biri burada üretilir.", camera: { center: [-.12, 51.5], zoom: 8.6 } },
+        { id: "se", name: "Güneydoğu", text: "Londra'yı saran, en kalabalık ve en varlıklı bölge. Kent'in bahçeleri, Oxford, Brighton, Dover ve Portsmouth.", camera: { center: [-.6, 51.3], zoom: 6.6 } },
+        { id: "sw", name: "Güneybatı", text: "Cornwall ve Devon'ın kıyıları, Stonehenge, Bath, Bristol ve Cotswolds'un bir kısmı. Tatil bölgesi, kremalı çay ve elma şarabı (cider) diyarı.", camera: { center: [-3.5, 50.9], zoom: 6.3 } },
+        { id: "ee", name: "Doğu İngiltere", text: "Düz ovalar, buğday ve şeker pancarı tarlaları, Norfolk'un sazlık gölleri ve Cambridge Üniversitesi.", camera: { center: [.6, 52.3], zoom: 6.6 } },
+        { id: "wm", name: "Batı Midlands", text: "Ülkenin ortası. Birmingham, sanayi devriminin beşiği Ironbridge ve Shakespeare'in kasabası Stratford.", camera: { center: [-2.1, 52.45], zoom: 7 } },
+        { id: "em", name: "Doğu Midlands", text: "Robin Hood'un Nottingham'ı, Hindistan dışındaki en büyük Diwali kutlamalarından birine ev sahipliği yapan Leicester ve Peak District'in güneyi.", camera: { center: [-1.0, 52.9], zoom: 7 } },
+        { id: "nw", name: "Kuzeybatı", text: "Liverpool, Manchester ve Göller Bölgesi. Pamuk fabrikaları, futbol ve pop müziğin büyük şehirleri.", camera: { center: [-2.7, 54.0], zoom: 6.5 } },
+        { id: "yh", name: "Yorkshire ve Humber", text: "İngiltere'nin en büyük tarihî kontluğu. York, Leeds, Sheffield, yaylalar ve Yorkshire pudingi. Yorkshirelılar kendine ayrı bir millet gözüyle bakar.", camera: { center: [-1.3, 53.9], zoom: 6.8 } },
+        { id: "ne", name: "Kuzeydoğu", text: "Newcastle, Durham, kömür madenleri ve tersaneler. Hadrian Duvarı ve Northumberland'in boş kumsalları.", camera: { center: [-1.8, 55.0], zoom: 7 } },
+      ],
+    }],
+  },
+  {
+    id: "cografya", music: "gb_song_without_words", part: "Bölüm 1 · Temeller", title: "Tebeşir kayalıklar, yeşil tepeler, göller",
+    lead: "İngiltere'nin en yüksek dağı 978 metre: Uludağ'ın yarısı bile değil. Ama manzarası her bölgede başka.",
+    camera: { center: [-2.2, 53], zoom: 5.4, pitch: 25 },
+    pins: [
+      { n: "Scafell Pike 978 m", ll: [-3.21, 54.45] }, { n: "Pennines", ll: [-2.1, 54.2] }, { n: "Peak District", ll: [-1.8, 53.35] },
+      { n: "Thames", ll: [-.9, 51.55] }, { n: "Severn", ll: [-2.45, 52.2] }, { n: "Dartmoor", ll: [-3.9, 50.57] },
+      { n: "Jurassic Coast", ll: [-2.6, 50.62] }, { n: "Beyaz kayalıklar", ll: [1.36, 51.13] }, { n: "Norfolk Broads", ll: [1.55, 52.7] },
+    ],
+    image: "scafell",
+    cards: [
+      { t: "Pennines", d: "Kuzeyde yukarıdan aşağı uzanan sıradağlar, “İngiltere'nin omurgası”. Batısında Manchester ile Liverpool, doğusunda Leeds ile York kalır.", img: "peak" },
+      { t: "Göller Bölgesi", d: "Buzul çağının oyduğu vadiler ve göller. İngiltere'nin en yüksek dağı Scafell Pike ile en büyük doğal gölü Windermere burada.", img: "lakes" },
+      { t: "Thames ve Severn", d: "Thames 346 km'lik yolculuğunu Londra'dan geçip Kuzey Denizi'nde bitirir. 354 km'lik Severn Britanya'nın en uzun nehri; Galler'den doğar, Bristol'de denize dökülür.", img: "tower_bridge" },
+      { t: "Beyaz kayalıklar", d: "Güney kıyısındaki tebeşir duvarlar milyonlarca yıl önce denizdeki minicik kabukluların birikmesiyle oluştu. Dover'dakiler 110 metreye ulaşır.", img: "dover" },
+    ],
+    facts: [["978 m", "en yüksek nokta: Scafell Pike"], ["354 km", "en uzun nehir: Severn"], ["<120 km", "denize en uzak nokta"]],
+  },
+  {
+    id: "hava", music: "km_bittersweet", part: "Bölüm 1 · Temeller", title: "Hava durumu: bir günde dört mevsim",
+    lead: "İngiltere'de hava çok yağmurlu değil, çok değişkendir. Sabah güneşte çıkıp öğlen ıslanabilir, akşam yine güneş görebilirsin.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    body: [
+      "Atlantik'ten gelen ılık akıntı sayesinde kışlar sanıldığı kadar soğuk değil: Londra'da ocak ortalaması 8 °C, kar her yıl yağmaz. Yazlar serin: temmuzda 24 °C normaldir. 2022'de ilk kez 40 °C görüldü ve ülke adeta durdu.",
+      "Batı ve kuzeydeki dağlar yağmuru tutar. Londra'ya yılda İstanbul'dan daha az yağmur düşer; ama yağmur genelde ince ve sık olduğu için gökyüzü daha çok bulutlu görünür.",
+      "Aşağıda bir şehir seç ve İstanbul ile karşılaştır.",
+    ],
+    widgets: [{ type: "climate" }],
+    tip: "Hava konuşması sohbet açmanın en güvenli yoludur: “Lovely day, isn't it?” Kimse senden meteoroloji raporu beklemez; sadece “Yes, lovely!” demen yeter. Yanına her mevsim ince bir yağmurluk al; şemsiye rüzgârda pek işe yaramaz.",
+  },
+  {
+    id: "saat-para", music: "km_daily_beetle", part: "Bölüm 1 · Temeller", title: "Saat, sterlin, mil ve üç bacaklı priz",
+    lead: "Metrik sistemle eski İngiliz ölçüleri aynı hayatta yan yana: süt litre ile, bira pint ile satılır.",
+    camera: { center: [-.1276, 51.5072], zoom: 9 },
+    image: "plug",
+    body: [
+      "Para birimi <b>sterlin</b> (pound, £). 1 pound 100 penny'dir (çoğulu pence, kısaca “p”). Gündelik dilde pound'a “quid” denir: “Five quid” beş pound demektir. Banknotlarda 2024'ten beri Kral III. Charles'ın portresi var.",
+      "Yollarda mesafe <b>mil</b> (1,6 km), hız <b>mph</b> ile yazılır. Biranın ölçüsü <b>pint</b> (568 ml). İnsanlar kilosunu hâlâ “stone” ile (6,35 kg) söyler; boy da çoğunlukla fit ve inç ile konuşulur.",
+      "Elektrik 230 volt, ama prizler üç dikdörtgen bacaklı <b>G tipi</b>. Türkiye'den getirdiğin şarj aletleri için adaptör şart. Prizlerin çoğunda ayrı bir açma-kapama düğmesi vardır; şarj olmuyorsa önce onu kontrol et.",
+    ],
+    widgets: [{ type: "clocks" }, { type: "sizes" }],
+  },
+  {
+    id: "temeller-oyun", music: "km_merry_go", part: "Bölüm 1 · Temeller", title: "Oyun: bölgeyi bul",
+    lead: "Haritada dokuz bölge seni bekliyor. Bakalım rotamızın geçtiği yerleri bulabilecek misin?",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    states: { mode: "game" },
+    widgets: [{ type: "stategame" }],
+    body: ["Haritadaki gri bölgelerden doğru olana tıkla. Telefonda haritayı iki parmakla büyütebilirsin. Sonra quizle ilk damganı al."],
+    quiz: [
+      { q: "Hangisi Büyük Britanya adasında değildir?", o: ["Galler", "Kuzey İrlanda", "İskoçya"], a: 1, ex: "Kuzey İrlanda, İrlanda adasının kuzeydoğusundadır; ama Birleşik Krallık'ın parçasıdır." },
+      { q: "İngiltere'nin bayrağı hangisi?", o: ["Beyaz üstünde kırmızı haç", "Union Jack", "Kırmızı ejderha"], a: 0, ex: "Union Jack Birleşik Krallık'ın, kırmızı ejderha Galler'in bayrağıdır." },
+      { q: "“Ten quid” ne demek?", o: ["On penny", "On pound", "On pint"], a: 1, ex: "Quid, pound'un gündelik adıdır." },
+      { q: "İngiltere'de prizler hangi tip?", o: ["F tipi (Türkiye'deki gibi)", "G tipi, üç bacaklı", "A tipi, iki düz bacaklı"], a: 1, ex: "G tipi prizler için adaptör gerekir." },
+    ],
+    stamp: { id: "temeller", label: "Temeller", e: "🧭" },
+  },
+];

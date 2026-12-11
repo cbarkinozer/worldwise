@@ -1,0 +1,1031 @@
+{
+ "londra#0": {
+  "pano": "K40w_s9mC5Cw5kpirTau8g",
+  "lat": 51.5075614,
+  "lng": -0.1280254,
+  "road": "primary",
+  "d": 52,
+  "label": "Trafalgar Sq",
+  "tried": 1
+ },
+ "magna-carta#0": {
+  "pano": "UU27WK7vXEs0P5Y4Qz8M3A",
+  "lat": 51.4451032,
+  "lng": -0.563293,
+  "road": "primary",
+  "d": 151,
+  "label": "9 Windsor Rd",
+  "tried": 1
+ },
+ "londra#2": {
+  "pano": "G2D6lgJetYRomMNxytIPsA",
+  "lat": 51.5113245,
+  "lng": -0.122381,
+  "road": "unclassified",
+  "d": 72,
+  "label": "25 Southampton St",
+  "tried": 1
+ },
+ "londra#1": {
+  "pano": "TMnJMokzg-x42dYvt286WQ",
+  "lat": 51.5100744,
+  "lng": -0.1344895,
+  "road": "primary",
+  "d": 21,
+  "label": "Coventry St",
+  "tried": 3
+ },
+ "westminster#2": {
+  "pano": "2uGSEKyKjXaeck-kfX6t-g",
+  "lat": 51.5033046,
+  "lng": -0.1262041,
+  "road": "ring",
+  "d": 80,
+  "label": "70 A3212",
+  "tried": 25
+ },
+ "westminster#3": {
+  "pano": "8QFzRt1Y57qJgQrg0YXsmQ",
+  "lat": 51.5050312,
+  "lng": -0.1265649,
+  "road": "primary",
+  "d": 44,
+  "label": "64 A3212",
+  "tried": 4
+ },
+ "westminster#4": {
+  "pano": "OQ7oICMfuRQqmy8-01hDjg",
+  "lat": 51.5022052,
+  "lng": -0.14185,
+  "road": "residential",
+  "d": 86,
+  "label": "Constitution Hill",
+  "tried": 5
+ },
+ "muzeler#1": {
+  "pano": "8B-TyBBk-ojN7Q4y7grpiw",
+  "lat": 51.5087525,
+  "lng": -0.1272754,
+  "road": "primary",
+  "d": 73,
+  "label": "7 Charing Cross Rd",
+  "tried": 2
+ },
+ "westminster#0": {
+  "pano": "sIWClQsm6O2noT_XzCMdDQ",
+  "lat": 51.5016141,
+  "lng": -0.1260239,
+  "road": "ring",
+  "d": 140,
+  "label": "2 A3212",
+  "tried": 38
+ },
+ "muzeler#3": {
+  "pano": "uGJ_BybSxzvTxkI0ltin3g",
+  "lat": 51.4960456,
+  "lng": -0.1715976,
+  "road": "trunk",
+  "d": 77,
+  "label": "11 A4",
+  "tried": 3
+ },
+ "muzeler#2": {
+  "pano": "1Ln75wtu-g4a9zMvtibbYg",
+  "lat": 51.4974105,
+  "lng": -0.1763467,
+  "road": "ring",
+  "d": 80,
+  "label": "150 Frankland Rd",
+  "tried": 23
+ },
+ "londra#3": {
+  "pano": "hnreOqT1zyrVbedxkOgYgg",
+  "lat": 51.5056527,
+  "lng": -0.1734685,
+  "road": "hand",
+  "label": "West Carriage Dr"
+ },
+ "muzeler#0": {
+  "pano": "nfMJ27D-B-x66wBkTNRifQ",
+  "lat": 51.5200118,
+  "lng": -0.1256987,
+  "road": "tertiary",
+  "d": 113,
+  "label": "17 Montague St",
+  "tried": 4
+ },
+ "thames-tekne#0": {
+  "pano": "22TE1-hAxHB-1EV0ZElB-Q",
+  "lat": 51.5030258,
+  "lng": -0.1175765,
+  "road": "residential",
+  "d": 143,
+  "label": "1 Belvedere Rd",
+  "tried": 3
+ },
+ "muzeler#4": {
+  "pano": "1HnV1I3WmmGj2k9uMrNq5w",
+  "lat": 51.5013465,
+  "lng": -0.176796,
+  "road": "ring",
+  "d": 45,
+  "label": "4 Kensington Gore",
+  "tried": 10
+ },
+ "thames-tekne#2": {
+  "pano": "ZJQjx7AM6KIEIxh1yDxjsg",
+  "lat": 51.5132618,
+  "lng": -0.0984583,
+  "road": "tertiary",
+  "d": 57,
+  "label": "76 St. Paul's Churchyard",
+  "tried": 1
+ },
+ "thames-tekne#1": {
+  "pano": "SCYeW6_n4cWyJRJgzKgT4g",
+  "lat": 51.5082871,
+  "lng": -0.0980036,
+  "road": "service",
+  "d": 57,
+  "label": "53 Bankside",
+  "tried": 4
+ },
+ "thames-tekne#4": {
+  "pano": "mf5ZuKfEgeWUMTomSMufHQ",
+  "lat": 51.5054988,
+  "lng": -0.0753526,
+  "road": "trunk",
+  "d": 2,
+  "label": "A100",
+  "tried": 1
+ },
+ "thames-tekne#5": {
+  "pano": "oIYyFk1r-HcoedGutekoxw",
+  "lat": 51.5041827,
+  "lng": -0.0867961,
+  "road": "unclassified",
+  "d": 41,
+  "label": "33 St Thomas St",
+  "tried": 2
+ },
+ "thames-tekne#3": {
+  "pano": "mPpbowEhH4AUXCTWXkP7Pw",
+  "lat": 51.5079226,
+  "lng": -0.0741015,
+  "road": "trunk",
+  "d": 123,
+  "label": "148 Tower Bridge Approach",
+  "tried": 5
+ },
+ "greenwich#0": {
+  "pano": "wslJQ57eU-yWe31J4rpsXg",
+  "lat": 51.4770282,
+  "lng": -0.0001229,
+  "road": "unclassified",
+  "d": 30,
+  "label": "Blackheath Ave",
+  "tried": 2
+ },
+ "greenwich#2": {
+  "pano": "1RVBZvlEeiT1ZSTap7UhgA",
+  "lat": 51.4822046,
+  "lng": -0.0051395,
+  "road": "primary",
+  "d": 54,
+  "label": "136 A206",
+  "tried": 1
+ },
+ "greenwich#1": {
+  "pano": "DNEfNwlVZP2Rl9Pjz0z6WQ",
+  "lat": 51.4820978,
+  "lng": -0.0089516,
+  "road": "primary",
+  "d": 88,
+  "label": "7 College Approach",
+  "tried": 5
+ },
+ "cambridge#1": {
+  "pano": "tVUavkQG7TpyWPPHlTlHFg",
+  "lat": 52.2069243,
+  "lng": 0.1182134,
+  "road": "service",
+  "d": 48,
+  "label": "27 St Johns St",
+  "tried": 1
+ },
+ "cambridge#2": {
+  "pano": "MxCs3ekmgZPCd2jNS7qmBA",
+  "lat": 52.2019819,
+  "lng": 0.1155267,
+  "road": "residential",
+  "d": 20,
+  "label": "8 Silver St",
+  "tried": 1
+ },
+ "cambridge#3": {
+  "pano": "WbRRvBIPM0lQGdduGh8MPw",
+  "lat": 52.2039604,
+  "lng": 0.1182808,
+  "road": "living_street",
+  "d": 7,
+  "label": "9 Bene't St",
+  "tried": 1
+ },
+ "canterbury#0": {
+  "pano": "r4_R6wXhHOq0fcaYxYVvAA",
+  "lat": 51.2788408,
+  "lng": 1.0822552,
+  "road": "service",
+  "d": 110,
+  "label": "47 Burgate",
+  "tried": 4
+ },
+ "canterbury#1": {
+  "pano": "LhLYrDUkI3PTQV1J1M6JLg",
+  "lat": 51.2815492,
+  "lng": 1.0754104,
+  "road": "residential",
+  "d": 18,
+  "label": "2 Westgate Grove",
+  "tried": 3
+ },
+ "canterbury#2": {
+  "pano": "a1S4KTZLwIerKRtilq7MVg",
+  "lat": 51.2782922,
+  "lng": 1.0952141,
+  "road": "service",
+  "d": 43,
+  "label": "14 Querns Pl",
+  "tried": 2
+ },
+ "westminster#1": {
+  "pano": "HIs5F82xIXMTuQ6z2Oa9SA",
+  "lat": 51.5000239,
+  "lng": -0.1282757,
+  "road": "hand",
+  "label": "A302"
+ },
+ "cambridge#0": {
+  "pano": "wBpD-5AB1Vc6iHeM6RsulQ",
+  "lat": 52.2057006,
+  "lng": 0.1179786,
+  "road": "ring",
+  "d": 140,
+  "label": "3 Trinity St",
+  "tried": 32
+ },
+ "brighton#0": {
+  "pano": "Hax-VFNdvjtkMbM-HIDxrA",
+  "lat": 50.8224801,
+  "lng": -0.1365001,
+  "road": "trunk",
+  "d": 48,
+  "label": "A23",
+  "tried": 1
+ },
+ "brighton#1": {
+  "pano": "1hCfBCrzbSBZ4TZ7jiRf1A",
+  "lat": 50.8194237,
+  "lng": -0.1371286,
+  "road": "primary",
+  "d": 358,
+  "label": "254 A259",
+  "tried": 3
+ },
+ "brighton#2": {
+  "pano": "LoJE8epFq38Wq3oFMgZEyw",
+  "lat": 50.8216065,
+  "lng": -0.141323,
+  "road": "service",
+  "d": 73,
+  "label": "13 Prince Albert St",
+  "tried": 2
+ },
+ "dover#1": {
+  "pano": "FIF9wxpzBPzc-zxghU1qBA",
+  "lat": 51.137034,
+  "lng": 1.3652122,
+  "road": "footway",
+  "d": 393,
+  "label": "England Coast Path: Ramsgate - Dover",
+  "tried": 6
+ },
+ "dover#0": {
+  "pano": "1Rx7MmZ6-Ixt2qZfAF2ruw",
+  "lat": 51.1316065,
+  "lng": 1.3213999,
+  "road": "ring",
+  "d": 250,
+  "label": "1 Upper Rd",
+  "tried": 39
+ },
+ "portsmouth#2": {
+  "pano": "tAFbLeHLyZ26FN6MTrBKCQ",
+  "lat": 50.7943778,
+  "lng": -1.1059394,
+  "road": "residential",
+  "d": 226,
+  "label": "Jupiter Ct",
+  "tried": 6
+ },
+ "stonehenge#1": {
+  "pano": "LE27vuf5xFGmqrkiUlZ9eA",
+  "lat": 51.1842871,
+  "lng": -1.8604193,
+  "road": "primary",
+  "d": 87,
+  "label": "A360",
+  "tried": 3
+ },
+ "stonehenge#2": {
+  "pano": "tY4gaaCxAHULXvMl9edCqw",
+  "lat": 51.0660298,
+  "lng": -1.7972097,
+  "road": "residential",
+  "d": 101,
+  "label": "27 N Walk",
+  "tried": 4
+ },
+ "portsmouth#0": {
+  "pano": "P7V41HWjBM7-AhPIS9zJjA",
+  "lat": 50.7993815,
+  "lng": -1.1063297,
+  "road": "ring",
+  "d": 250,
+  "label": "37 Queen St",
+  "tried": 42
+ },
+ "cornwall#2": {
+  "pano": "8rP4pdRTkrqH12qIeVXQAg",
+  "lat": 50.066008,
+  "lng": -5.7100537,
+  "road": "hand",
+  "label": "Land's End"
+ },
+ "portsmouth#1": {
+  "pano": "LLORt1bydm7aiej9xiASuA",
+  "lat": 50.8015159,
+  "lng": -1.1037605,
+  "road": "ring",
+  "d": 250,
+  "label": "3 Bonfire Cor",
+  "tried": 41
+ },
+ "cornwall#1": {
+  "pano": "WuePkks-rhPl2F3xNBQ9UA",
+  "lat": 50.2128547,
+  "lng": -5.4797469,
+  "road": "unclassified",
+  "d": 26,
+  "label": "1 Wharf Rd",
+  "tried": 1
+ },
+ "stonehenge#0": {
+  "pano": "SpZ6OHH1xkxoHCcqz5MY8A",
+  "lat": 51.1767941,
+  "lng": -1.8261892,
+  "road": "ring",
+  "d": 250,
+  "label": "A303",
+  "tried": 43
+ },
+ "cornwall#0": {
+  "pano": "vEz5TOPCIol7duC-34iSsg",
+  "lat": 50.1245993,
+  "lng": -5.4737885,
+  "road": "hand",
+  "label": "Rosehill, Marazion"
+ },
+ "cornwall#3": {
+  "none": true,
+  "tried": 46
+ },
+ "bristol#0": {
+  "pano": "gpG0KwpezvKoYWANAVnUtw",
+  "lat": 51.4549629,
+  "lng": -2.62705,
+  "road": "trunk",
+  "d": 55,
+  "label": "A4",
+  "tried": 2
+ },
+ "bristol#2": {
+  "pano": "w81FgY7fdniyNvP0DZq8AQ",
+  "lat": 51.4504974,
+  "lng": -2.5987048,
+  "road": "service",
+  "d": 16,
+  "label": "Canon's Rd",
+  "tried": 1
+ },
+ "bristol#3": {
+  "pano": "yPyhZHehskXbLRdBEPX7Sw",
+  "lat": 51.4474033,
+  "lng": -2.598481,
+  "road": "service",
+  "d": 1,
+  "label": "14 National Cycle Rte 33",
+  "tried": 1
+ },
+ "bath#0": {
+  "pano": "EFwhJgkfNxRiD_bhxfvfSg",
+  "lat": 51.3808672,
+  "lng": -2.3601708,
+  "road": "unclassified",
+  "d": 43,
+  "label": "34 Stall St",
+  "tried": 1
+ },
+ "bristol#1": {
+  "pano": "E8Nns0frkd6MVnwIxKt_ew",
+  "lat": 51.4485441,
+  "lng": -2.6074326,
+  "road": "service",
+  "d": 106,
+  "label": "43 Gas Ferry Rd",
+  "tried": 4
+ },
+ "bath#2": {
+  "pano": "g7vK3O0jgG6CwfzsmgQ26A",
+  "lat": 51.3831651,
+  "lng": -2.3576892,
+  "road": "unclassified",
+  "d": 20,
+  "label": "1 Argyle St",
+  "tried": 2
+ },
+ "bath#1": {
+  "pano": "PHslhq-zd7nyEYELfFLRbg",
+  "lat": 51.3881628,
+  "lng": -2.3680619,
+  "road": "tertiary",
+  "d": 119,
+  "label": "17 Julian Rd Cres Ln",
+  "tried": 3
+ },
+ "bath#3": {
+  "pano": "ULD7-mySOVyxg0rxRUVKDw",
+  "lat": 51.3858989,
+  "lng": -2.3627138,
+  "road": "unclassified",
+  "d": 9,
+  "label": "13 Alfred St",
+  "tried": 1
+ },
+ "cotswolds#1": {
+  "pano": "7pFkWzvuz2hAdcCbnTm6Pg",
+  "lat": 51.4932398,
+  "lng": -2.2289295,
+  "road": "residential",
+  "d": 6,
+  "label": "2 The St",
+  "tried": 1
+ },
+ "cotswolds#0": {
+  "pano": "RnWQPScOjiTVGOABkDpiCQ",
+  "lat": 51.7582387,
+  "lng": -1.8330445,
+  "road": "secondary",
+  "d": 105,
+  "label": "15 B4425",
+  "tried": 2
+ },
+ "cotswolds#2": {
+  "pano": "_u2zzUoE7NENDi7NsTQORg",
+  "lat": 51.8856809,
+  "lng": -1.7591179,
+  "road": "service",
+  "d": 22,
+  "label": "4 High St",
+  "tried": 2
+ },
+ "oxford#1": {
+  "pano": "vLuADtFlccn2dZYwefA1uw",
+  "lat": 51.7542237,
+  "lng": -1.2538995,
+  "road": "residential",
+  "d": 11,
+  "label": "20 Catte St",
+  "tried": 1
+ },
+ "oxford#0": {
+  "pano": "xjStFG0LP-QKw4JIFdSphg",
+  "lat": 51.7525505,
+  "lng": -1.2536125,
+  "road": "tertiary",
+  "d": 96,
+  "label": "High St",
+  "tried": 3
+ },
+ "oxford#3": {
+  "pano": "uKhs4H94_OITpjqInG3RVw",
+  "lat": 51.7544908,
+  "lng": -1.253412,
+  "road": "residential",
+  "d": 14,
+  "label": "6 National Cycle Rte 57",
+  "tried": 1
+ },
+ "oxford#2": {
+  "pano": "8SZx4BUn-4dSn-ID4_36UQ",
+  "lat": 51.7499803,
+  "lng": -1.2567664,
+  "road": "tertiary",
+  "d": 63,
+  "label": "A420",
+  "tried": 2
+ },
+ "stratford#0": {
+  "pano": "tP0B9OZHDewn5MY6nVfD3A",
+  "lat": 52.1943833,
+  "lng": -1.7077951,
+  "road": "primary",
+  "d": 35,
+  "label": "4 Guild St",
+  "tried": 2
+ },
+ "stratford#2": {
+  "pano": "gsC2pBA1KaeNHco2bFy_-A",
+  "lat": 52.1867592,
+  "lng": -1.7083943,
+  "road": "residential",
+  "d": 15,
+  "label": "1 Trinity Cl",
+  "tried": 1
+ },
+ "stratford#1": {
+  "pano": "SvWGZA2jerXba7MOh73FkA",
+  "lat": 52.1904327,
+  "lng": -1.7046188,
+  "road": "unclassified",
+  "d": 30,
+  "label": "44 National Cycle Rte 41",
+  "tried": 3
+ },
+ "birmingham#0": {
+  "pano": "1YcMhX29y3aa66_qAEEKFw",
+  "lat": 52.4800532,
+  "lng": -1.9087444,
+  "road": "unclassified",
+  "d": 55,
+  "label": "Cambridge St",
+  "tried": 2
+ },
+ "birmingham#1": {
+  "pano": "nGW0Tbtnq37pKsM1Z8sm5A",
+  "lat": 52.4783976,
+  "lng": -1.8936078,
+  "road": "unclassified",
+  "d": 94,
+  "label": "St Martin's Queensway",
+  "tried": 4
+ },
+ "birmingham#2": {
+  "pano": "VH4r47u8xdPig0-uqOIgFg",
+  "lat": 52.4765574,
+  "lng": -1.9077387,
+  "road": "service",
+  "d": 2,
+  "label": "20 Bridge St",
+  "tried": 1
+ },
+ "birmingham#3": {
+  "pano": "XZRTyVtPxR2F0SP8j4N_EA",
+  "lat": 52.4888565,
+  "lng": -1.9115464,
+  "road": "residential",
+  "d": 15,
+  "label": "17 Northampton St",
+  "tried": 1
+ },
+ "ironbridge#0": {
+  "pano": "cJRqzPCddRT6xBaoIerPSw",
+  "lat": 52.6277659,
+  "lng": -2.4854307,
+  "road": "tertiary",
+  "d": 63,
+  "label": "12 Tontine Hill",
+  "tried": 5
+ },
+ "ironbridge#1": {
+  "pano": "81G-tt-kA2c2WemiYVwIiA",
+  "lat": 52.6247662,
+  "lng": -2.4625894,
+  "road": "tertiary",
+  "d": 17,
+  "label": "1 The Lloyds",
+  "tried": 1
+ },
+ "ironbridge#2": {
+  "pano": "FVPeA35mpN0iN8Cb9n33YQ",
+  "lat": 52.6384835,
+  "lng": -2.4939092,
+  "road": "unclassified",
+  "d": 117,
+  "label": "3 Darby Rd",
+  "tried": 4
+ },
+ "liverpool#1": {
+  "pano": "-6ucQxV0ZrFIbxTWSyRaZg",
+  "lat": 53.4061058,
+  "lng": -2.9960977,
+  "road": "unclassified",
+  "d": 34,
+  "label": "32 St Nicholas Pl",
+  "tried": 1
+ },
+ "liverpool#2": {
+  "pano": "kIXjPpmEVriYWRw73ScbPw",
+  "lat": 53.4067214,
+  "lng": -2.988107,
+  "road": "tertiary",
+  "d": 41,
+  "label": "9 Victoria St",
+  "tried": 1
+ },
+ "liverpool#3": {
+  "pano": "fGXBKdwYidh_2R6XPdY5XQ",
+  "lat": 53.3974909,
+  "lng": -2.971322,
+  "road": "ring",
+  "d": 140,
+  "label": "23 Hope St",
+  "tried": 33
+ },
+ "liverpool#4": {
+  "pano": "4krmWSZOd_wMqErYTlKkXg",
+  "lat": 53.4310147,
+  "lng": -2.9591834,
+  "road": "residential",
+  "d": 112,
+  "label": "230 Anfield Rd",
+  "tried": 3
+ },
+ "manchester#0": {
+  "pano": "E9G7zaTq98w9JpfSZs9IJA",
+  "lat": 53.4795299,
+  "lng": -2.2438738,
+  "road": "service",
+  "d": 55,
+  "label": "34 Princess St",
+  "tried": 5
+ },
+ "manchester#1": {
+  "pano": "wUT8FPyxXDrWCI2pmnYZpg",
+  "lat": 53.476514,
+  "lng": -2.2547398,
+  "road": "primary",
+  "d": 19,
+  "label": "73 Liverpool Rd",
+  "tried": 1
+ },
+ "manchester#3": {
+  "pano": "AXbvy9Z2Ztgli-nF6ErnfQ",
+  "lat": 53.4640683,
+  "lng": -2.2897858,
+  "road": "unclassified",
+  "d": 146,
+  "label": "1252 B5188",
+  "tried": 5
+ },
+ "cornwall#4": {
+  "none": true,
+  "tried": 46
+ },
+ "stratford#3": {
+  "none": true,
+  "tried": 46
+ },
+ "manchester#2": {
+  "pano": "UK4eyqnPJDcUOwd1uPqTZA",
+  "lat": 53.4838282,
+  "lng": -2.2358991,
+  "road": "residential",
+  "d": 15,
+  "label": "12 Oak St",
+  "tried": 1
+ },
+ "liverpool#0": {
+  "pano": "xp5d_A55-MU0iJadx_iJEQ",
+  "lat": 53.3997493,
+  "lng": -2.9940869,
+  "road": "ring",
+  "d": 140,
+  "label": "Gower St",
+  "tried": 31
+ },
+ "peak-district#1": {
+  "pano": "75YDj0xCtpVkkWQ2YuVAeA",
+  "lat": 53.3437488,
+  "lng": -1.7752052,
+  "road": "ring",
+  "d": 20,
+  "label": "Back St",
+  "tried": 1
+ },
+ "manchester#4": {
+  "pano": "1HMYb9FfYT9lAo7uKKpEvw",
+  "lat": 53.4817217,
+  "lng": -2.200462,
+  "road": "ring",
+  "d": 140,
+  "label": "286 A662",
+  "tried": 35
+ },
+ "peak-district#3": {
+  "pano": "GIxqhDTtBSGFYPQ47oC5mg",
+  "lat": 53.2133134,
+  "lng": -1.6750906,
+  "road": "primary",
+  "d": 33,
+  "label": "1 Rutland Square",
+  "tried": 1
+ },
+ "york#0": {
+  "pano": "huPpYp4JUg50s9hGGXNTRg",
+  "lat": 53.9618897,
+  "lng": -1.081116,
+  "road": "ring",
+  "d": 80,
+  "label": "3 Minster Yard",
+  "tried": 26
+ },
+ "york#1": {
+  "pano": "csVU6e8ds2YTZw91ryuXVA",
+  "lat": 53.9597699,
+  "lng": -1.0804566,
+  "road": "service",
+  "d": 43,
+  "label": "46 Newgate",
+  "tried": 1
+ },
+ "york#2": {
+  "pano": "nTEPHAgftpEVBAb_okuvFw",
+  "lat": 53.957091,
+  "lng": -1.0798629,
+  "road": "ring",
+  "d": 140,
+  "label": "2 St Mary's Square",
+  "tried": 31
+ },
+ "york#3": {
+  "pano": "513f7ILl30GCJ2Y0Ag-i9Q",
+  "lat": 53.9602033,
+  "lng": -1.0970966,
+  "road": "unclassified",
+  "d": 39,
+  "label": "134 Leeman Rd",
+  "tried": 1
+ },
+ "york#4": {
+  "pano": "DC2ffiTS50omre9T6ausiw",
+  "lat": 53.9620975,
+  "lng": -1.0855229,
+  "road": "primary",
+  "d": 15,
+  "label": "8 A1036",
+  "tried": 2
+ },
+ "whitby#0": {
+  "pano": "wXE-Cfpm8i7RIuLyYVbPog",
+  "lat": 54.4890319,
+  "lng": -0.6072298,
+  "road": "unclassified",
+  "d": 60,
+  "label": "Abbey Ln",
+  "tried": 3
+ },
+ "whitby#1": {
+  "pano": "2eO9tqXEwqhkmbFyPZRryw",
+  "lat": 54.4893598,
+  "lng": -0.6107923,
+  "road": "residential",
+  "d": 28,
+  "label": "18 Henrietta St",
+  "tried": 1
+ },
+ "whitby#2": {
+  "pano": "97gu2gcimY8VUMVjqmw7vQ",
+  "lat": 54.4887969,
+  "lng": -0.616462,
+  "road": "residential",
+  "d": 4,
+  "label": "8 E Crescent",
+  "tried": 1
+ },
+ "peak-district#2": {
+  "pano": "bdSIK_viE2COXJVBeWrlgg",
+  "lat": 53.2261462,
+  "lng": -1.6180196,
+  "road": "hand",
+  "label": "B6012"
+ },
+ "durham#0": {
+  "pano": "ze1RVzanJNGo_JJeOy-Ssg",
+  "lat": 54.7730715,
+  "lng": -1.5749553,
+  "road": "service",
+  "d": 83,
+  "label": "19 N Bailey",
+  "tried": 5
+ },
+ "durham#1": {
+  "pano": "o3Rp-yMT9ayJrqJFjsYjow",
+  "lat": 54.7761167,
+  "lng": -1.5760115,
+  "road": "ring",
+  "d": 80,
+  "label": "1 Moatside Ln",
+  "tried": 23
+ },
+ "durham#2": {
+  "pano": "ypJRfYScXlVVpHsCVV4nVQ",
+  "lat": 54.7764737,
+  "lng": -1.5793964,
+  "road": "unclassified",
+  "d": 5,
+  "label": "2 North Rd",
+  "tried": 1
+ },
+ "newcastle#0": {
+  "pano": "tFU8Z9hF1psq-oukyu23Rw",
+  "lat": 54.9681105,
+  "lng": -1.6061861,
+  "road": "trunk",
+  "d": 17,
+  "label": "Tyne Bridge",
+  "tried": 1
+ },
+ "newcastle#1": {
+  "pano": "ip7CZb-zT_En0wq4DzvR9Q",
+  "lat": 54.9688836,
+  "lng": -1.5987782,
+  "road": "unclassified",
+  "d": 108,
+  "label": "S Shore Rd",
+  "tried": 4
+ },
+ "newcastle#2": {
+  "pano": "VlScEu5WPW8RY_f7c_bNwA",
+  "lat": 54.9743844,
+  "lng": -1.6134571,
+  "road": "service",
+  "d": 2,
+  "label": "Brunswick Pl",
+  "tried": 1
+ },
+ "newcastle#3": {
+  "pano": "pcgrlmxeyRdmOz_ebxl_BQ",
+  "lat": 54.9760074,
+  "lng": -1.6207681,
+  "road": "residential",
+  "d": 75,
+  "label": "3 Leazes Terrace",
+  "tried": 1
+ },
+ "newcastle#4": {
+  "pano": "KyXCfSdCldKdTap-DgjxtA",
+  "lat": 54.9144902,
+  "lng": -1.5882912,
+  "road": "service",
+  "d": 92,
+  "label": "Durham Rd",
+  "tried": 1
+ },
+ "peak-district#0": {
+  "pano": "JN4YDhTKYxJ9OvqeZQK-cw",
+  "lat": 53.3446797,
+  "lng": -1.809002,
+  "road": "hand",
+  "label": "A625"
+ },
+ "whitby#3": {
+  "pano": "buFleHbDU4afNaCQXoTKpw",
+  "lat": 54.4001635,
+  "lng": -0.7121463,
+  "road": "hand",
+  "label": "Goathland"
+ },
+ "hadrian#0": {
+  "pano": "LH0ICLedvBLHFvIgquOchw",
+  "lat": 55.0085126,
+  "lng": -2.3275612,
+  "road": "hand",
+  "label": "B6318"
+ },
+ "goller#0": {
+  "pano": "0y07x4FyEAuCPN17_c8Gmw",
+  "lat": 54.3633459,
+  "lng": -2.9194885,
+  "road": "residential",
+  "d": 17,
+  "label": "1 Brantfell Rd",
+  "tried": 1
+ },
+ "goller#1": {
+  "pano": "CraPAUP_zgmY05A9YbAjDw",
+  "lat": 54.4565865,
+  "lng": -3.0174654,
+  "road": "trunk",
+  "d": 69,
+  "label": "A591",
+  "tried": 1
+ },
+ "goller#2": {
+  "pano": "0Dmsqw2bgAXhzlDGJSu49Q",
+  "lat": 54.3525442,
+  "lng": -2.9714525,
+  "road": "service",
+  "d": 7,
+  "label": "B5285",
+  "tried": 1
+ },
+ "hadrian#2": {
+  "pano": "RhxfPdeOyWJ4KfVZ6j67RQ",
+  "lat": 54.9905387,
+  "lng": -2.3618556,
+  "road": "hand",
+  "label": "Stanegate"
+ },
+ "goller#4": {
+  "none": true,
+  "tried": 46
+ },
+ "pub#0": {
+  "pano": "wArtNhRo9ceeEjjs44Cxow",
+  "lat": 51.5037936,
+  "lng": -0.0912379,
+  "road": "primary",
+  "d": 2,
+  "label": "121 Borough High St",
+  "tried": 1
+ },
+ "spor#0": {
+  "pano": "PdMQclEMb16fJ4Q7hIJ8Ag",
+  "lat": 51.554624,
+  "lng": -0.2793206,
+  "road": "secondary",
+  "d": 152,
+  "label": "29 B4557",
+  "tried": 3
+ },
+ "spor#1": {
+  "pano": "bpXj2YISmwy05F-qBvJuiA",
+  "lat": 51.5286826,
+  "lng": -0.1718722,
+  "road": "trunk",
+  "d": 95,
+  "label": "34 A5205",
+  "tried": 1
+ },
+ "spor#2": {
+  "pano": "vQIDbt0HSolrNNbUTBDHNw",
+  "lat": 51.434564,
+  "lng": -0.2129232,
+  "road": "service",
+  "d": 93,
+  "label": "1 Church Rd",
+  "tried": 5
+ },
+ "hadrian#1": {
+  "pano": "QrR8BHttxWP7xGBczWgoQw",
+  "lat": 54.9999726,
+  "lng": -2.3881832,
+  "road": "hand",
+  "label": "B6318"
+ },
+ "spor#3": {
+  "pano": "WJ-_2Fnlg5J3SMpMKzK8hA",
+  "lat": 51.4564495,
+  "lng": -0.3398741,
+  "road": "service",
+  "d": 125,
+  "label": "23 Rugby Rd",
+  "tried": 3
+ },
+ "kraliyet#1": {
+  "pano": "OQ7oICMfuRQqmy8-01hDjg",
+  "lat": 51.5022052,
+  "lng": -0.14185,
+  "road": "residential",
+  "d": 86,
+  "label": "Constitution Hill",
+  "tried": 5
+ },
+ "kraliyet#0": {
+  "pano": "f5LlDfhVN-PVhA1avgzvUg",
+  "lat": 51.4823092,
+  "lng": -0.6069442,
+  "road": "ring",
+  "d": 250,
+  "label": "6 Market St",
+  "tried": 44
+ },
+ "goller#3": {
+  "pano": "1grJZTUMXi6W1hw6PP2eLQ",
+  "lat": 54.5960181,
+  "lng": -3.1390439,
+  "road": "hand",
+  "label": "Lake Rd"
+ }
+}

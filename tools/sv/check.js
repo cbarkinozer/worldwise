@@ -1,15 +1,18 @@
 // Playwright snippet (run via the Playwright MCP run_code tool, filename=tools/sv/check.js).
-// For each spot in tools/sv/candidates.json, loads keyless Street View at each road candidate until it lands on
-// Google's own imagery ("!2e0" in the "View on Google Maps" link; user photo spheres are "!2e10"), then posts
-// {pano id, pano position} to tools/sv/receive.py. Handles a batch per call; re-run until "left" is 0.
+// For each spot (served with its road candidates by tools/sv/receive.py [country]), loads keyless Street View at each
+// candidate until it lands on Google's own imagery ("!2e0" in the "View on Google Maps" link; user photo spheres are
+// "!2e10"), then posts {pano id, pano position} back to the receiver. Handles a batch per call; re-run until "left" is 0.
 async (page) => {
   const BATCH = 200, WORKERS = 3, MAX_TRIES = 6;
-  const STREET = /^\d|\b(St|Ave|Rd|Dr|Blvd|Hwy|Way|Pl|Ln|Pkwy|Ct|Sq|Ter|Cir|Loop|Pike|Trail|Road|Street|Avenue|Drive|Boulevard|Highway|Plaza|Pier|Bridge|Route|Parkway|Promenade|Mall|Walk|Square)\b|\b(US|I|SR|CA|NV|AZ|UT|CO|WY|FL|TX)-\d/;
-  const spots = await (await page.request.get('http://localhost:8765/tools/sv/spots.json')).json();
-  const roads = await page.request.get('http://localhost:8765/tools/sv/candidates.json').then(r => r.ok() ? r.json() : {}).catch(() => ({}));
+  // US labels ("517 10th St NW"), English ones ("A30", "Brick Lane") and Turkish ones ("Divan Yolu Cd.", "Kennedy Cd.", "Atatürk Blv.", "Saray Sk.")
+  const STREET = /^\d|(Cd\.|Cad|Sk\.|Sok|Blv|Bulvar|Yolu|Meydan|Mah\.|Mahalle|Köprü|Sahil|Kordon|Çarşı|Yokuş|\bD\d{2,3}\b|\bO-\d)|\b(St|Ave|Rd|Dr|Blvd|Hwy|Way|Pl|Ln|Pkwy|Ct|Sq|Ter|Cir|Loop|Pike|Trail|Road|Street|Avenue|Drive|Boulevard|Highway|Plaza|Pier|Bridge|Route|Parkway|Promenade|Mall|Walk|Square|Lane|Close|Gardens|Row|Hill|Terrace|Crescent|Embankment|Parade|Green|Gate|Quay|Wharf|Market|Place|Grove|Esplanade|Path|Yard)\b|\b[AB]\d{1,4}\b|\b(US|I|SR|CA|NV|AZ|UT|CO|WY|FL|TX)-\d/;
+  // the receiver (tools/sv/receive.py <country>) serves the country's spots and road candidates
+  const spots = await (await page.request.get('http://localhost:8767/spots')).json();
+  const roads = await page.request.get('http://localhost:8767/candidates').then(r => r.ok() ? r.json() : {}).catch(() => ({}));
   const cands = Object.fromEntries(spots.map(s => [`${s.page}#${s.i}`, { ...s, cands: (roads[`${s.page}#${s.i}`] || {}).cands || [] }]));
-  const done = await (await page.request.get('http://localhost:8766/results')).json();
-  const todo = Object.keys(cands).filter(k => !(k in done));
+  const done = await (await page.request.get('http://localhost:8767/results')).json();
+  // while road_candidates.py is still running, only check spots whose road points are ready
+  const todo = Object.keys(cands).filter(k => !(k in done) && (!Object.keys(roads).length || k in roads));
   const batch = todo.slice(0, BATCH);
 
   async function probe(p, lat, lng) {
@@ -43,7 +46,7 @@ async (page) => {
         const label = (t.split(/\r?\n/).map(x => x.trim()).filter(Boolean)[0] || '');
         if (m && m[4] === '0' && STREET.test(label)) { res = { pano: m[3], lat: +m[1], lng: +m[2], road: c.hw, d: c.d, label, tried: res.tried }; break; }
       }
-      await page.request.post('http://localhost:8766/results', { data: { [key]: res } });
+      await page.request.post('http://localhost:8767/results', { data: { [key]: res } });
     }
   }
 
@@ -55,7 +58,7 @@ async (page) => {
   }
   await Promise.all(pages.map(worker));
   for (const p of pages) await p.close();
-  const after = await (await page.request.get('http://localhost:8766/results')).json();
+  const after = await (await page.request.get('http://localhost:8767/results')).json();
   const vals = Object.values(after);
   return { checked: Object.keys(after).length, official: vals.filter(v => v.pano).length, none: vals.filter(v => v.none).length, left: Object.keys(cands).length - Object.keys(after).length };
 }

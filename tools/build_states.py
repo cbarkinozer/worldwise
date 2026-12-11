@@ -1,4 +1,4 @@
-"""Build data/states.js from data/us-states.geojson with region + acquisition-year properties (approximate)."""
+"""Build data/us/states.js from data/us/us-states.geojson with region + acquisition-year properties (approximate)."""
 import json, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REGION = {
@@ -22,7 +22,7 @@ ACQ = {
 COLONIES = ACQ[1776][:13]
 r_of = {s: r for r, ss in REGION.items() for s in ss}
 a_of = {s: y for y, ss in ACQ.items() for s in ss}
-src = json.loads((ROOT/"data/us-states.geojson").read_text(encoding="utf-8"))
+src = json.loads((ROOT/"data/us/us-states.geojson").read_text(encoding="utf-8"))
 feats = []
 for f in src["features"]:
     n = f["properties"]["name"]
@@ -33,5 +33,5 @@ for f in src["features"]:
     f["properties"] = {"name": n, "region": r_of[n], "acq": a_of[n], "colony": n in COLONIES}
     feats.append(f)
 assert len(feats) == 51, len(feats)
-(ROOT/"data/states.js").write_text("window.US_STATES = " + json.dumps({"type":"FeatureCollection","features":feats}, separators=(",",":")) + ";\n", encoding="utf-8")
+(ROOT/"data/us/states.js").write_text("window.GEO = " + json.dumps({"type":"FeatureCollection","features":feats}, separators=(",",":")) + ";\n", encoding="utf-8")
 print(len(feats), "states written")

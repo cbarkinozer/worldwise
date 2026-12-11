@@ -1,5 +1,5 @@
 """Download period music from Wikimedia Commons (see audio.txt), trim to 150 s with fades, loudness-normalize,
-encode as 96 kbps mono MP3 into audio/, and write credits to data/audio.js. Re-runnable: skips existing tracks.
+encode as 96 kbps mono MP3 into audio/, and write credits to data/us/audio.js. Re-runnable: skips existing tracks.
 Usage: python tools/fetch_audio.py
 """
 import json, pathlib, subprocess, time, urllib.parse
@@ -39,7 +39,7 @@ def strip_html(s):
 
 def main():
     (ROOT / "audio").mkdir(exist_ok=True)
-    out_js = ROOT / "data" / "audio.js"
+    out_js = ROOT / "data" / "us" / "audio.js"
     meta = {}
     if out_js.exists():
         t = out_js.read_text(encoding="utf-8")

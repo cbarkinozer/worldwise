@@ -1,0 +1,312 @@
+// Bölüm 3: Günlük hayat, Bölüm 4: Kültür, Final
+window.PAGES.push(
+  // ---------------- Bölüm 3 · Günlük Hayat ----------------
+  {
+    id: "ulasim", music: "km_george_street_shuffle", part: "Bölüm 3 · Günlük Hayat", title: "Metro, tren, otobüs: kartını okut",
+    lead: "1863'te dünyanın ilk metrosunu açan ülkede toplu taşıma pahalı ama her yere gider.",
+    camera: { center: [-.13, 51.515], zoom: 11.5 },
+    image: "tube",
+    body: [
+      "<b>Londra metrosu</b> (“the Tube”) 11 hat ve 270'ten fazla istasyondan oluşur. Oyster kartı ya da temassız banka kartıyla girişte ve çıkışta turnikeye okutursun; günlük harcaman bir tavanı geçmez. Otobüste sadece binerken okutulur, nakit geçmez.",
+      "Şehirlerarası trenlerde fiyat ne zaman aldığına göre çok değişir: haftalar önce alınan <b>Advance</b> bilet ucuzdur ama o trene bağlıdır; <b>Off-Peak</b> biletler yoğun saatler dışında geçerlidir. 16-25 yaş, iki kişilik ya da aile “Railcard”larıyla üçte bir indirim alınır.",
+      "Daha ucuz seçenek şehirlerarası otobüslerdir (“coach”): National Express ve Megabus. Kırsalda ise otobüsler seyrek, son sefer erken olabilir.",
+    ],
+    cards: [
+      { t: "Mind the gap", d: "Peron ile tren arasındaki boşluğa dikkat! Anonsu 1968'den beri duyulur; bazı istasyonlarda eski seslendirmenin kaydı hâlâ çalınır.", img: "tube" },
+      { t: "Elizabeth hattı", d: "2022'de açılan mor renkli yeni hat, Heathrow'u şehrin altından doğuya bağlar. Trenleri klimalı ve geniş.", img: null },
+      { t: "Black cab ve Uber", d: "Siyah taksiyi sokaktan çevirebilirsin; taksimetre ile çalışır. Uygulamalı araçlar da yaygın. Kayıtsız araçlara asla binme.", img: "black_cab" },
+    ],
+    tip: "Yürüyen merdivende sağda dur, solu yürüyenlere bırak. Metroda yüksek sesle konuşmak ve göz göze gelmek pek hoş karşılanmaz; herkes kitabına ya da telefonuna gömülüdür.",
+  },
+  {
+    id: "trafik", music: "km_fluffing_a_duck", part: "Bölüm 3 · Günlük Hayat", title: "Soldan akan trafik",
+    lead: "Karşıdan karşıya geçerken önce sağa bak. Londra'nın yaya geçitlerinde bu yüzden yere “LOOK RIGHT” yazılıdır.",
+    camera: { center: [-.1779, 51.532], zoom: 15 },
+    image: "abbey_road",
+    body: [
+      "Trafik soldan akar, direksiyon sağdadır. Kavşaklarda dönel kavşak (roundabout) çok yaygındır: sağdan gelen araca yol verirsin ve saat yönünün tersine dönersin.",
+      "Hız limitleri mil ile: şehirde genelde 30 mph (48 km/s), tek şeritli yolda 60 mph (96 km/s), otoyolda 70 mph (113 km/s). Londra'nın merkezine girmek için günlük “congestion charge” ve eski araçlar için ULEZ ücreti ödenir.",
+      "Zebra çizgili yaya geçitlerinde iki yanda sarı yanıp sönen toplar (Belisha beacon) vardır; yaya ayağını yola attığı anda araçlar durmak zorundadır.",
+    ],
+    widgets: [{ type: "flips", items: [
+      { title: "Yol", a: "Sağdan akan trafik, sol direksiyon.", b: "Soldan akan trafik, sağ direksiyon. Önce sağa bak!" },
+      { title: "Mesafe", a: "Kilometre ve km/s.", b: "Mil ve mph. 1 mil ≈ 1,6 km." },
+      { title: "Yaya geçidi", a: "Araçlar her zaman durmayabilir.", b: "Zebra geçitte yaya adım attığında araçlar durur." },
+      { title: "Korna", a: "Selam, uyarı, sabırsızlık: her şey için.", b: "Neredeyse hiç kullanılmaz; çalmak kabalık sayılır." },
+    ] }],
+    tip: "Abbey Road'daki zebra geçidi, Beatles'ın 1969 albüm kapağı yüzünden dünyanın en ünlü yaya geçidi. Fotoğraf çekmek isteyen turistler yüzünden trafik sık sık durur; arabadakiler buna alışkın.",
+  },
+  {
+    id: "para-alisveris", music: "km_easy_lemon", part: "Bölüm 3 · Günlük Hayat", title: "Kartla öde, bahşişi oku",
+    lead: "İngiltere neredeyse nakitsiz bir ülke: kahveden otobüse her şey temassız kartla ödenir.",
+    camera: { center: [-.1426, 51.5154], zoom: 14 },
+    image: "charity_shop",
+    body: [
+      "Etiketteki fiyatlara %20 KDV (VAT) dahildir; kasada sürpriz çıkmaz. 2021'den beri turistlere vergi iadesi yapılmıyor.",
+      "Restoranlarda hesaba çoğu zaman %10-12,5 “service charge” eklenir; eklendiyse ayrıca bahşiş gerekmez. Eklenmediyse %10 bırakmak yaygındır. Pub'da barda sipariş verdiğin için bahşiş beklenmez; taksiciye küsuratı yuvarlamak yeter.",
+      "Dükkânlar pazar günü kısa çalışır: büyük mağazalar en fazla altı saat açık olabilir (genelde 10.00 ya da 11.00'den itibaren). Market zincirleri Tesco, Sainsbury's ve Marks & Spencer; eczane zinciri Boots.",
+    ],
+    cards: [
+      { t: "Meal deal", d: "Marketlerde sandviç, atıştırmalık ve içecekten oluşan sabit fiyatlı öğle menüsü. Ofis çalışanlarının ulusal öğle yemeği.", img: null },
+      { t: "Charity shop", d: "Hayır kurumlarının bağışlanan eşyaları satan dükkânları; her ana caddede birkaç tane var. Öğrenciler ve vintage meraklılarının gözdesi.", img: "charity_shop" },
+    ],
+    widgets: [{ type: "sizes" }],
+  },
+  {
+    id: "gorgu", music: "km_carpe_diem", part: "Bölüm 3 · Günlük Hayat", title: "Sıra, “sorry” ve söylenmeyenler",
+    lead: "İngiliz nezaketi bir dil gibidir: kelimelerin anlamı ile söylenmek istenen her zaman aynı değildir.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    body: [
+      "<b>Sıraya girmek</b> (queue) kutsaldır: otobüs durağında, barda, postanede. Sırayı kaynatmak en büyük kabalıklardan biri; kimse bir şey demese de herkes fark eder.",
+      "“Please”, “thank you” ve “sorry” çok sık söylenir. İngilizler biri onlara çarptığında bile “sorry” der. “Cheers” hem şerefe hem teşekkürler hem de hoşça kal demektir.",
+      "Eleştiri dolaylı yapılır: “Not bad” (fena değil) aslında “çok iyi”, “I'll bear it in mind” (aklımda tutarım) çoğu zaman “hayır”, “With the greatest respect” ise “bence saçmalıyorsun” demektir. Maaş, kilo ve kimin kime oy verdiği pek sorulmaz.",
+    ],
+    widgets: [{ type: "flips", items: [
+      { title: "You alright?", frontTag: "Kelimesi kelimesine", backTag: "Aslında", a: "“İyi misin, bir sorun mu var?”", b: "Sadece “Merhaba!” Cevap: “Yeah, you?”" },
+      { title: "Quite good", frontTag: "Kelimesi kelimesine", backTag: "Aslında", a: "“Oldukça iyi.”", b: "Genellikle “idare eder, biraz hayal kırıklığı”." },
+      { title: "Love, mate, pet, duck", frontTag: "Kelimesi kelimesine", backTag: "Aslında", a: "Aşkım, kanka, evcil hayvan, ördek?", b: "Hepsi “canım” gibi sıcak hitaplar. Pet kuzeydoğuda, duck Midlands'te." },
+      { title: "Tea", frontTag: "Kelimesi kelimesine", backTag: "Aslında", a: "Çay.", b: "Kuzeyde akşam yemeği de demektir: “What's for tea?”" },
+    ] }],
+    culture: {
+      t: "Aksanlar",
+      d: ["Kısa bir mesafede aksan tamamen değişir. Kraliyet ve BBC'nin eski “Received Pronunciation”ı, Londra'nın Cockney'si, Liverpool'un Scouse'u, Newcastle'ın Geordie'si ve Birmingham'ın Brummie'si birbirinden çok farklıdır.",
+        "Cockney'nin kafiyeli argosunda kelimenin yerine kafiyeli bir söz söylenir: “stairs” (merdiven) yerine “apples and pears”."],
+    },
+  },
+  {
+    id: "pub", music: "gb_beggar", part: "Bölüm 3 · Günlük Hayat", title: "Pub: mahallenin oturma odası",
+    lead: "Pub, “public house”un kısaltmasıdır: sadece içki değil, yemek, quiz geceleri ve maç izlemek için gidilir.",
+    camera: { center: [-.0915, 51.5035], zoom: 15.5 },
+    image: "pub",
+    spots: [{ n: "The George Inn (Southwark)", lat: 51.5038, lng: -0.0912, heading: 0, range: 200, tilt: 60, "svPano": "wArtNhRo9ceeEjjs44Cxow", "svLat": 51.5037936, "svLng": -0.0912379 }],
+    body: [
+      "Pub'da garson masaya gelmez: barda sipariş verir, öder ve içkini masana kendin götürürsün. Yemek siparişinde de masa numaranı söylersin.",
+      "Arkadaş gruplarında “round” sistemi vardır: herkes sırayla bütün gruba içki ısmarlar. Sıranı atlamak hoş karşılanmaz. Alkolsüz bira, meşrubat ve çay her pub'da bulunur.",
+      "Kapanmadan önce barmen bir zil çalıp “last orders!” diye bağırır. Pub'larda alkol yaşı 18'dir. Sokakta içki içmek bazı şehir merkezlerinde yasaktır.",
+    ],
+    cards: [
+      { t: "Pub isimleri", d: "En yaygın pub adı Red Lion. Tabelalar resimlidir: eskiden okuma yazma bilmeyenler pub'ı tabelasından tanırdı.", img: "pub" },
+      { t: "Sunday roast", d: "Pazar öğlenleri pub'lar aile yemeğiyle dolar: fırında et, patates, sebzeler, Yorkshire pudingi ve gravy sosu.", img: "sunday_roast" },
+    ],
+    tip: "Pub quiz gecelerinde arkadaş grupları takım kurar; genelde haftada bir akşam yapılır. İngilizcen iyiyse katıl: hem eğlenceli hem de iyi bir kaynaşma yolu.",
+  },
+  {
+    id: "saglik-guvenlik", music: "km_dreamer", part: "Bölüm 3 · Günlük Hayat", title: "Vize, sağlık ve güvenlik",
+    lead: "Yola çıkmadan bilmen gereken birkaç önemli kural.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    body: [
+      "<b>Vize:</b> Türkiye Cumhuriyeti vatandaşları turistik ziyaret için vize alır. Başvuru gov.uk üzerinden yapılır; parmak izi ve fotoğraf için Türkiye'deki başvuru merkezine gidilir. Kurallar ve ücretler değişebildiği için resmî siteyi kontrol et.",
+      "<b>Sağlık:</b> NHS İngiltere'de yaşayanlar için ücretsizdir; turistler acil durumlar dışında ücret öder. Seyahat sağlık sigortası bu yüzden önemlidir. Acil durum numarası <b>999</b> (112 de çalışır); acil olmayan sağlık danışma hattı <b>111</b>'dir.",
+      "Türkiye'de reçetesiz alınan birçok ilaç (örneğin antibiyotikler) burada reçeteyle satılır. Ağrı kesiciler küçük kutularda satılır ve bir alışverişte alınabilecek miktar sınırlıdır.",
+    ],
+    safety: "Kalabalık turistik yerlerde yankesicilere ve telefon kapkaççılarına dikkat. Kimliğini yanında taşımak zorunlu değildir ama pasaportunun fotokopisi iyi olur. Kilitli çakı ya da 7,6 cm'den uzun bıçak taşımak yasaktır; bavulundaki kamp bıçağını otelde bırak.",
+    night: "Cuma ve cumartesi geceleri şehir merkezlerinde çok içen kalabalıklar olabilir; tartışmalardan uzak dur. Gece eve dönerken lisanslı taksi ya da uygulamadan çağrılan araç kullan.",
+    quiz: [
+      { q: "Londra'da yürüyen merdivende nerede durulur?", o: ["Sağda", "Solda", "Fark etmez"], a: 0, ex: "Sol taraf yürüyenler içindir." },
+      { q: "Karşıdan karşıya geçerken önce hangi yöne bakılır?", o: ["Sola", "Sağa", "Yukarı"], a: 1, ex: "Trafik soldan aktığı için araçlar önce sağdan gelir." },
+      { q: "Pub'da sipariş nasıl verilir?", o: ["Garsonu masaya çağırarak", "Barda, sipariş verip ödeyerek", "Telefonla"], a: 1, ex: "Barda sipariş verir, öder, içkini kendin götürürsün." },
+      { q: "İngiltere'de acil durum numarası?", o: ["155", "911", "999"], a: 2, ex: "999; Avrupa'nın ortak numarası 112 de çalışır." },
+    ],
+    stamp: { id: "gunluk", label: "Günlük Hayat", e: "☂️" },
+  },
+
+  // ---------------- Bölüm 4 · Kültür ----------------
+  {
+    id: "sofra", music: "km_jazz_brunch", part: "Bölüm 4 · Kültür", title: "İngiliz sofrası: kahvaltıdan köriye",
+    lead: "İngiliz mutfağının kötü bir şöhreti var. Gerçekte ülke dünyanın her mutfağını kendi sofrasına katmış durumda.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    image: "breakfast",
+    critters: [
+      { e: "🐟", i: "ic_fishchips", ll: [-.61, 54.49], n: "Fish & chips", a: "bob", d: "Whitby ve kıyı kasabalarının gururu." },
+      { e: "🥟", i: "ic_pasty", ll: [-5.5, 50.15], n: "Cornish pasty", a: "bob", d: "Cornwall'ın madenci böreği." },
+      { e: "🍛", i: "ic_tikka", ll: [-.13, 51.52], n: "Chicken tikka masala", a: "bob", d: "“İngiltere'nin gerçek milli yemeği.”" },
+      { e: "🍮", i: "ic_yorkshire", ll: [-1.5, 53.9], n: "Yorkshire pudingi", a: "bob", d: "Tatlı değil: rostonun yanındaki kabarık hamur." },
+      { e: "🥧", i: "ic_bakewell", ll: [-1.68, 53.21], n: "Bakewell pudingi", a: "bob", d: "Bademli Peak District tatlısı." },
+    ],
+    cards: [
+      { t: "Full English", d: "Yumurta, bacon, sosis, fasulye, mantar, domates, kızarmış ekmek ve bazen kan sucuğu (black pudding). Her gün değil, hafta sonu ya da otel kahvaltısında yenir.", img: "breakfast" },
+      { t: "Fish & chips", d: "Hamura bulanmış morina ya da mezgit, kalın kesilmiş patates kızartması, sirke ve tuz. 1860'lardan beri; İkinci Dünya Savaşı'nda karneye bile girmedi.", img: "fishchips" },
+      { t: "Sunday roast", d: "Pazar günü fırında et, patates, sebzeler, Yorkshire pudingi ve et suyu sosu (gravy). İngiliz ailesinin haftalık buluşması.", img: "sunday_roast" },
+      { t: "Chicken tikka masala", d: "Tandırda pişmiş tavuğun kremalı domates sosuyla buluşması. Glasgow ya da Birmingham'da doğduğu tartışılır; 2001'de bir dışişleri bakanı ona “gerçek İngiliz milli yemeği” dedi.", img: "tikka" },
+      { t: "Pie and mash", d: "Doğu Londra işçi yemeği: kıymalı turta, patates püresi ve yeşil maydanoz sosu. Yanında jöleli yılan balığı da sipariş edilebilir.", img: "pie_mash" },
+      { t: "Sticky toffee pudding", d: "Hurmalı ılık kek, üstünde karamel sos ve kaymak. Pub'ların en sevilen tatlısı.", img: "sticky_toffee" },
+    ],
+    body: [
+      "İngiliz mutfağı sade ve doyurucudur: et, patates, turtalar ve hamur işleri. Kahvaltıda fasulyeli kızarmış ekmek (beans on toast) ve öğleden sonra çayla krampet yenir.",
+      "Londra, Birmingham ve Manchester'da Hint, Pakistan, Bangladeş, Çin, Karayip ve Türk restoranları o kadar yaygın ki ülkenin gerçek mutfağı bunların hepsidir.",
+    ],
+    tip: "Restoranlarda domuz eti çok yaygındır: bacon, sosis, pork pie. Helal restoranlar büyük şehirlerde kolayca bulunur; menüde içerik sormak tamamen normaldir.",
+  },
+  {
+    id: "cay", music: "km_tea_roots", part: "Bölüm 4 · Kültür", title: "Çay: iki çaycı millet",
+    lead: "İngilizler günde 100 milyon fincan çay içer. Ama kişi başına en çok çay içen ülke İngiltere değil, Türkiye.",
+    camera: { center: [-.1417, 51.5085], zoom: 15 },
+    image: "tea",
+    critters: [{ e: "🫖", i: "ic_scone", ll: [-.1417, 51.5085], n: "Scone", a: "bob", d: "Önce reçel mi, kaymak mı? Cornwall ile Devon hâlâ anlaşamadı." }],
+    cards: [
+      { t: "Afternoon tea", d: "1840'larda Bedford Düşesi Anna, öğle ile geç akşam yemeği arasında acıkınca saat dörtte çay ve sandviç istedi. Bugün otellerde üç katlı tabaklarla sunulan bir şölen.", img: "tea" },
+      { t: "Builder's tea", d: "Günlük çay: poşet, koyu demli, bol sütlü ve şekerli. Adını inşaat işçilerinin içtiği güçlü çaydan alır.", img: null },
+      { t: "Scone ve krampet", d: "Scone reçel ve kaymakla, krampet tereyağıyla sıcak yenir. Bisküviyi çaya batırmak (dunking) bir sanattır.", img: "scone" },
+    ],
+    body: [
+      "Çay İngiltere'ye 1660'larda geldi. Portekizli prenses Catherine of Braganza, Kral II. Charles'la evlenince saraya çay içme alışkanlığını getirdi. 19. yüzyılda Hindistan ve Seylan'daki plantasyonlarla çay herkesin içeceği oldu.",
+      "İngiliz çayı neredeyse her zaman sütlüdür: “Milk and sugar?” sorusuna hazır ol. Biri sana “Fancy a cuppa?” derse bir fincan çay teklif ediyordur; bu, dostluğun ilk adımıdır.",
+      "Türkiye kişi başına yılda yaklaşık 3 kg çayla dünyada birinci; İngiltere yaklaşık 2 kg'la ilk sıralarda. Fark şurada: biz ince belli bardakta, demlikten, sütsüz içeriz.",
+    ],
+  },
+  {
+    id: "spor", music: "km_hyperfun", part: "Bölüm 4 · Kültür", title: "Futbolun anavatanı",
+    lead: "Futbol, rugby, kriket, tenis, golf, boks: modern sporların çoğunun kuralları 19. yüzyıl İngiltere'sinde yazıldı.",
+    camera: { center: [-.2795, 51.556], zoom: 14 },
+    image: "football",
+    spots: [
+      { n: "Wembley", lat: 51.556, lng: -0.2795, heading: 0, range: 600, tilt: 60, "svPano": "PdMQclEMb16fJ4Q7hIJ8Ag", "svLat": 51.554624, "svLng": -0.2793206, "svHeading": 355 },
+      { n: "Lord's", lat: 51.5294, lng: -0.1727, heading: 0, range: 500, tilt: 60, "svPano": "bpXj2YISmwy05F-qBvJuiA", "svLat": 51.5286826, "svLng": -0.1718722, "svHeading": 324 },
+      { n: "Wimbledon", lat: 51.4343, lng: -0.2144, heading: 0, range: 500, tilt: 60, "svPano": "vQIDbt0HSolrNNbUTBDHNw", "svLat": 51.434564, "svLng": -0.2129232, "svHeading": 254 },
+      { n: "Twickenham", lat: 51.456, lng: -0.3415, heading: 0, range: 500, tilt: 60, "svPano": "WJ-_2Fnlg5J3SMpMKzK8hA", "svLat": 51.4564495, "svLng": -0.3398741, "svHeading": 246 },
+    ],
+    widgets: [{ type: "sports" }],
+    cards: [
+      { t: "Premier League", d: "Dünyanın en çok izlenen ligi; 20 takım, ağustostan mayısa 38 maç. Futbol Federasyonu 1863'te Londra'da bir pub'da kuruldu; dünyanın en eski kulübü Sheffield FC (1857).", img: "football" },
+      { t: "Kriket", d: "Bir test maçı beş gün sürebilir ve berabere bitebilir. Avustralya ile 1882'den beri oynanan “The Ashes” serisinin ödülü avuç içi kadar bir küldür.", img: "lords" },
+      { t: "Wimbledon", d: "1877'den beri oynanan, dünyanın en eski tenis turnuvası. Oyuncular beyaz giymek zorunda; seyirciler kaymaklı çilek yer.", img: null },
+      { t: "Rugby", d: "Efsaneye göre 1823'te Rugby Okulu'nda bir öğrenci futbol oynarken topu eline alıp koştu. İngiltere 2003'te Dünya Kupası'nı kazandı.", img: "twickenham" },
+    ],
+    body: [
+      "Türk futbol tarihi de İngiltere'yle iç içe: Galatasaray 2000'de UEFA Kupası finalinde Arsenal'i penaltılarla yenerek Avrupa kupası kazanan ilk Türk takımı oldu. 1993'te Manchester United'ı Ali Sami Yen'de karşılayan “Welcome to Hell” pankartı İngiliz basınında efsaneleşti.",
+      "Maçlarda İngiliz taraftarlar 90 dakika şarkı söyler. Stadyumların çoğunda ayakta durmak yasaktır ve tribünlerde alkol içilemez; içki stadın içindeki barlarda, maçtan önce içilir.",
+    ],
+  },
+  {
+    id: "muzik", music: "gb_greensleeves", part: "Bölüm 4 · Kültür", title: "Purcell'den Beatles'a, Adele'e",
+    lead: "Bu kadar küçük bir ülke, dünya pop müziğinin yarısını yazmış gibidir.",
+    camera: { center: [-.1779, 51.532], zoom: 13 },
+    image: "royal_albert_hall",
+    cards: [
+      { t: "Klasik", d: "Purcell, Handel (Londra'ya yerleşmiş bir Alman), Elgar, Holst ve Britten. Her yaz Royal Albert Hall'daki Proms'un son gecesinde salon bayraklarla dolar.", img: "royal_albert_hall" },
+      { t: "Beatles ve 60'lar", d: "Beatles, Rolling Stones, The Who ve Kinks; “İngiliz istilası” Amerika'yı fethetti.", img: "beatles" },
+      { t: "70'ler ve 80'ler", d: "Queen, Led Zeppelin, Pink Floyd, David Bowie, Black Sabbath, Sex Pistols, The Police, Duran Duran, The Smiths.", img: null },
+      { t: "Britpop ve bugün", d: "90'larda Oasis ile Blur'ün rekabeti; sonra Spice Girls, Coldplay, Amy Winehouse, Adele, Ed Sheeran, Dua Lipa ve Londra'nın grime rap'i.", img: null },
+      { t: "Glastonbury", d: "1970'ten beri Somerset'te bir çiftlikte yapılan dev festival. Yağmurda çamura batmış 200 bin kişi ve lastik çizmeler.", img: "glastonbury" },
+    ],
+    body: [
+      "Bu sayfada çalan “Greensleeves” 16. yüzyıldan kalma bir halk ezgisi; halk arasında VIII. Henry'nin yazdığı söylenir, ama bunun kanıtı yok. Shakespeare de oyunlarında ondan söz eder.",
+      "Brass bandlar, halk şarkıları ve kilise koroları kasabaların müziğiydi. Londra'daki Abbey Road Stüdyoları ise Beatles'tan film müziklerine kadar dünyanın en ünlü kayıt stüdyolarından.",
+    ],
+  },
+  {
+    id: "edebiyat", music: "gb_farnaby", part: "Bölüm 4 · Kültür", title: "Kitapların ülkesi",
+    lead: "Chaucer'dan J. K. Rowling'e, İngiliz yazarların karakterleri dünyayı dolaştı.",
+    camera: { center: [-1.5, 52.8], zoom: 5.8 },
+    image: "dickens",
+    pins: [
+      { n: "Stratford · Shakespeare", ll: [-1.706, 52.192] }, { n: "Haworth · Brontë kardeşler", ll: [-1.955, 53.83] },
+      { n: "Bath · Jane Austen", ll: [-2.36, 51.38] }, { n: "Oxford · Tolkien, Lewis, Carroll", ll: [-1.2577, 51.752] },
+      { n: "Torquay · Agatha Christie", ll: [-3.53, 50.46] }, { n: "Göller · Wordsworth, Beatrix Potter", ll: [-3.02, 54.45] },
+      { n: "Londra · Dickens, Sherlock Holmes", ll: [-.1586, 51.5238] },
+    ],
+    cards: [
+      { t: "Dickens", d: "Oliver Twist ve Bir Noel Şarkısı'nın yazarı Viktorya dönemi Londra'sının yoksulluğunu anlattı. Bugün Noel'i nasıl kutladığımızı bile etkiledi.", img: "dickens" },
+      { t: "Brontë kardeşler", d: "Yorkshire'daki Haworth'te bir papaz evinde büyüyen üç kız kardeş: Jane Eyre, Uğultulu Tepeler ve Agnes Grey 1847'de yayımlandı.", img: "brontes" },
+      { t: "Sherlock Holmes", d: "Edinburgh doğumlu Arthur Conan Doyle'un dedektifi Londra'da 221B Baker Street'te yaşar. Adreste bugün bir müze var.", img: "sherlock" },
+      { t: "Agatha Christie", d: "Dünyanın en çok satan romancısı. Rivayete göre Doğu Ekspresinde Cinayet'i İstanbul'daki Pera Palas'ın 411 numaralı odasında yazdı.", img: "pera_palace" },
+      { t: "Narnia ve lokum", d: "C. S. Lewis'in Aslan, Cadı ve Dolap kitabında Edmund kardeşlerine bir kutu lokum (Turkish Delight) için ihanet eder. Kitap yüzünden lokum İngiliz çocuklarının hayal dünyasına girdi.", img: "turkish_delight" },
+    ],
+    body: [
+      "İngiliz edebiyatı ortak bir Avrupa mirasıdır: Chaucer'ın hacıları, Shakespeare'in oyunları, Defoe'nun Robinson Crusoe'su, Austen'ın Gurur ve Önyargı'sı, Orwell'in 1984'ü, Tolkien'in Orta Dünya'sı ve Harry Potter.",
+      "Londra'daki King's Cross istasyonunda “9¾ Peronu” var: duvara yarısı gömülü bir bagaj arabasıyla fotoğraf çekilmek için uzun bir kuyruk olur.",
+      "Bu sayfada Shakespeare'in çağdaşı Giles Farnaby'nin klavye parçası “His Humour” çalıyor.",
+    ],
+  },
+  {
+    id: "kraliyet", music: "gb_pomp4", part: "Bölüm 4 · Kültür", title: "Kral, saraylar ve törenler",
+    lead: "Kral ülkeyi yönetmez; ama Birleşik Krallık'ın en görünür simgesidir.",
+    camera: { center: [-.6044, 51.4839], zoom: 14 },
+    image: "windsor",
+    spots: [
+      { n: "Windsor Kalesi", lat: 51.4839, lng: -0.6044, heading: 0, range: 600, tilt: 60, "svPano": "f5LlDfhVN-PVhA1avgzvUg", "svLat": 51.4823092, "svLng": -0.6069442, "svHeading": 45 },
+      { n: "Buckingham Sarayı", lat: 51.5014, lng: -0.1419, heading: 0, range: 600, tilt: 60, "svPano": "OQ7oICMfuRQqmy8-01hDjg", "svLat": 51.5022052, "svLng": -0.14185, "svHeading": 182 },
+    ],
+    cards: [
+      { t: "Windsor Kalesi", d: "Fatih William'dan beri kraliyet ailesinin kalesi; dünyada hâlâ içinde yaşanan en eski ve en büyük kale.", img: "windsor" },
+      { t: "Trooping the Colour", d: "Kral'ın resmî doğum günü haziranda kutlanır: muhafız alayları geçit yapar, aile Buckingham'ın balkonundan uçak gösterisini izler.", img: "trooping" },
+      { t: "Taç Mücevherleri", d: "Londra Kulesi'nde sergilenir. İmparatorluk Tacı'nda 2.868 elmas var; 2023'teki taç giyme töreninde III. Charles taktı.", img: "crown" },
+    ],
+    body: [
+      "Kral III. Charles 2022'de annesi II. Elizabeth'in ölümüyle tahta geçti; veliaht oğlu Galler Prensi William. Kral yasaları onaylar, başbakanı atar ve her hafta onunla görüşür; ama kararları seçilmiş hükümet verir.",
+      "Kraliyet ailesi ülkede tartışma konusudur: çoğunluk monarşiyi destekler, ama özellikle gençler arasında cumhuriyet isteyenler de az değildir.",
+      "Handel'in 1727'de II. George'un taç giyme töreni için yazdığı “Zadok the Priest” o günden beri her taç giyme töreninde söylenir. Bu sayfada ise Elgar'ın Pomp and Circumstance marşlarından dördüncüsü çalıyor.",
+    ],
+  },
+  {
+    id: "takvim", music: "gb_wenceslas_band", part: "Bölüm 4 · Kültür", title: "Bir İngiltere yılı",
+    lead: "Resmî tatile “bank holiday” denir; yılda sekiz tane var. Ama en renkli günlerin çoğu tatil bile değil.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    image: "bonfire",
+    widgets: [{ type: "calendar" }],
+    body: [
+      "<b>Noel</b> yılın en büyük bayramıdır: kasım sonundan itibaren sokaklar ışıklandırılır, ofislerde Noel kazağı günü yapılır, aileler 25 Aralık'ta hindi ve Noel pudingi etrafında toplanır. Bu sayfada çalan “Good King Wenceslas” 1853'ten kalma bir İngiliz Noel ilahisi.",
+      "<b>Bonfire Night</b>'ta (5 Kasım) çocuklar Guy Fawkes'u temsil eden bez bir kuklayı ateşe atar, gökyüzü havai fişeklerle dolar. Yeni yılda ise Londra'daki havai fişek gösterisine bilet satılır.",
+    ],
+    tip: "Noel günü (25 Aralık) neredeyse hiçbir toplu taşıma çalışmaz, dükkânlar ve çoğu restoran kapalıdır. Ertesi gün Boxing Day'de ise dev indirimler başlar.",
+  },
+  {
+    id: "turk-izleri", music: "gb_turkish_patrol", part: "Bölüm 4 · Kültür", title: "İngiltere'de Türkiye'nin izleri",
+    lead: "Kahveden lokuma, dönerden futbola: İngiltere'de Türkiye'yi düşündüğünden çok daha sık göreceksin.",
+    camera: { center: [-.0985, 51.578], zoom: 13.5 },
+    image: "istanbul_restaurant",
+    cards: [
+      { t: "Green Lanes ve Dalston", d: "Kuzey Londra'nın Türkçe tabelalı caddeleri. Kıbrıs Türkleri ve Türkiye'den gelen aileler 1950'lerden beri bu mahallelerde fırın, kasap, ocakbaşı ve kuaför işletiyor.", img: "green_lanes" },
+      { t: "Döner kebap", d: "Gece yarısı pub çıkışının vazgeçilmezi. İngiltere'de her kasabada en az bir “kebab shop” bulunur.", img: "doner" },
+      { t: "Türk hamamı", d: "Viktorya döneminde “Turkish bath” modası vardı: 19. yüzyıl sonunda ülkede yüzlerce hamam açıldı. Harrogate ve Londra'da bazıları hâlâ çalışıyor.", img: "turkish_baths" },
+      { t: "Lokum", d: "Turkish Delight; özellikle Noel'de kutularla satılır. Narnia sayesinde İngiliz çocuklarının en çok merak ettiği tatlıdır.", img: "turkish_delight" },
+    ],
+    body: [
+      "Bağlar çok eski: Elizabeth ile III. Murad'ın mektupları, İzmir'den gelen kahve, İstanbul'dan gelen çiçek aşısı, Kırım'da yan yana savaşan askerler ve Çanakkale'de karşı saflarda olanlar.",
+      "Bazı tanınmış İngilizlerin Türk kökleri var: Eski başbakan Boris Johnson'ın büyük dedesi, Osmanlı gazeteci ve dahiliye nazırı Ali Kemal'di. Sanatçı Tracey Emin'in babası Kıbrıslı Türk.",
+      "Bu sayfada 1938'de kaydedilmiş, ünlü bir Yorkshire brass bandının çaldığı “The Turkish Patrol” var: 19. yüzyıl Avrupa'sında mehter sesinden esinlenen “Türk marşı” modasının ürünü.",
+    ],
+    quiz: [
+      { q: "Kişi başına en çok çay içen ülke?", o: ["İngiltere", "Türkiye", "Hindistan"], a: 1, ex: "Türkiye yılda kişi başına ~3 kg'la birinci." },
+      { q: "Galatasaray 2000 UEFA Kupası finalinde hangi İngiliz takımını yendi?", o: ["Arsenal", "Liverpool", "Chelsea"], a: 0, ex: "Kopenhag'da, penaltılarla." },
+      { q: "Narnia'da Edmund kardeşlerine ne için ihanet eder?", o: ["Bir kutu lokum", "Bir altın taç", "Sıcak çikolata"], a: 0, ex: "Turkish Delight." },
+      { q: "Her taç giyme töreninde çalınan Handel marşı?", o: ["Water Music", "Zadok the Priest", "Messiah"], a: 1, ex: "1727'den beri." },
+    ],
+    stamp: { id: "kultur", label: "Kültür", e: "☕" },
+  },
+
+  // ---------------- Final ----------------
+  {
+    id: "final-quiz", music: "km_arcadia", part: "Final", title: "Büyük final: İngiltere'yi tanıyor musun?",
+    lead: "Yolculuk boyunca öğrendiklerinden son bir quiz.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    body: ["Bütün soruları doğru yanıtlarsan pasaportuna “İngiltere Kâşifi” damgası basılır."],
+    quiz: [
+      { q: "Birleşik Krallık'ı oluşturan dört ülke hangileri?", o: ["İngiltere, İskoçya, Galler, Kuzey İrlanda", "İngiltere, İskoçya, Galler, İrlanda", "İngiltere, Galler, Cornwall, İskoçya"], a: 0, ex: "İrlanda Cumhuriyeti ayrı bir devlettir." },
+      { q: "Londra'yı kuranlar kimdi?", o: ["Romalılar", "Vikingler", "Normanlar"], a: 0, ex: "Londinium, MS 43'ten sonra." },
+      { q: "Sanayi devriminin ilk şehri sayılan yer?", o: ["Bath", "Manchester", "Oxford"], a: 1, ex: "Pamuk fabrikaları yüzünden “Cottonopolis”." },
+      { q: "Hangisi Göller Bölgesi'nde değildir?", o: ["Windermere", "Grasmere", "Whitby"], a: 2, ex: "Whitby, Yorkshire kıyısında." },
+      { q: "Pub'da “round” ne demek?", o: ["Masada dönen tabak", "Herkesin sırayla gruba içki ısmarlaması", "Son sipariş zili"], a: 1, ex: "Sıranı atlamamak önemli." },
+    ],
+    stamp: { id: "final", label: "İngiltere Kâşifi", e: "🏅" },
+  },
+  {
+    id: "pasaport", music: "grenadiers", part: "Final", title: "Pasaportun",
+    lead: "Damgalarını topladın mı? Eksik kalanlar için bölüm sonlarındaki quizlere dönebilirsin.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    widgets: [{ type: "passport" }],
+    body: [
+      "Bu sayfada 18. yüzyıldan kalma “The British Grenadiers” marşı çalıyor.",
+      "Bir sonraki rehberde görüşmek üzere: Yukarıdaki sekmelerden başka bir ülkeye geçebilirsin.",
+    ],
+  },
+  {
+    id: "kaynaklar", music: null, part: "Final", title: "Kaynaklar ve görseller",
+    lead: "Bu rehberdeki bilgiler ONS (2021 nüfus sayımı), Met Office, GOV.UK, English Heritage, National Trust, UNESCO, müzelerin ve ansiklopedik kaynakların verilerinden derlendi. Sayılar yuvarlanmıştır.",
+    camera: { center: [-1.9, 52.9], zoom: 5.4 },
+    body: [
+      "Demiryolu çizgileri <a href=\"https://github.com/openraildata/network-rail-gis\" target=\"_blank\" rel=\"noopener\">Network Rail NetworkLinks</a> açık verisinden (Open Government Licence), karayolları OSRM ve OpenStreetMap katkıcılarından, bölge sınırları ONS'tan (Open Government Licence) alındı. Sefer saatleri ve süreler yaklaşıktır.",
+    ],
+    widgets: [{ type: "credits" }],
+  },
+);

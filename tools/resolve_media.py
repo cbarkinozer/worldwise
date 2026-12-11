@@ -1,8 +1,10 @@
 """Resolve Commons files in media.txt to direct streaming URLs (480p video derivative / MP3 audio derivative)
-plus license info; writes data/media.js. Uses only the API (no file downloads). Re-runnable; keeps resolved keys.
-Usage: python tools/resolve_media.py
+plus license info; writes data/<country>/media.js from tools/media.txt (us) or tools/<country>/media.txt.
+Uses only the API (no file downloads). Re-runnable; keeps resolved keys. Usage: python tools/resolve_media.py [country]
+Non-Commons sources (freesound.org, Internet Archive) are listed with credits in tools/<country>/media_extra.json and merged as is.
 """
-import json, pathlib, subprocess, time, urllib.parse
+import json
+import sys, pathlib, subprocess, time, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = "worldwise-mediaresolve/0.1 (static educational site; low volume)"
@@ -45,12 +47,13 @@ def pick_derivative(kind, url, derivs):
 
 
 def main():
-    out_js = ROOT / "data" / "media.js"
+    code = sys.argv[1] if len(sys.argv) > 1 else "us"
+    out_js = ROOT / "data" / code / "media.js"
     meta = {}
     if out_js.exists():
         t = out_js.read_text(encoding="utf-8")
         meta = json.loads(t[t.index("{"): t.rindex("}") + 1])
-    for line in (ROOT / "tools" / "media.txt").read_text(encoding="utf-8").splitlines():
+    for line in (ROOT / "tools" / ("media.txt" if code == "us" else f"{code}/media.txt")).read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         key, kind, query, must = [x.strip() for x in line.split("|")]
@@ -75,6 +78,11 @@ def main():
         print("ok  ", key, meta[key]["license"], meta[key]["src"][-60:], flush=True)
         out_js.write_text("window.MEDIA = " + json.dumps(meta, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
         time.sleep(1.5)
+    extra = ROOT / "tools" / code / "media_extra.json"
+    if extra.exists():
+        for key, m in json.loads(extra.read_text(encoding="utf-8")).items():
+            meta.setdefault(key, m)
+        out_js.write_text("window.MEDIA = " + json.dumps(meta, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     print(len(meta), "resolved")
 
 

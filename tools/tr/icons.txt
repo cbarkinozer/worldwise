@@ -1,0 +1,20 @@
+# key|source|crop (cx,cy,size fractions)  -> img/tr/icons/<key>.jpg, credit ic_<key>; see tools/make_icons.py
+pistachio|img:pistachio|
+hazelnut|File:Corylus avellana - Hazelnut - Fındık 2.JPG|
+fig|File:Dried figs (2).jpg|
+apricot|File:Apricot fruits on tree, Niğde 2017-08-05 01-1.jpg|
+cotton|File:Cotton boll nearly ready for harvest.jpg|
+kelaynak|File:Northern bald ibis (Geronticus eremita).jpg|.5,.35,.9
+kangal|img:kangal|
+baklava|img:baklava|
+cag|img:cag_kebab|
+adana|File:Adana kebabı.jpg|
+kunefe|img:kunefe|
+cigkofte|img:cig_kofte|
+iskender|img:iskender|
+etliekmek|img:etli_ekmek|
+manti|File:Manti in a metal plate.jpg|.5,.5,.8
+dondurma|File:Dondurma (5065600007).jpg|.5,.45,1
+zeytinyagli|File:Zeytinyagli Enginar.jpg|.5,.5,.85
+balikekmek|File:Istanbul, Balik sandwich.jpg|
+kahvalti|img:turkish_breakfast|

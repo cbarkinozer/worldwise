@@ -47,13 +47,15 @@ const Sound = (() => {
     requestAnimationFrame(step);
   }
   // one track per scene: every page change fades the current track out; no looping
+  // local files get the release tag: re-encoded tracks keep their name but must not come from a week-old cache
+  const vsrc = s => s.startsWith('audio/') ? `${s}?v=${window.WW_V || ''}` : s;
   function music(key) {
     const old = cur.el;
     if (old) fade(old, 0, 1200, () => old.pause());
     cur = { key, el: null };
     const m = key && ((window.MEDIA || {})[key] || (window.AUDIO || {})[key]);
     if (!m) return;
-    const el = new Audio(m.src);
+    const el = new Audio(vsrc(m.src));
     el.loop = false; el.volume = 0; el.preload = 'auto';
     wire(el);
     el.onended = () => { if (cur.el === el) cur = { key: null, el: null }; };
@@ -77,7 +79,7 @@ const Sound = (() => {
     const m = key && (window.MEDIA || {})[key];
     if (!m) return;
     stopSample();
-    const el = sampleEl = new Audio(m.src);
+    const el = sampleEl = new Audio(vsrc(m.src));
     el.volume = 0.8; wire(el);
     el.play().catch(() => {});
     setTimeout(() => { if (sampleEl === el) fade(el, 0, 800, () => el.pause()); }, 8000);
@@ -121,6 +123,12 @@ const Sound = (() => {
 
   // ---------- effects ----------
   const fx = {
+    surf() {
+      if (!ok()) return;
+      const start = now();
+      noiseHit(start, { freq: 850, peak: .22, a: .5, d: 1.2 });
+      noiseHit(start + .34, { type: 'bandpass', freq: 1800, peak: .09, a: .3, d: .8 });
+    },
     boom(t = 0) { if (!ok()) return; const s = now() + t; noiseHit(s, { freq: 320, peak: 1, d: 1.6 }); tone(s, { f0: 70, f1: 28, peak: 0.9, d: 1.2 }); },
     shot(t = 0) { if (!ok()) return; const s = now() + t; noiseHit(s, { type: 'highpass', freq: 900, peak: 0.7, a: 0.002, d: 0.18 }); noiseHit(s, { freq: 500, peak: 0.4, d: 0.35 }); },
     volley(n = 6, spread = 0.6) { for (let i = 0; i < n; i++) fx.shot(Math.random() * spread); },
@@ -141,6 +149,7 @@ const Sound = (() => {
       g.gain.setValueAtTime(0.18, s + sec - 0.8); g.gain.exponentialRampToValueAtTime(0.0001, s + sec);
       o.connect(f).connect(g).connect(sfxOut); o.start(s); o.stop(s + sec + 0.1);
     },
+    shiphorn() { if (!ok()) return; const s = now(); [98, 147].forEach(f => tone(s, { type: 'sawtooth', f0: f, f1: f, peak: 0.06, a: 0.15, d: 1.8 })); },
     horn() { if (!ok()) return; const s = now(); [349, 440].forEach(f => tone(s, { type: 'square', f0: f, peak: 0.07, a: 0.02, d: 0.45 })); },
     plane(sec = 4) {
       if (!ok()) return; const s = now();
@@ -169,6 +178,7 @@ const Sound = (() => {
     if (mode === 'train') { fx.whistle(); fx.chug(sec); }
     else if (mode === 'car') fx.engine(sec, 75);
     else if (mode === 'bus') { fx.horn(); fx.engine(sec, 48); }
+    else if (mode === 'ferry') { fx.shiphorn(); fx.engine(sec, 32); }
     else fx.plane(sec);
   }
 

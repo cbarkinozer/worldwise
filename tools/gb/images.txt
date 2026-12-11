@@ -1,0 +1,210 @@
+london|Palace of Westminster
+tower|Tower of London
+greenwich|Royal Observatory, Greenwich
+bath|Roman Baths (Bath)
+stonehenge|Stonehenge
+bristol|Clifton Suspension Bridge
+cornwall|St Michael's Mount
+oxford|Radcliffe Camera
+cambridge|King's College Chapel, Cambridge
+stratford|Shakespeare's Birthplace
+birmingham|Library of Birmingham
+ironbridge|The Iron Bridge
+manchester|Manchester Town Hall
+liverpool|Royal Albert Dock, Liverpool
+york|York Minster
+whitby|Whitby Abbey
+lakes|Lake District
+newcastle|Tyne Bridge
+hadrian|Hadrian's Wall
+dover|White Cliffs of Dover
+brighton|Royal Pavilion
+cotswolds|Castle Combe
+peak|Peak District
+football|Wembley Stadium
+tea|Afternoon tea
+breakfast|Full breakfast
+fishchips|Fish and chips
+magna|Magna Carta
+spitfire|Supermarine Spitfire
+windrush|HMT Empire Windrush
+greenwich_park|Greenwich Park
+tower_bridge|Tower Bridge
+peterloo|Peterloo Massacre
+cavern|The Cavern Club
+haworth|Haworth
+pub|The George Inn, Southwark
+westminster_abbey|Westminster Abbey
+scafell|Scafell Pike
+heathrow|Heathrow Airport
+union_flag|Union Jack
+england_flag|Flag of England
+royal_arms|Royal Arms of England
+tudor_rose|Tudor rose
+st_george|File:Paolo Uccello 047b.jpg
+edinburgh|Edinburgh Castle
+snowdon|Snowdon
+giants_causeway|Giant's Causeway
+avebury|Avebury
+boudica|Boudica
+vindolanda|Vindolanda tablets
+sutton_hoo|Sutton Hoo helmet
+lindisfarne|Lindisfarne Priory
+alfred|Alfred the Great
+bayeux|Bayeux Tapestry
+domesday|Domesday Book
+richard_iii|Richard III of England
+henry_viii|Henry VIII
+elizabeth_i|Armada Portrait
+armada|Spanish Armada
+murad_iii|Murad III
+coffeehouse|English coffeehouses in the 17th and 18th centuries
+cromwell|Oliver Cromwell
+great_fire|Great Fire of London
+monument|Monument to the Great Fire of London
+st_pauls|St Paul's Cathedral
+rocket|Stephenson's Rocket
+cromford|Cromford Mill
+victoria|Queen Victoria
+crystal_palace|The Crystal Palace
+nightingale|Florence Nightingale
+selimiye|Selimiye Barracks
+brookes|Brookes (ship)
+wilberforce|William Wilberforce
+gallipoli|Gallipoli campaign
+somme|Battle of the Somme
+pankhurst|Emmeline Pankhurst
+poppies|Remembrance poppy
+churchill|Winston Churchill
+blitz|The Blitz
+dunkirk|Dunkirk evacuation
+bletchley|Bletchley Park
+elizabeth_ii|Elizabeth II
+charles_iii|Charles III
+london_stadium|London Stadium
+big_ben|Big Ben
+buckingham|Buckingham Palace
+kings_guard|King's Guard
+downing|10 Downing Street
+trafalgar|Trafalgar Square
+british_museum|British Museum
+rosetta|Rosetta Stone
+nhm|Natural History Museum, London
+national_gallery|National Gallery
+camden|Camden Market
+notting_hill|Notting Hill Carnival
+brick_lane|Brick Lane
+london_eye|London Eye
+globe|Shakespeare's Globe
+shard|The Shard
+cutty_sark|Cutty Sark
+meridian|Prime meridian (Greenwich)
+canterbury|Canterbury Cathedral
+becket|Thomas Becket
+chaucer|Geoffrey Chaucer
+dover_castle|Dover Castle
+battle_abbey|Battle Abbey
+palace_pier|Brighton Palace Pier
+hms_victory|HMS Victory
+mary_rose|Mary Rose
+nelson|Horatio Nelson, 1st Viscount Nelson
+st_ives|St Ives, Cornwall
+lands_end|Land's End
+minack|Minack Theatre
+pasty|Pasty
+botallack|Botallack Mine
+ss_great_britain|SS Great Britain
+brunel|Isambard Kingdom Brunel
+balloon_fiesta|Bristol International Balloon Fiesta
+royal_crescent|Royal Crescent
+bath_abbey|Bath Abbey
+pulteney|Pulteney Bridge
+austen|Jane Austen
+bibury|Bibury
+bourton|Bourton-on-the-Water
+bodleian|Bodleian Library
+christ_church|Christ Church, Oxford
+hertford_bridge|Hertford Bridge
+anne_hathaway|Anne Hathaway's Cottage
+shakespeare|William Shakespeare
+rsc|Royal Shakespeare Theatre
+bullring|Bullring, Birmingham
+bham_canals|Birmingham Canal Navigations
+cadbury|Cadbury World
+balti|Balti (food)
+liver_building|Royal Liver Building
+beatles|The Beatles
+anfield|Anfield
+liverpool_cathedral|Liverpool Cathedral
+old_trafford|Old Trafford
+etihad|City of Manchester Stadium
+sim|Science and Industry Museum
+mam_tor|Mam Tor
+chatsworth|Chatsworth House
+bakewell|Bakewell pudding
+shambles|The Shambles
+york_walls|York city walls
+mallard|LNER Class A4 4468 Mallard
+flying_scotsman|LNER Class A3 4472 Flying Scotsman
+dracula|Dracula
+captain_cook|James Cook
+nymr|North Yorkshire Moors Railway
+durham_cathedral|Durham Cathedral
+miners_gala|Durham Miners' Gala
+angel_north|Angel of the North
+gateshead_bridge|Gateshead Millennium Bridge
+st_james_park|St James' Park
+sycamore_gap|Sycamore Gap tree
+housesteads|Housesteads Roman Fort
+grasmere|Grasmere
+wordsworth|William Wordsworth
+hill_top|Hill Top, Cumbria
+herdwick|Herdwick
+windermere|Windermere
+tube|London Underground
+black_cab|Hackney carriage
+routemaster|AEC Routemaster
+abbey_road|Abbey Road
+plug|BS 1363
+pound|Pound sterling
+charity_shop|Charity shop
+sunday_roast|Sunday roast
+pie_mash|Pie and mash
+tikka|Chicken tikka masala
+yorkshire_pudding|Yorkshire pudding
+scone|Scone
+marmite|Marmite
+sticky_toffee|Sticky toffee pudding
+crumpet|Crumpet
+lords|Lord's
+wimbledon|The Championships, Wimbledon
+twickenham|Twickenham Stadium
+ascot|Royal Ascot
+ataturk_stadium|Atatürk Olympic Stadium
+royal_albert_hall|Royal Albert Hall
+glastonbury|Glastonbury Festival
+dickens|Charles Dickens
+brontes|Brontë sisters
+sherlock|Sherlock Holmes Museum
+kings_cross|King's Cross railway station
+pera_palace|Pera Palace Hotel
+windsor|Windsor Castle
+trooping|Trooping the Colour
+crown|Imperial State Crown
+bonfire|Guy Fawkes Night
+gunpowder|Gunpowder Plot
+cracker|Christmas cracker
+doner|Doner kebab
+turkish_delight|Turkish delight
+seagull|European herring gull
+red_squirrel|Red squirrel
+fox|Red fox
+robin|European robin
+raven|Common raven
+swan|Mute swan
+puffin|Atlantic puffin
+hedgehog|European hedgehog
+green_lanes|File:Salisbury Promenade, Green Lanes, N4.jpg
+green_lanes_n4|File:Flickr - Duncan~ - Green Lanes N4 (1).jpg
+istanbul_restaurant|File:Customers enjoy a meal in the very busy Istanbul restaurant at number 12 Frith Street, Soho, London, 1943. D13592.jpg
+turkish_baths|File:Harrogate Turkish Baths (41164526014).jpg

@@ -1,24 +1,27 @@
 """For every Işınlan spot, find candidate street-level points: the closest point on each nearby OSM road/path,
 nearest first. tools/sv/check (Playwright) then tries them until Google's own Street View imagery (not a user
-photo sphere) is found. Writes tools/sv/candidates.json. Re-runnable (keeps finished spots).
-Usage: python tools/sv/road_candidates.py
+photo sphere) is found. Writes candidates.json next to spots.json (tools/sv/ for us, tools/<country>/sv/ otherwise).
+Re-runnable (keeps finished spots). Usage: python tools/sv/road_candidates.py [country]
 """
-import json, math, pathlib, subprocess, threading, time
+import json, math, pathlib, random, subprocess, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 
-HERE = pathlib.Path(__file__).resolve().parent
+CODE = sys.argv[1] if len(sys.argv) > 1 else "us"
+HERE = pathlib.Path(__file__).resolve().parent if CODE == "us" else pathlib.Path(__file__).resolve().parents[1] / CODE / "sv"
 UA = "worldwise-streetview-fix/0.1 (static educational site; low volume)"
 CAR = "motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|motorway_link|primary_link|secondary_link|tertiary_link"
 FOOT = "pedestrian|footway|path|steps|track|cycleway"
 
 
-ENDPOINTS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter"]
+ENDPOINTS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
+             "https://overpass.kumi.systems/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 
 
 def overpass(lat, lng, radius, kinds):
     q = f'[out:json][timeout:40];way(around:{radius},{lat},{lng})[highway~"^({kinds})$"];out geom;'
+    first = random.randrange(len(ENDPOINTS))  # spread parallel workers over the mirrors
     for attempt in range(6):
-        url = ENDPOINTS[attempt % len(ENDPOINTS)]
+        url = ENDPOINTS[(first + attempt) % len(ENDPOINTS)]
         out = subprocess.run(["curl", "-s", "-m", "60", "-A", UA, "--data-urlencode", f"data={q}", url],
                              capture_output=True, text=True).stdout
         try:
@@ -74,7 +77,7 @@ def main():
             out_path.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
             print(key, s["n"], len(uniq), uniq[0]["d"] if uniq else "-", flush=True)
 
-    with ThreadPoolExecutor(2) as pool:  # the public mirror tolerates a couple of parallel queries
+    with ThreadPoolExecutor(4) as pool:  # one query at a time per mirror, roughly
         list(pool.map(one, todo))
 
 

@@ -1,0 +1,13 @@
+# key|source|crop (cx,cy,size fractions)  -> img/gb/icons/<key>.jpg, credit ic_<key>; see tools/make_icons.py
+raven|img:raven|
+seagull|img:seagull|
+puffin|img:puffin|
+robin|img:robin|
+herdwick|img:herdwick|
+pasty|img:pasty|
+balti|img:balti|
+fishchips|img:fishchips|
+tikka|img:tikka|
+yorkshire|img:yorkshire_pudding|
+bakewell|img:bakewell|
+scone|img:scone|

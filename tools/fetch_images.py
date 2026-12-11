@@ -1,10 +1,13 @@
 """Download the lead image of each Wikipedia article in images.txt, keep only freely licensed ones.
 
-Writes img/<key>.<ext> and data/images.js (credits used by the site). Re-runnable: skips files already present.
+Writes img/<key>.<ext> and data/us/images.js (credits used by the site). Re-runnable: skips files already present.
+Other countries: tools/<code>/images.txt -> img/<code>/ and data/<code>/images.js. A line may name a Commons file
+directly ("key|File:Name.jpg") instead of an article, to pick a specific photo.
 Batched API calls (50 titles each) to stay under Wikimedia rate limits.
-Usage: python -I tools/fetch_images.py
+Usage: python -I tools/fetch_images.py [country]   (default us)
 """
 import json
+import sys
 import pathlib
 import subprocess
 import time
@@ -60,13 +63,17 @@ def chunks(xs, n=50):
 
 
 def main():
+    code = sys.argv[1] if len(sys.argv) > 1 else "us"
+    tools_dir = ROOT / "tools" if code == "us" else ROOT / "tools" / code
+    img_rel = "img" if code == "us" else f"img/{code}"
+    (ROOT / img_rel).mkdir(parents=True, exist_ok=True)
     entries = []
-    for line in (ROOT / "tools" / "images.txt").read_text(encoding="utf-8").splitlines():
+    for line in (tools_dir / "images.txt").read_text(encoding="utf-8").splitlines():
         if line.strip() and not line.startswith("#"):
             key, article = line.split("|", 1)
             entries.append((key.strip(), article.strip().replace("_", " ")))
 
-    out_js = ROOT / "data" / "images.js"
+    out_js = ROOT / "data" / code / "images.js"
     meta = {}
     if out_js.exists():
         txt = out_js.read_text(encoding="utf-8")
@@ -75,7 +82,10 @@ def main():
 
     # 1) article -> lead image file name
     lead = {}
-    for batch in chunks([a for _, a in todo]):
+    for _, a in todo:  # direct Commons file picks skip the article lookup
+        if a.startswith("File:"):
+            lead[a] = a[5:]
+    for batch in chunks([a for _, a in todo if not a.startswith("File:")]):
         q = api({"titles": "|".join(batch), "prop": "pageimages", "piprop": "name", "redirects": 1})["query"]
         alias = {}
         for kind in ("normalized", "redirects"):
@@ -117,15 +127,15 @@ def main():
         url = ii.get("thumburl") or ii["url"]
         ext = url.split("?")[0].rsplit(".", 1)[-1].lower()  # thumb urls carry utm_* query params
         ext = "jpg" if ext == "jpeg" else ext
-        existing = sorted((ROOT / "img").glob(f"{key}.*"))
-        dest = existing[0] if existing else ROOT / "img" / f"{key}.{ext}"
+        existing = sorted((ROOT / img_rel).glob(f"{key}.*"))
+        dest = existing[0] if existing else ROOT / img_rel / f"{key}.{ext}"
         if not existing:
             try:
                 dest.write_bytes(curl(url, tries=2))
             except RuntimeError:
                 # thumbnail rendering is rate-limited; fall back to the original file, downscaled locally
                 try:
-                    dest = ROOT / "img" / f"{key}.jpg"
+                    dest = ROOT / img_rel / f"{key}.jpg"
                     shrink(curl(ii["url"], tries=3), dest)
                 except Exception as e:
                     failed.append((key, article, f"original fallback failed: {e}"))
@@ -133,7 +143,7 @@ def main():
             time.sleep(2)
         ext = dest.suffix[1:]
         meta[key] = {
-            "src": f"img/{key}.{ext}", "file": f,
+            "src": f"{img_rel}/{key}.{ext}", "file": f,
             "artist": strip_html(em.get("Artist", {}).get("value", ""))[:160] or "Bilinmiyor",
             "license": lic, "licenseUrl": em.get("LicenseUrl", {}).get("value", ""),
             "page": ii.get("descriptionurl", ""), "article": article,

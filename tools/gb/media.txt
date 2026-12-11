@@ -1,0 +1,37 @@
+# key|kind|Commons search query|substring the file title must contain  (same format as tools/media.txt)
+gb_gstk|music|God Save The King Band of the Grenadier Guards 1930s instrumental|1930s instrumental
+gb_holst_suite|music|Gustav Holst Second Suite in F March Allegro|Second Suite in F - I. March. Allegro
+gb_nimrod|music|Elgar Enigma variations Nimrod|Theme IX. Nimrod
+gb_seikilos|music|Epitaph of Seikilos|Seikilos.ogg
+gb_dunstable|music|O rosa bella John Dunstable|O rosa bella - John Dunstable
+gb_aston|music|Hugh Aston Hornpipe|Hugh Aston Hornpipe
+gb_peascods|music|Gathering Peascods Playford English Dancing Master|Gathering Peascods
+gb_beggar|music|The Begger Boy Playford English Dancing Master|Begger Boy
+gb_crown_india|music|Crown of India Suite March of the Mogul Emperors Marine Band|March of the Mogul
+gb_rule|music|Rule Britannia United States Army Strings|Army Strings
+gb_gibbons|music|Orlando Gibbons Fantasia à3 No.1 1620|Fantasia à3 No.1
+gb_estampie|music|Estampie Retrove Robertsbridge|Robertsbridge
+gb_haydn|music|London Philharmonic Orchestra Symphony No. 104 London Haydn|(Haydn) - 4
+gb_taverner|music|John Taverner In Nomine Missa Gloria Tibi Trinitas|In Nomine à5
+gb_salut|music|Elgar Salut d'amour Emanuel Salvador|Salut d'amour
+gb_s_raven|sound|Common Raven Corvus corax W1CDR0001449|W1CDR0001449
+gb_s_robin|sound|Erithacus rubecula European Robin XC509375|XC509375
+gb_s_owl|sound|Strix aluco Tawny Owl XC534183|XC534183
+gb_s_swan|sound|Cygnus olor Mute Swan XC434964|XC434964
+gb_s_puffin|sound|Atlantic Puffin Fratercula arctica W1CDR0001416|W1CDR0001416
+gb_s_fox|sound|FuchsSchreit|FuchsSchreit
+gb_s_bigben1890|sound|Big Ben recorded in 1890|Big Ben recorded in 1890
+gb_s_bells|sound|StLawrenceBells|StLawrenceBells
+gb_pomp1|music|ELGAR Pomp and Circumstance in D Opus 39 No. 1 United States Marine Band|United States Marine Band
+gb_pomp2|music|Pomp and Circumstance Op. 39 No. 2 United States Army Band|No. 2 - United States Army Band
+gb_pomp4|music|Pomp and Circumstance Op. 39 No. 4 United States Army Band|No. 4 - United States Army Band
+gb_song_without_words|music|Second Suite in F for Military Band Song Without Words I'll Love My Love Concert Band|Song Without Words, I'll Love My Love - Con
+gb_chaconne|music|First Suite in E-flat for Military Band Chaconne Concert Band|I. Chaconne
+gb_intermezzo|music|First Suite in E-flat for Military Band Intermezzo Concert Band|II. Intermezzo
+gb_dargason|music|Second Suite in F for Military Band Fantasia on the Dargason Concert Band|Dargason - Concert Band
+gb_purcell_hornpipe|music|Purcell TheFairyQueen ActIII Hornpipe Z629 Esmuc|ActIII Hornpipe
+gb_byrd_alman|music|Alman Byrd Fitzw Metzner2008|Alman Byrd
+gb_byrd_nevell|music|William Byrd Prelude Voluntarie for my Ladye Nevell|Ladye Nevell
+gb_farnaby|music|Farnaby His Humour|His Humour
+gb_saltarello|music|Mendelssohn Symphony No. 4 Italian Saltarello Presto Musopen|IV. Saltarello
+gb_wenceslas_band|music|Good King Wenceslas Concert Band United States Air Force Band|Good King Wenceslas - Concert Band

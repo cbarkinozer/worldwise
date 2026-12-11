@@ -113,6 +113,10 @@ a { color: var(--accent-2); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
 .chip { border: 1px solid var(--line); background: var(--paper); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; }
 .chip.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+/* a spot and its teleport button form one joined pill so it is clear which place you jump to */
+.spot-pair { display: inline-flex; white-space: nowrap; }
+.spot-pair .chip:has(+ .tele) { border-radius: 999px 0 0 999px; border-right: 0; }
+.spot-pair .tele { border-radius: 0 999px 999px 0; background: var(--ink); color: #fff; border-color: var(--ink); }
 .muted { color: var(--ink-3); font-size: 12px; }
 
 .donut-wrap { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; }
@@ -369,3 +373,33 @@ table.season td.now { outline: 2px solid var(--accent); outline-offset: -1px; }
   #bird-bar { top: calc(var(--top-h) + 6px); padding: 4px 6px 4px 12px; }
 }
 @media (max-width: 820px) { .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; } }
+
+/* ---------- countries: tabs in the top bar, globe menu, loading state ---------- */
+.flag-svg { width: 22px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); flex: none; display: block; }
+#country-tabs { display: flex; gap: 4px; align-items: center; flex: none; }
+.ctab { display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 4px 7px; color: var(--ink); font-size: 13px; font-weight: 600; }
+.ctab span { display: none; }
+.ctab.on { border-color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
+.ctab.on span { display: inline; }
+.ctab.more { padding: 3px 7px; font-size: 15px; }
+#country-menu { position: fixed; top: calc(var(--top-h) + 4px); left: 12px; z-index: 30; width: 250px; max-height: 70vh; overflow-y: auto;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.18); padding: 6px; }
+#country-menu .cm-head { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; padding: 6px 8px; }
+#country-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; text-align: left; padding: 8px; border-radius: 8px; color: var(--ink); }
+#country-menu button:hover { background: var(--paper-2); }
+#country-menu button.on { font-weight: 700; }
+#country-menu button.soon { color: var(--ink-3); }
+#country-menu button.soon .flag-svg { opacity: .55; }
+#country-menu small { margin-left: auto; font-size: 11px; color: var(--ink-3); }
+#toast .flag-svg { display: inline-block; vertical-align: -2px; margin-right: 2px; }
+body.loading #page { opacity: .35; transition: opacity .2s; }
+body.loading #progress-bar { animation: pulse 1s infinite alternate; }
+@keyframes pulse { from { opacity: .3; } to { opacity: 1; } }
+@media (max-width: 820px) {
+  .ctab.on span { display: none; }
+  #part-label { min-width: 0; }
+}
+.plate { display: inline-flex; align-items: stretch; border: 2px solid #111; border-radius: 6px; background: #fff; margin: 4px 0 12px; overflow: hidden; font-family: "DIN Alternate", "Arial Narrow", Arial, sans-serif; }
+.plate .pl-eu { background: #1f3f9a; color: #fff; font-size: 11px; font-weight: 700; padding: 14px 6px 4px; display: flex; align-items: flex-end; }
+.plate b { font-size: 30px; letter-spacing: .06em; padding: 4px 14px; color: #111; }
+.crit-img { display: block; width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2.5px solid #fff; background: #eee; }

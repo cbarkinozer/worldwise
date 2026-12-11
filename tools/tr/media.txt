@@ -1,0 +1,23 @@
+# key|kind|Commons search query|substring the file title must contain  (same format as tools/media.txt)
+m_istiklal|music|İstiklâl Marşı 2013|İstiklâl Marşı-2013 (version 1)
+m_istiklal_old|music|Ali Rifat Istiklal Marche|Ali Rifat Istiklal Marche
+m_ceddin|music|Ceddin Deden|Ceddin Deden.ogg
+m_saz_semai|music|Husseyni Saz Semayissi|Husseyni Saz
+m_sivastopol|music|Sivastopol Marşı Turkish Military Music|Sivastopol Marşı
+m_sivastopol2|music|Sivastopol Önünde Yatar Gemiler|Sivastopol Önünde
+m_hamidiye|music|Marche Sultan Abdul-Hamid Nédjib|Abdul-Hamid
+m_vatan|music|Vatan March|Vatan March.ogg
+m_izmir_marsi|music|İzmir'in Dağlarında Takabeg|İzmir'in Dağlarında
+m_taksim_hicaz|music|Taxim Hicaz 1928|Taxim Hicaz
+m_duduk|music|Sound of Armenian Duduk|Sound of Armenian Duduk
+s_cat|sound|Meow of a pleading cat|pleading cat
+s_dog|sound|Barking of a dog|Barking of a dog.ogg
+s_gull|sound|European Herring Gull Larus argentatus XC707075|XC707075
+s_rooster|sound|Medium rooster crowing|Medium rooster crowing
+s_eagle|sound|Golden Eagle Aquila chrysaetos W1CDR0001387|Golden Eagle
+s_cow|sound|cow moo|Single Cow Moo
+s_grizzly|sound|Yellowstone sound library grizzly|Grizzly Bears Roar
+m_katibim|music|Kâtibim|Kâtibim.mp3
+m_ankara_tasi|music|Ankara'nın Taşına Bak Takabeg|Ankara'nın Taşına Bak
+m_hale_zurna|music|Hale Makame 1930 zurna|Hale Makame
+m_davul_zurna_live|music|Dawoola and Zurna Live|Dawoola and Zurna Live

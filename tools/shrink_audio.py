@@ -1,5 +1,5 @@
 """Keep audio/ small: re-encode every local MP3 to 64 kbps mono, max 95 s (pages fade music out at 90 s),
-delete tracks no page uses, and drop their credits from data/audio.js and data/media.js.
+delete tracks no page of any country uses, and drop unused credits from each data/<country>/audio.js and media.js.
 Usage: python tools/shrink_audio.py
 """
 import json, pathlib, re, subprocess
@@ -9,18 +9,22 @@ FFMPEG = r"C:\ffmpeg\ffmpeg-2024-09-12-git-504c1ffcd8-full_build\bin\ffmpeg.exe"
 FFPROBE = FFMPEG.replace("ffmpeg.exe", "ffprobe.exe")
 
 
-def load(name):
-    t = (ROOT / "data" / name).read_text(encoding="utf-8")
+def load(path):
+    if not path.exists():
+        return "window.X = ", {}
+    t = path.read_text(encoding="utf-8")
     return t[:t.index("{")], json.loads(t[t.index("{"): t.rindex("}") + 1])
 
 
-def save(name, prefix, obj):
-    (ROOT / "data" / name).write_text(prefix + json.dumps(obj, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+def save(path, prefix, obj):
+    if not obj and not path.exists():
+        return
+    path.write_text(prefix + json.dumps(obj, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
 
 
-def used_keys():
+def used_keys(d):
     keys = set()
-    for f in (ROOT / "data").glob("pages-*.js"):
+    for f in d.glob("pages-*.js"):
         t = f.read_text(encoding="utf-8")
         keys |= set(re.findall(r'music: "([^"]+)"', t))
         keys |= set(re.findall(r'"s": "([^"]+)"', t))
@@ -36,14 +40,19 @@ def probe(path):
 
 
 def main():
-    used = used_keys()
-    pa, audio = load("audio.js")
-    pm, media = load("media.js")
-    for k in [k for k in audio if k not in used]:
-        del audio[k]
-    for k in [k for k, m in media.items() if m["kind"] != "video" and k not in used]:
-        del media[k]
-    keep = {m["src"] for m in list(audio.values()) + list(media.values()) if m["src"].startswith("audio/")}
+    countries = [d for d in sorted((ROOT / "data").iterdir()) if d.is_dir() and list(d.glob("pages-*.js"))]
+    assert countries, "no data/<country>/pages-*.js found; refusing to delete audio"
+    keep, saves = set(), []
+    for d in countries:
+        used = used_keys(d)
+        pa, audio = load(d / "audio.js")
+        pm, media = load(d / "media.js")
+        for k in [k for k in audio if k not in used]:
+            del audio[k]
+        for k in [k for k, m in media.items() if m["kind"] != "video" and k not in used]:
+            del media[k]
+        keep |= {m["src"] for m in list(audio.values()) + list(media.values()) if m["src"].startswith("audio/")}
+        saves += [(d / "audio.js", pa, audio), (d / "media.js", pm, media)]
     before = sum(f.stat().st_size for f in (ROOT / "audio").glob("*.mp3"))
     for f in sorted((ROOT / "audio").glob("*.mp3")):
         rel = f"audio/{f.name}"
@@ -56,8 +65,8 @@ def main():
         subprocess.run([FFMPEG, "-y", "-v", "error", "-i", str(f), "-t", "95", "-ac", "1", "-b:a", "64k", str(tmp)], check=True)
         tmp.replace(f)
         print("smaller", f.name, f"{f.stat().st_size // 1024} KB")
-    save("audio.js", pa, audio)
-    save("media.js", pm, media)
+    for args in saves:
+        save(*args)
     after = sum(f.stat().st_size for f in (ROOT / "audio").glob("*.mp3"))
     print(f"audio/: {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB")
 

@@ -1,61 +1,17 @@
 // Interactive widgets mounted inside pages: charts, clocks, calculators, quizzes, flip cards, calendar, passport.
 const Widgets = (() => {
+  const D = () => window.WDATA || {};  // per-country widget data (data/<country>/widgets.js)
   const S = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)', 'var(--s6)', 'var(--s7)', 'var(--s8)'];
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const MONTHS = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
+  const MONTHS = () => T('months').split(',');
   const c2f = c => Math.round(c * 9 / 5 + 32);
 
-  // ---------- data ----------
-  const PIES = {
-    ethnic: {
-      title: 'Etnik köken (2020 Nüfus Sayımı)', source: 'Kaynak: ABD Nüfus Sayımı Bürosu, 2020',
-      rows: [['Beyaz (Hispanik olmayan)', 57.8], ['Hispanik / Latin', 18.7], ['Siyah / Afrikalı Amerikalı', 12.1], ['Asyalı', 5.9], ['Çok ırklı', 4.1], ['Diğer (Yerli Amerikalı, Pasifik Adalı vb.)', 1.4]],
-    },
-    religion: {
-      title: 'Din (2023-24)', source: 'Kaynak: Pew Research Center, Religious Landscape Study 2023-24 (yuvarlanmış)',
-      rows: [['Protestan', 40], ['Katolik', 19], ['Diğer Hristiyan (Mormon, Ortodoks…)', 3], ['Dini bağı yok (ateist, agnostik, “hiçbiri”)', 29], ['Diğer dinler (Yahudi 2, Müslüman 1, Budist 1, Hindu 1…)', 7], ['Yanıt yok', 2]],
-    },
-  };
 
-  // approximate monthly average high / low, °C (1991-2020 normals, rounded)
-  const CLIMATE = {
-    'İstanbul': { hi: [9, 9, 12, 16, 21, 26, 28, 29, 25, 20, 15, 11], lo: [3, 3, 5, 8, 13, 18, 21, 21, 18, 14, 9, 5] },
-    'New York': { hi: [4, 6, 10, 17, 22, 27, 29, 29, 25, 18, 12, 7], lo: [-3, -2, 1, 7, 12, 18, 21, 20, 16, 10, 5, 0] },
-    'Boston': { hi: [2, 4, 7, 14, 19, 25, 28, 27, 23, 16, 11, 5], lo: [-6, -5, -2, 4, 9, 15, 18, 18, 14, 8, 3, -3] },
-    'Miami': { hi: [24, 25, 26, 28, 30, 31, 32, 32, 31, 29, 27, 25], lo: [16, 17, 19, 21, 23, 25, 25, 26, 25, 23, 20, 18] },
-    'New Orleans': { hi: [17, 19, 22, 26, 29, 32, 33, 33, 31, 27, 22, 18], lo: [7, 9, 12, 16, 20, 23, 24, 24, 22, 17, 12, 9] },
-    'Houston': { hi: [17, 19, 23, 27, 31, 33, 35, 35, 32, 28, 22, 18], lo: [7, 9, 12, 16, 20, 23, 24, 24, 21, 16, 11, 8] },
-    'Chicago': { hi: [0, 2, 9, 15, 21, 27, 29, 28, 24, 17, 9, 2], lo: [-8, -6, -2, 4, 10, 16, 19, 18, 14, 7, 1, -5] },
-    'Denver': { hi: [7, 8, 12, 16, 21, 28, 31, 30, 26, 18, 11, 6], lo: [-7, -6, -3, 1, 6, 11, 15, 14, 9, 2, -3, -7] },
-    'Las Vegas': { hi: [14, 17, 21, 26, 32, 38, 40, 39, 35, 27, 19, 13], lo: [4, 6, 9, 13, 19, 24, 28, 27, 22, 15, 8, 3] },
-    'Los Angeles': { hi: [20, 20, 21, 22, 23, 25, 28, 29, 28, 26, 23, 20], lo: [9, 10, 11, 12, 14, 16, 18, 18, 17, 15, 11, 9] },
-    'San Francisco': { hi: [14, 16, 17, 18, 19, 21, 21, 22, 23, 21, 17, 14], lo: [7, 8, 9, 9, 11, 12, 13, 14, 13, 12, 9, 7] },
-    'Seattle': { hi: [8, 9, 12, 15, 18, 21, 25, 25, 21, 15, 10, 7], lo: [3, 2, 4, 6, 9, 11, 13, 14, 11, 8, 4, 2] },
-  };
 
-  const HOLIDAYS = [
-    { fed: 1, m: 'Ocak', d: '1 Ocak', n: 'Yılbaşı', img: 'times_square', t: '31 Aralık gecesi Times Square\'de dev bir top geri sayımla iner. Ertesi gün resmî tatildir; çoğu kişi evde futbol (Amerikan futbolu) maçları izler. Yeni yıl kararları (“New Year\'s resolutions”) çok popülerdir.' },
-    { fed: 1, m: 'Ocak', d: 'Ocak, 3. Pazartesi', n: 'Martin Luther King Jr. Günü', img: 'mlk', t: 'Sivil haklar lideri Dr. King anılır. Pek çok kişi bu günü gönüllü hizmetle geçirir (“a day on, not a day off”).' },
-    { m: 'Şubat', d: 'Şubat başı, bir Pazar', n: 'Super Bowl Pazarı', img: 'super_bowl', t: 'Resmî tatil değil ama yılın en çok izlenen yayını. Arkadaşlar toplanır, tavuk kanadı ve cips yenir; reklamlar maç kadar konuşulur.' },
-    { m: 'Şubat', d: '14 Şubat', n: 'Sevgililer Günü', img: null, t: 'Sadece çiftler değil, ilkokul çocukları da sınıftaki herkese küçük kartlar ve şeker dağıtır.' },
-    { fed: 1, m: 'Şubat', d: 'Şubat, 3. Pazartesi', n: 'Başkanlar Günü', img: 'washington', t: 'George Washington ve Abraham Lincoln anılır. Mağazalarda büyük indirimler olur — özellikle araba ve beyaz eşya.' },
-    { m: 'Mart', d: '17 Mart', n: 'St. Patrick\'s Day', img: 'st_patricks', t: 'İrlanda kökenli bir bayram ama herkes kutlar: yeşil giyilir (giymeyene şakayla çimdik atılır!). Chicago nehri yeşile boyanır, barlar dolup taşar.' },
-    { m: 'Nisan', d: 'Mart / Nisan', n: 'Paskalya', img: 'easter_egg', t: 'Çocuklar boyalı yumurta avına çıkar, “Easter Bunny” (Paskalya tavşanı) çikolata getirir. Beyaz Saray bahçesinde yumurta yuvarlama yarışı yapılır.' },
-    { fed: 1, m: 'Mayıs', d: 'Mayıs, son Pazartesi', n: 'Anma Günü (Memorial Day)', img: 'memorial_day', t: 'Hayatını kaybetmiş askerler anılır. Aynı zamanda yazın gayri resmî başlangıcıdır: ilk barbekü, ilk plaj günü.' },
-    { fed: 1, m: 'Haziran', d: '19 Haziran', n: 'Juneteenth', img: null, t: '1865\'te Teksas\'taki son kölelere özgürlüklerinin duyurulmasını anar. 2021\'de federal tatil oldu.' },
-    { fed: 1, m: 'Temmuz', d: '4 Temmuz', n: 'Bağımsızlık Günü', img: 'july4', t: 'Yılın en “Amerikan” günü: bayraklar, geçit törenleri, barbekü ve gece havai fişekler. New York\'ta hot dog yeme yarışması bile yapılır.' },
-    { m: 'Eylül', fed: 1, d: 'Eylül, 1. Pazartesi', n: 'İşçi Bayramı (Labor Day)', img: null, t: 'ABD\'de işçi bayramı 1 Mayıs değil, Eylül\'dedir. Yazın gayri resmî sonu sayılır; okullar genelde bu sıralarda açılır.' },
-    { m: 'Ekim', d: '31 Ekim', n: 'Cadılar Bayramı (Halloween)', img: 'jack_o_lantern', t: 'Çocuklar kostüm giyip kapı kapı “Trick or treat!” der, şeker toplar. Evler örümcek ağları ve oyulmuş balkabaklarıyla süslenir. Kapına gelen çocuklar için şeker hazır tut!' },
-    { fed: 1, m: 'Ekim', d: 'Ekim, 2. Pazartesi', n: 'Kolomb Günü / Yerli Halklar Günü', img: null, t: 'Federal tatil, ama giderek tartışmalı: Birçok eyalet ve şehir bu günü “Indigenous Peoples\' Day” (Yerli Halklar Günü) olarak kutluyor. Bankalar ve postaneler kapalı, okulların çoğu açık.' },
-    { fed: 1, m: 'Kasım', d: '11 Kasım', n: 'Gaziler Günü', img: null, t: 'Hayattaki ve ölmüş tüm gaziler onurlandırılır. Birçok restoran gazilere ücretsiz yemek verir.' },
-    { fed: 1, m: 'Kasım', d: 'Kasım, 4. Perşembe', n: 'Şükran Günü', img: 'thanksgiving_dinner', t: 'Yılın en büyük aile buluşması: hindi, patates püresi, kızılcık sosu, balkabağı turtası. Sofrada herkes neye şükrettiğini söyler. Ayrıntısı birazdan!' },
-    { m: 'Kasım', d: 'Şükran Günü\'nden sonraki Cuma', n: 'Black Friday', img: 'black_friday', t: 'Noel alışverişi sezonunu açan dev indirim günü. Bazı mağazalar sabaha karşı açılır, kapıda kuyruk olur. Pazartesisi de online indirimler: “Cyber Monday”.' },
-    { fed: 1, m: 'Aralık', d: '25 Aralık', n: 'Noel (Christmas)', img: 'rockefeller_tree', t: 'Evler ışıklarla süslenir, ağacın altına hediyeler konur, Noel Baba bacadan iner (!). Herkes Hristiyan olmadığı için “Happy Holidays” demek de yaygındır.' },
-  ];
 
   // ---------- donut ----------
   function donut(el, { data }) {
-    const d = PIES[data], total = d.rows.reduce((s, r) => s + r[1], 0);
+    const d = D().pies[data], total = d.rows.reduce((s, r) => s + r[1], 0);
     let a0 = -Math.PI / 2, paths = '';
     d.rows.forEach(([name, v], i) => {
       const a1 = a0 + v / total * Math.PI * 2, large = a1 - a0 > Math.PI ? 1 : 0;
@@ -85,9 +41,10 @@ const Widgets = (() => {
 
   // ---------- climate ----------
   function climate(el) {
-    let city = 'New York', unit = 'C';
+    const CLIMATE = D().climate, REF = D().climateRef || 'İstanbul';
+    let city = D().climateDefault || Object.keys(CLIMATE).find(k => k !== REF), unit = 'C';
     const render = () => {
-      const c = CLIMATE[city], ist = CLIMATE['İstanbul'], f = v => unit === 'C' ? v : c2f(v);
+      const c = CLIMATE[city], ist = CLIMATE[REF], f = v => unit === 'C' ? v : c2f(v);
       const lo = unit === 'C' ? -10 : 10, hi = unit === 'C' ? 42 : 110;
       const W = 320, H = 170, L = 28, B = 20, y = v => H - B - (f(v) - lo) / (hi - lo) * (H - B - 8), bw = (W - L) / 12;
       const ticks = (unit === 'C' ? [-10, 0, 10, 20, 30, 40] : [20, 40, 60, 80, 100]);
@@ -97,18 +54,18 @@ const Widgets = (() => {
         const x = L + i * bw + bw * .2;
         s += `<g class="cm"><rect x="${L + i * bw}" y="0" width="${bw}" height="${H - B}" fill="transparent"/>
           <rect x="${x}" y="${y(h)}" width="${bw * .6}" height="${Math.max(2, y(c.lo[i]) - y(h))}" rx="4" fill="var(--s1)"/>
-          <text x="${x + bw * .3}" y="${H - 6}" font-size="9" text-anchor="middle" fill="var(--ink-3)">${MONTHS[i]}</text>
-          <title>${MONTHS[i]}: en yüksek ${f(h)}°${unit}, en düşük ${f(c.lo[i])}°${unit} · İstanbul ${f(ist.hi[i])}°/${f(ist.lo[i])}°</title></g>`;
+          <text x="${x + bw * .3}" y="${H - 6}" font-size="9" text-anchor="middle" fill="var(--ink-3)">${MONTHS()[i]}</text>
+          <title>${MONTHS()[i]}: ${T('climate.hi')} ${f(h)}°${unit}, ${T('climate.lo')} ${f(c.lo[i])}°${unit} · ${REF} ${f(ist.hi[i])}°/${f(ist.lo[i])}°</title></g>`;
       });
-      if (city !== 'İstanbul') {
+      if (city !== REF) {
         const pts = ist.hi.map((h, i) => `${L + i * bw + bw / 2},${y(h)}`).join(' ');
         s += `<polyline points="${pts}" fill="none" stroke="var(--s8)" stroke-width="2" stroke-dasharray="4 3"/>`;
       }
-      el.innerHTML = `<h4>İklim: aylık ortalama sıcaklık</h4>
-        <div class="chips">${Object.keys(CLIMATE).filter(k => k !== 'İstanbul').map(k => `<button class="chip ${k === city ? 'on' : ''}" data-c="${k}">${k}</button>`).join('')}</div>
+      el.innerHTML = `<h4>${T('climate.title')}</h4>
+        <div class="chips">${Object.keys(CLIMATE).filter(k => k !== REF).map(k => `<button class="chip ${k === city ? 'on' : ''}" data-c="${k}">${k}</button>`).join('')}</div>
         <div class="chips"><button class="chip ${unit === 'C' ? 'on' : ''}" data-u="C">°C</button><button class="chip ${unit === 'F' ? 'on' : ''}" data-u="F">°F</button></div>
         <svg viewBox="0 0 ${W} ${H}" style="width:100%">${s}</svg>
-        <div class="muted"><span style="color:var(--s1)">■</span> ${city}: çubuk = en düşük → en yüksek · <span style="color:var(--s8)">- -</span> İstanbul en yüksek · Ayın üstüne gel: değerler. Yaklaşık değerler (NOAA 1991-2020 normalleri).</div>`;
+        <div class="muted"><span style="color:var(--s1)">■</span> ${T('climate.note', { city, ref: REF, src: D().climateSource || '' })}</div>`;
       el.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { city = b.dataset.c; render(); });
       el.querySelectorAll('[data-u]').forEach(b => b.onclick = () => { unit = b.dataset.u; render(); });
     };
@@ -168,9 +125,9 @@ const Widgets = (() => {
   // ---------- clocks ----------
   let clockTimer = null;
   function clocks(el) {
-    const Z = [['İstanbul', 'Europe/Istanbul', 1], ['Doğu (New York)', 'America/New_York'], ['Merkez (Chicago)', 'America/Chicago'], ['Dağ (Denver)', 'America/Denver'], ['Pasifik (Los Angeles)', 'America/Los_Angeles'], ['Alaska', 'America/Anchorage'], ['Hawaii', 'Pacific/Honolulu']];
+    const Z = D().clocks;
     el.innerHTML = `<h4>Şu an saat kaç?</h4><div class="clocks">${Z.map(([n, z, tr]) => `<div class="clock ${tr ? 'tr' : ''}"><div class="t" data-z="${z}"></div><div class="z">${n}</div><div class="z" data-d="${z}"></div></div>`).join('')}</div>
-      <div class="muted">ABD, Mart–Kasım arası saatleri 1 saat ileri alır (yaz saati). Türkiye ile fark bu yüzden yıl içinde değişir.</div>`;
+      <div class="muted">${D().clocksNote || ''}</div>`;
     const tick = () => {
       if (!el.isConnected) { clearInterval(clockTimer); return; }
       const now = new Date();
@@ -204,7 +161,7 @@ const Widgets = (() => {
 
   // ---------- region explorer ----------
   function regions(el, { items }) {
-    el.innerHTML = `<h4>Bir bölgeye dokun</h4><div class="chips">${items.map((r, i) => `<button class="chip" data-i="${i}" style="border-color:${MapCtl.REGION_COLORS[r.id]}">${r.name}</button>`).join('')}</div><div id="rg-t" class="muted">Haritada bölgeler renklendi. Bir bölge seç.</div>`;
+    el.innerHTML = `<h4>${T('regions.title')}</h4><div class="chips">${items.map((r, i) => `<button class="chip" data-i="${i}" style="border-color:${MapCtl.regionColors()[r.id]}">${r.name}</button>`).join('')}</div><div id="rg-t" class="muted">${T('regions.hint')}</div>`;
     el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
       const r = items[+b.dataset.i];
       el.querySelectorAll('[data-i]').forEach(x => x.classList.toggle('on', x === b));
@@ -215,36 +172,16 @@ const Widgets = (() => {
   }
 
   // ---------- key states explorer ----------
-  const STATES = [
-    ['California', 'Kaliforniya', 'Golden State (Altın Eyalet)', 'Sacramento', 'Los Angeles', '~39 mn', 'En kalabalık eyalet. Tek başına bir ülke olsa dünyanın en büyük 5 ekonomisinden biri olurdu. Hollywood, Silikon Vadisi, şarap bağları.', [-119.5, 37.2], 5],
-    ['Texas', 'Teksas', 'Lone Star State (Yalnız Yıldız)', 'Austin', 'Houston', '~31 mn', "Yüzölçümünde Alaska'dan sonra ikinci. Petrol, uzay, sığır çiftlikleri ve kendine has bir gurur.", [-99.3, 31.3], 4.8],
-    ['Florida', 'Florida', 'Sunshine State (Güneş Eyaleti)', 'Tallahassee', 'Jacksonville', '~23 mn', 'Emeklilerin ve turistlerin eyaleti. Disney World, plajlar, timsahlar ve kasırgalar.', [-82.5, 28.2], 5.4],
-    ['New York', 'New York', 'Empire State (İmparatorluk Eyaleti)', 'Albany', 'New York City', '~20 mn', 'Başkent New York City değil, küçük Albany! Eyaletin kuzeyi ormanlar, göller ve Niagara.', [-75.5, 42.9], 5.6],
-    ['Pennsylvania', 'Pennsylvania', 'Keystone State (Kilit Taşı)', 'Harrisburg', 'Philadelphia', '~13 mn', 'Bağımsızlığın ilan edildiği eyalet. Amish köyleri ve Gettysburg savaş alanı burada.', [-77.6, 40.9], 6],
-    ['Illinois', 'Illinois', 'Prairie State (Çayır Eyaleti)', 'Springfield', 'Chicago', '~12,7 mn', "Lincoln'ın eyaleti. Kuzeyde dev Chicago, güneyde uçsuz bucaksız mısır tarlaları.", [-89.2, 40], 5.6],
-    ['Georgia', 'Georgia', 'Peach State (Şeftali Eyaleti)', 'Atlanta', 'Atlanta', '~11 mn', "Coca-Cola ve CNN'in doğduğu yer. Martin Luther King Jr. Atlanta'da doğdu. Dünyanın en yoğun havalimanlarından biri.", [-83.4, 32.7], 6],
-    ['Michigan', 'Michigan', 'Great Lakes State (Büyük Göller Eyaleti)', 'Lansing', 'Detroit', '~10 mn', "Dört Büyük Göl'e kıyısı var. Otomobil endüstrisinin anavatanı.", [-85, 44.3], 5.4],
-    ['Massachusetts', 'Massachusetts', 'Bay State (Körfez Eyaleti)', 'Boston', 'Boston', '~7 mn', 'Mayflower, Boston Çay Partisi, Harvard ve MIT. Küçük ama tarihin ve eğitimin merkezi.', [-71.8, 42.25], 7],
-    ['Washington', 'Washington', 'Evergreen State (Hep Yeşil)', 'Olympia', 'Seattle', '~8 mn', 'Başkent Washington, DC ile karıştırma! Kuzeybatıda: Amazon, Microsoft, Starbucks ve yağmur.', [-120.5, 47.4], 5.6],
-    ['Colorado', 'Colorado', 'Centennial State (Yüzüncü Yıl Eyaleti)', 'Denver', 'Denver', '~6 mn', "Kayalık Dağlar'ın kalbi. Kayak, dağcılık ve ABD'nin en sporcu şehirlerinden biri Denver.", [-105.5, 39], 5.8],
-    ['Arizona', 'Arizona', 'Grand Canyon State (Büyük Kanyon Eyaleti)', 'Phoenix', 'Phoenix', '~7,6 mn', 'Çöller, kaktüsler ve Büyük Kanyon. Yaz saati uygulamayan nadir eyaletlerden.', [-111.7, 34.3], 5.8],
-    ['Nevada', 'Nevada', 'Silver State (Gümüş Eyaleti)', 'Carson City', 'Las Vegas', '~3,3 mn', 'Kumarın yasal olduğu çöl eyaleti. Topraklarının çoğu federal devlete ait.', [-116.8, 39.3], 5.5],
-    ['Louisiana', 'Louisiana', 'Pelican State (Pelikan Eyaleti)', 'Baton Rouge', 'New Orleans', '~4,6 mn', 'Fransız mirası o kadar güçlü ki ilçelere “county” değil “parish” denir. Caz ve Cajun mutfağı.', [-91.9, 31], 6],
-    ['Tennessee', 'Tennessee', 'Volunteer State (Gönüllüler Eyaleti)', 'Nashville', 'Nashville', '~7,2 mn', "Müziğin eyaleti: Nashville'de country, Memphis'te blues ve Elvis.", [-86.3, 35.8], 6],
-    ['Utah', 'Utah', 'Beehive State (Arı Kovanı Eyaleti)', 'Salt Lake City', 'Salt Lake City', '~3,5 mn', 'Mormonların kurduğu eyalet. Beş milli parkı ve ülkenin en genç nüfusu var.', [-111.7, 39.4], 5.8],
-    ['Ohio', 'Ohio', 'Buckeye State', 'Columbus', 'Columbus', '~11,9 mn', 'Seçimlerde sık sık kaderi belirleyen “salıncak eyalet”. Wright kardeşler ve Neil Armstrong buralı.', [-82.8, 40.3], 6],
-    ['Alaska', 'Alaska', 'The Last Frontier (Son Sınır)', 'Juneau', 'Anchorage', '~0,7 mn', "En büyük eyalet: Teksas'ın iki katından fazla. Başkent Juneau'ya karayolu bile yok, uçak ya da gemiyle gidilir!", [-152, 63.5], 3.4],
-    ['Hawaii', 'Hawaii', 'Aloha State', 'Honolulu', 'Honolulu', '~1,4 mn', "Pasifik'in ortasında volkanik adalar. 1959'da 50. eyalet oldu. Barack Obama burada doğdu.", [-157.5, 20.6], 6.2],
-  ];
   function statecards(el) {
-    el.innerHTML = `<h4>Bir eyalete dokun</h4><div class="chips">${STATES.map((s, i) => `<button class="chip" data-i="${i}">${s[1]}</button>`).join('')}</div><div class="st-card muted">Haritada vurgulanacak.</div>`;
+    const STATES = D().states, SL = D().stateLabels || T('states.labels').split(',');
+    el.innerHTML = `<h4>${D().statesTitle || T('states.title')}</h4><div class="chips">${STATES.map((s, i) => `<button class="chip" data-i="${i}">${s[1]}</button>`).join('')}</div><div class="st-card muted">${T('states.hint')}</div>`;
     const show = i => {
       const [name, tr, nick, cap, big, pop, txt, center, zoom] = STATES[i];
       el.querySelectorAll('[data-i]').forEach(b => b.classList.toggle('on', +b.dataset.i === i));
       const card = el.querySelector('.st-card');
       card.className = 'st-card';
       card.innerHTML = `<h3 style="margin:8px 0 2px">${tr}</h3><div class="muted">${nick}</div>
-        <div class="facts" style="margin:8px 0"><div class="fact"><div class="v" style="font-size:16px">${cap}</div><div class="l">başkent</div></div><div class="fact"><div class="v" style="font-size:16px">${big}</div><div class="l">en büyük şehir</div></div><div class="fact"><div class="v" style="font-size:16px">${pop}</div><div class="l">nüfus</div></div></div>
+        <div class="facts" style="margin:8px 0"><div class="fact"><div class="v" style="font-size:16px">${cap}</div><div class="l">${SL[0]}</div></div><div class="fact"><div class="v" style="font-size:16px">${big}</div><div class="l">${SL[1]}</div></div><div class="fact"><div class="v" style="font-size:16px">${pop}</div><div class="l">${SL[2]}</div></div></div>
         <p style="margin:0;font-size:14px">${txt}</p>`;
       MapCtl.setStates('game', { right: name });
       MapCtl.flyTo({ center, zoom }, 1400);
@@ -254,10 +191,9 @@ const Widgets = (() => {
   }
 
   // ---------- time difference converter ----------
-  const TZS = [['İstanbul', 'Europe/Istanbul'], ['New York (Doğu)', 'America/New_York'], ['Chicago (Merkez)', 'America/Chicago'], ['Denver (Dağ)', 'America/Denver'],
-    ['Phoenix (Arizona)', 'America/Phoenix'], ['Los Angeles (Pasifik)', 'America/Los_Angeles'], ['Anchorage (Alaska)', 'America/Anchorage'], ['Honolulu (Hawaii)', 'Pacific/Honolulu']];
   const tzOffset = (zone, d = new Date()) => (new Date(d.toLocaleString('en-US', { timeZone: zone })) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' }))) / 60000;
   function tzconvert(el) {
+    const TZS = D().tzs;
     el.innerHTML = `<h4>Saat farkı hesapla</h4>
       <div class="row" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px">
         <input type="time" id="tz-t" value="09:00" style="padding:6px 8px;border:1px solid var(--line);border-radius:8px;font:inherit">
@@ -278,76 +214,56 @@ const Widgets = (() => {
   }
 
   // ---------- clothing & shoe sizes ----------
-  const SIZES = {
-    'Kadın giyim': { from: 'TR/AB', to: 'ABD', rows: [[34, '2 (XS)'], [36, '4 (S)'], [38, '6 (S/M)'], [40, '8 (M)'], [42, '10 (L)'], [44, '12 (L)'], [46, '14 (XL)'], [48, '16 (XL)']] },
-    'Erkek ceket/takım': { from: 'TR/AB', to: 'ABD (göğüs, inç)', rows: [[46, '36'], [48, '38'], [50, '40'], [52, '42'], [54, '44'], [56, '46']] },
-    'Erkek pantolon': { from: 'TR/AB', to: 'ABD (bel, inç)', rows: [[44, '29'], [46, '30-31'], [48, '32'], [50, '34'], [52, '36'], [54, '38'], [56, '40']] },
-    'Gömlek yakası': { from: 'cm', to: 'inç', rows: [[37, '14.5'], [38, '15'], [39, '15.5'], [41, '16'], [42, '16.5'], [43, '17'], [44, '17.5']] },
-    'Kadın ayakkabı': { from: 'TR/AB', to: 'ABD', rows: [[36, '5.5'], [37, '6.5'], [38, '7'], [39, '8'], [40, '8.5'], [41, '9.5'], [42, '10']] },
-    'Erkek ayakkabı': { from: 'TR/AB', to: 'ABD', rows: [[40, '7'], [41, '8'], [42, '8.5'], [43, '9.5'], [44, '10'], [45, '11'], [46, '12'], [47, '12.5']] },
-  };
   function sizes(el) {
-    let tab = 'Kadın giyim';
+    const SIZES = D().sizes;
+    let tab = Object.keys(SIZES)[0];
     const render = () => {
       const t = SIZES[tab];
       el.innerHTML = `<h4>Beden ve numara çevirici</h4><div class="chips">${Object.keys(SIZES).map(k => `<button class="chip ${k === tab ? 'on' : ''}" data-k="${k}">${k}</button>`).join('')}</div>
         <div style="overflow-x:auto"><table class="sz"><tr><th>${t.from}</th>${t.rows.map(r => `<td>${r[0]}</td>`).join('')}</tr><tr><th>${t.to}</th>${t.rows.map(r => `<td><b>${r[1]}</b></td>`).join('')}</tr></table></div>
-        <div class="muted" style="margin-top:6px">Yaklaşık değerler, markaya göre yarım numara/bir beden oynar. ABD kesimleri genelde bol: Türkiye'de L giyiyorsan ABD'de M olabilir.</div>`;
+        <div class="muted" style="margin-top:6px">${D().sizesNote || "Yaklaşık değerler, markaya göre yarım numara/bir beden oynar. ABD kesimleri genelde bol: Türkiye'de L giyiyorsan ABD'de M olabilir."}</div>`;
       el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { tab = b.dataset.k; render(); });
     };
     render();
   }
 
   // ---------- city transit guide ----------
-  const TRANSIT = [
-    ['New York', 3, 'Metro 7/24 çalışır, araba bir yük.', [-73.98, 40.75]], ['Chicago', 3, '“L” trenleri ve otobüsler; havalimanından şehre trenle.', [-87.63, 41.88]],
-    ['Washington, DC', 3, 'Temiz ve kolay Metro; anıtlar arası yürünür.', [-77.03, 38.9]], ['Boston', 3, '“T”: 1897\'de açılan ABD\'nin ilk metrosu. Şehir yürünebilir.', [-71.06, 42.36]],
-    ['San Francisco', 3, 'BART, Muni otobüs/tramvayları ve teleferik tramvay.', [-122.42, 37.77]], ['Philadelphia', 2, 'SEPTA metro ve tramvayları; merkez yürünebilir.', [-75.16, 39.95]],
-    ['Seattle', 2, 'Link hafif raylısı havalimanından merkeze gider.', [-122.33, 47.61]], ['New Orleans', 2, 'Tarihî tramvaylar; Fransız Mahallesi yürünür.', [-90.07, 29.95]],
-    ['Miami', 2, 'Metrorail ve merkezde ücretsiz Metromover; plajlar için otobüs.', [-80.19, 25.77]], ['Denver', 2, 'Havalimanı treni ve hafif raylı; dağlar için araba şart.', [-104.99, 39.74]],
-    ['Salt Lake City', 2, 'TRAX hafif raylı merkezi bağlar; parklar için araba.', [-111.89, 40.76]], ['San Diego', 2, 'Kırmızı “Trolley” tramvayı Meksika sınırına bile gider.', [-117.16, 32.72]],
-    ['Las Vegas', 2, 'Strip\'te yürü ya da monoray; Strip dışı için araç.', [-115.17, 36.11]], ['Los Angeles', 1, 'Metro büyüyor ama şehir çok yayvan: araba ya da Uber.', [-118.24, 34.05]],
-    ['Houston', 1, 'Toplu taşıma sınırlı, mesafeler devasa. Araba şart.', [-95.37, 29.76]], ['Dallas', 1, 'DART hafif raylısı var ama çoğu yer arabayla.', [-96.8, 32.78]],
-    ['Atlanta', 1, 'MARTA havalimanı için iyi; geri kalanı arabayla.', [-84.39, 33.75]], ['Orlando', 1, 'Tema parkları arası servisler var; gerisi araba.', [-81.38, 28.54]],
-    ['Phoenix', 1, 'Çöle yayılmış bir şehir, araba şart.', [-112.07, 33.45]],
-  ];
-  const T_LABEL = { 3: '🟢 Arabasız rahat', 2: '🟡 İdare eder', 1: '🔴 Araba şart' };
+  const T_LABEL = () => D().transitLabels || { 3: '🟢 Arabasız rahat', 2: '🟡 İdare eder', 1: '🔴 Araba şart' };
   function transit(el) {
-    el.innerHTML = `<h4>Şehirde nasıl gezilir?</h4><div class="chips">${[3, 2, 1].map(r => `<span class="chip">${T_LABEL[r]}</span>`).join('')}</div>
-      <div class="chips">${TRANSIT.map((c, i) => `<button class="chip" data-i="${i}">${c[0]}</button>`).join('')}</div><div class="tr-card muted">Bir şehre dokun.</div>`;
+    const TRANSIT = D().transit;
+    el.innerHTML = `<h4>${T('transit.title')}</h4><div class="chips">${[3, 2, 1].map(r => `<span class="chip">${T_LABEL()[r]}</span>`).join('')}</div>
+      <div class="chips">${TRANSIT.map((c, i) => `<button class="chip" data-i="${i}">${c[0]}</button>`).join('')}</div><div class="tr-card muted">${T('transit.hint')}</div>`;
     el.querySelectorAll('[data-i]').forEach(b => b.onclick = () => {
       const [n, r, txt, ll] = TRANSIT[+b.dataset.i];
       el.querySelectorAll('[data-i]').forEach(x => x.classList.toggle('on', x === b));
       el.querySelector('.tr-card').className = 'tr-card';
-      el.querySelector('.tr-card').innerHTML = `<p style="margin:6px 0 0;font-size:14px"><b>${n}</b> · ${T_LABEL[r]}<br>${txt}</p>`;
+      el.querySelector('.tr-card').innerHTML = `<p style="margin:6px 0 0;font-size:14px"><b>${n}</b> · ${T_LABEL()[r]}<br>${txt}</p>`;
       MapCtl.flyTo({ center: ll, zoom: 9.5, pitch: 30 }, 1400);
     });
   }
-  const TRANSIT_PINS = TRANSIT.map(([n, r, , ll]) => ({ n: `${T_LABEL[r].split(' ')[0]} ${n}`, ll }));
+  const transitPins = () => (D().transit || []).map(([n, r, , ll]) => ({ n: `${T_LABEL()[r].split(' ')[0]} ${n}`, ll }));
 
   // ---------- find-the-state game (click on the map) ----------
   function stategame(el, { stamp }) {
-    const POOL = [['California', 'Kaliforniya'], ['Texas', 'Teksas'], ['Florida', 'Florida'], ['New York', 'New York'], ['Illinois', 'Illinois (Chicago)'],
-      ['Colorado', 'Colorado'], ['Nevada', 'Nevada (Las Vegas)'], ['Washington', 'Washington eyaleti (Seattle)'], ['Massachusetts', 'Massachusetts (Boston)'],
-      ['Louisiana', 'Louisiana (New Orleans)'], ['Utah', 'Utah'], ['Arizona', 'Arizona'], ['Pennsylvania', 'Pennsylvania'], ['Wyoming', 'Wyoming (Yellowstone)']];
+    const POOL = D().statePool;
     const rounds = POOL.slice().sort(() => Math.random() - .5).slice(0, 6);
     let i = 0, score = 0, locked = false;
     const ask = () => {
       if (i >= rounds.length) {
-        el.innerHTML = `<h4>🎯 Eyaleti bul</h4><p><b>${score}/${rounds.length}</b> doğru! ${score >= 4 ? 'Harita senden sorulur.' : 'Yolculuk boyunca hepsini tek tek gezeceğiz.'}</p><button class="chip" id="sg-again">Tekrar oyna</button>`;
+        el.innerHTML = `<h4>🎯 ${D().gameTitle || T('game.title')}</h4><p>${T('game.score', { score, n: rounds.length })} ${score >= 4 ? T('game.good') : T('game.ok')}</p><button class="chip" id="sg-again">${T('game.again')}</button>`;
         el.querySelector('#sg-again').onclick = () => stategame(el, { stamp });
         MapCtl.onStateClick(null); MapCtl.setStates('game', {});
         return;
       }
       locked = false;
       MapCtl.setStates('game', {});
-      el.innerHTML = `<h4>🎯 Eyaleti bul (${i + 1}/${rounds.length})</h4><p>Haritada şu eyalete tıkla: <b style="font-size:18px">${rounds[i][1]}</b></p><div class="muted">Puan: ${score}</div>`;
+      el.innerHTML = `<h4>🎯 ${D().gameTitle || T('game.title')} (${i + 1}/${rounds.length})</h4><p>${D().gamePrompt || T('game.prompt')} <b style="font-size:18px">${rounds[i][1]}</b></p><div class="muted">${T('game.points')}: ${score}</div>`;
       MapCtl.onStateClick(name => {
         if (locked) return; locked = true;
         const right = rounds[i][0], ok = name === right;
         if (ok) score++;
         MapCtl.setStates('game', { right, wrong: ok ? null : name });
-        el.querySelector('.muted').innerHTML = ok ? '✓ Doğru!' : `✗ Bu ${name}. Doğrusu yeşil olan.`;
+        el.querySelector('.muted').innerHTML = ok ? T('game.right') : T('game.wrong', { name });
         setTimeout(() => { i++; ask(); }, 1400);
       });
     };
@@ -360,10 +276,11 @@ const Widgets = (() => {
 
   // ---------- flip cards ----------
   function flips(el, { items }) {
+    const FL = D().flips || {};
     el.className = 'flips';
     el.innerHTML = items.map(f => `<div class="flip" tabindex="0"><div class="flip-in">
-      <div class="flip-f"><span class="tag">🇹🇷 ${f.frontTag || 'Türkiye\'de'}</span><h5>${f.title}</h5>${f.tr}<div class="muted" style="margin-top:6px">Çevirmek için dokun ↻</div></div>
-      <div class="flip-b"><span class="tag">🇺🇸 ${f.backTag || 'ABD\'de'}</span><h5>${f.title}</h5>${f.us}</div></div></div>`).join('');
+      <div class="flip-f"><span class="tag">${FL.frontFlag || ''} ${f.frontTag || FL.front}</span><h5>${f.title}</h5>${f.a ?? f.tr}<div class="muted" style="margin-top:6px">${T('flip.hint')}</div></div>
+      <div class="flip-b"><span class="tag">${FL.backFlag || ''} ${f.backTag || FL.back}</span><h5>${f.title}</h5>${f.b ?? f.us}</div></div></div>`).join('');
     el.querySelectorAll('.flip').forEach(f => {
       f.onclick = () => f.classList.toggle('on');
       f.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f.classList.toggle('on'); } };
@@ -374,7 +291,7 @@ const Widgets = (() => {
   function quiz(el, { items, stamp }) {
     let answered = 0, right = 0;
     el.className = 'widget quiz';
-    el.innerHTML = `<h4>🧭 Mini quiz${stamp ? ' — damganı kazan' : ''}</h4>` + items.map((q, i) => `<div class="q" data-q="${i}"><p>${i + 1}. ${q.q}</p>
+    el.innerHTML = `<h4>🧭 ${T('quiz.title')}${stamp ? ' — ' + T('quiz.stamp') : ''}</h4>` + items.map((q, i) => `<div class="q" data-q="${i}"><p>${i + 1}. ${q.q}</p>
       ${q.o.map((o, k) => `<button class="opt" data-k="${k}">${o}</button>`).join('')}<div class="ex"></div></div>`).join('') + '<div class="qres"></div>';
     el.querySelectorAll('.q').forEach(qe => {
       const q = items[+qe.dataset.q];
@@ -382,9 +299,9 @@ const Widgets = (() => {
         const k = +b.dataset.k;
         qe.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (+x.dataset.k === q.a) x.classList.add('right'); });
         if (k !== q.a) { b.classList.add('wrong'); Sound.fx.buzz(); } else { right++; Sound.fx.ding(); }
-        qe.querySelector('.ex').textContent = (k === q.a ? '✓ Doğru! ' : '✗ ') + (q.ex || '');
+        qe.querySelector('.ex').textContent = (k === q.a ? T('quiz.right') + ' ' : '✗ ') + (q.ex || '');
         if (++answered === items.length) {
-          el.querySelector('.qres').innerHTML = `<p><b>${right}/${items.length}</b> doğru.</p>`;
+          el.querySelector('.qres').innerHTML = `<p>${T('quiz.score', { right, n: items.length })}</p>`;
           if (stamp) App.award(stamp);
         }
       });
@@ -393,52 +310,72 @@ const Widgets = (() => {
 
   // ---------- calendar ----------
   function calendar(el) {
-    el.innerHTML = `<h4>ABD\'nin önemli günleri</h4><div class="muted" style="margin-bottom:8px">🏛 = federal resmî tatil (11 gün): bankalar, postaneler, devlet daireleri kapalı. Mağazalar çoğunlukla açık ve indirimde.</div><div class="calendar">${HOLIDAYS.map((h, i) => `<button class="cal-day" data-i="${i}"><span class="m">${h.fed ? '🏛 ' : ''}${h.m}</span><span class="n">${h.n}</span></button>`).join('')}</div><div class="cal-detail"></div>`;
+    const HOLIDAYS = D().holidays, CAL = D().calendar;
+    el.innerHTML = `<h4>${CAL.title}</h4><div class="muted" style="margin-bottom:8px">${CAL.note}</div><div class="calendar">${HOLIDAYS.map((h, i) => `<button class="cal-day" data-i="${i}"><span class="m">${h.fed ? '🏛 ' : ''}${h.m}</span><span class="n">${h.n}</span></button>`).join('')}</div><div class="cal-detail"></div>`;
     const show = i => {
       const h = HOLIDAYS[i];
       el.querySelectorAll('.cal-day').forEach(b => b.classList.toggle('on', +b.dataset.i === i));
-      el.querySelector('.cal-detail').innerHTML = `${h.img ? App.imgTag(h.img) : ''}<h3 style="margin:0">${h.n}</h3><div class="muted">${h.d}${h.fed ? ' · 🏛 federal resmî tatil' : ' · resmî tatil değil'}</div><p style="margin:.4em 0 0">${h.t}</p>`;
+      el.querySelector('.cal-detail').innerHTML = `${h.img ? App.imgTag(h.img) : ''}<h3 style="margin:0">${h.n}</h3><div class="muted">${h.d}${h.fed ? ' · 🏛 ' + CAL.on : ' · ' + CAL.off}</div><p style="margin:.4em 0 0">${h.t}</p>`;
     };
     el.querySelectorAll('.cal-day').forEach(b => b.onclick = () => show(+b.dataset.i));
-    show(HOLIDAYS.findIndex(h => h.n === 'Şükran Günü'));
+    show(Math.max(0, HOLIDAYS.findIndex(h => h.n === CAL.first)));
   }
 
   function passport(el) {
     const got = App.state.stamps;
     el.innerHTML = `<div class="passport">${App.STAMPS.map(s => `<div class="stamp ${got.has(s.id) ? 'got' : ''}"><div><span class="e">${s.e}</span>${s.label}</div></div>`).join('')}</div>
-      <p class="muted" style="margin-top:10px">${got.size} / ${App.STAMPS.length} damga. Eksikler için bölüm sonlarındaki quizleri çöz.</p>`;
+      <p class="muted" style="margin-top:10px">${T('passport.count', { got: got.size, n: App.STAMPS.length })}</p>`;
   }
 
   function credits(el) {
     const tracks = [...Object.values(window.AUDIO || {}), ...Object.values(window.MEDIA || {})];
     const imgs = Object.entries(window.IMAGES || {});
-    el.innerHTML = `<p class="muted">Tüm fotoğraflar Wikimedia Commons\'tan, özgür lisanslarla kullanılmıştır.</p><ol class="credits-list">${imgs.map(([k, m]) =>
+    el.innerHTML = `<p class="muted">${T('credits.photos')}</p><ol class="credits-list">${imgs.map(([k, m]) =>
       `<li><a href="${m.page}" target="_blank" rel="noopener">${esc(m.file)}</a> — ${esc(m.artist)} · ${m.licenseUrl ? `<a href="${m.licenseUrl}" target="_blank" rel="noopener">${esc(m.license)}</a>` : esc(m.license)}</li>`).join('')}</ol>
-      <h4 style="margin-top:16px">Müzik, videolar ve hayvan sesleri</h4><p class="muted">Kamu malı ve özgür lisanslı kayıtlar (ABD askerî bandoları, 1926 öncesi kayıtlar, milli park ses arşivleri), Wikimedia Commons'tan doğrudan akış. Diğer ses efektleri tarayıcıda sentezlenir. Şehir yürüyüşü videoları YouTube'dan gömülüdür.</p>
-      <ol class="credits-list">${tracks.map(m => `<li><a href="${m.page}" target="_blank" rel="noopener">${esc(m.title)}</a> — ${esc(m.artist)} · ${esc(m.license)}</li>`).join('')}</ol>`;
+      <h4 style="margin-top:16px">${T('credits.audioTitle')}</h4><p class="muted">${D().creditsAudio || ''}</p>
+      <ol class="credits-list">${tracks.map(m => `<li><a href="${m.page}" target="_blank" rel="noopener">${esc(m.title)}</a> — ${esc(m.artist)} · ${m.licenseUrl ? `<a href="${m.licenseUrl}" target="_blank" rel="noopener">${esc(m.license)}</a>` : esc(m.license)}</li>`).join('')}</ol>`;
   }
 
   // league seasons on a 12-month strip; current month highlighted
   function sports(el) {
-    const MON = ['Oca', 'Şub', 'Mar', 'Nis', 'May', 'Haz', 'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'];
-    const L = [
-      ['🏈 NFL', [9, 10, 11, 12, 1, 2], 'Amerikan futbolu: eylül-ocak normal sezon, şubatta Super Bowl'],
-      ['🎓 Üni. futbolu', [8, 9, 10, 11, 12, 1], 'Cumartesileri; yılbaşında “bowl” maçları'],
-      ['🏀 NBA', [10, 11, 12, 1, 2, 3, 4, 5, 6], 'Basketbol: nisan-haziran arası playoff'],
-      ['🏒 NHL', [10, 11, 12, 1, 2, 3, 4, 5, 6], 'Buz hokeyi: şampiyonluk kupası Stanley Cup'],
-      ['⚾ MLB', [3, 4, 5, 6, 7, 8, 9, 10], 'Beyzbol: ekimde World Series'],
-      ['⚽ MLS', [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "Futbol: Avrupa'nın aksine yaz boyunca oynanır"],
-    ];
+    const MON = MONTHS(), L = D().leagues;
     const now = new Date().getMonth() + 1;
-    el.innerHTML = `<h4>Hangi ay hangi spor?</h4><div class="season-wrap"><table class="season"><thead><tr><th></th>${MON.map((m, i) => `<th class="${i + 1 === now ? 'now' : ''}">${m}</th>`).join('')}</tr></thead><tbody>${
+    el.innerHTML = `<h4>${T('sports.title')}</h4><div class="season-wrap"><table class="season"><thead><tr><th></th>${MON.map((m, i) => `<th class="${i + 1 === now ? 'now' : ''}">${m}</th>`).join('')}</tr></thead><tbody>${
       L.map(([n, ms, d]) => `<tr><th title="${d}">${n}</th>${MON.map((m, i) => `<td class="${ms.includes(i + 1) ? 'on' : ''} ${i + 1 === now ? 'now' : ''}" title="${ms.includes(i + 1) ? n + ': ' + m : ''}"></td>`).join('')}</tr>`).join('')
-    }</tbody></table></div><p class="muted">Bu ay vurgulu sütun. Satır adının üzerine gelince ayrıntı çıkar. Sonbahar, Amerikan sporunun zirvesidir: Ekimde dört lig aynı anda oynar.</p>`;
+    }</tbody></table></div><p class="muted">${T('sports.note')} ${D().seasonNote || ''}</p>`;
   }
 
-  const registry = { tzconvert, sizes, transit, statecards, stategame, donut, climate, fahrenheit, converter, clocks, tip, regions, legend, flips, quiz, calendar, passport, credits, sports };
+  // ---------- number plate quiz: which province has this code? ----------
+  function plates(el) {
+    const P = D().plates, rounds = P.slice().sort(() => Math.random() - .5).slice(0, 6);
+    let i = 0, score = 0;
+    const letters = () => 'ABCDEFGHJKLMNPRSTUVYZ'.split('').sort(() => Math.random() - .5).slice(0, 2 + (Math.random() < .5)).join('');
+    const ask = () => {
+      if (i >= rounds.length) {
+        el.innerHTML = `<h4>🚗 ${T('plates.title')}</h4><p>${T('game.score', { score, n: rounds.length })} ${score >= 4 ? T('game.good') : ''}</p><button class="chip" id="pl-again">${T('game.again')}</button>`;
+        el.querySelector('#pl-again').onclick = () => plates(el);
+        return;
+      }
+      const [code, name] = rounds[i];
+      const opts = [name, ...P.filter(x => x[1] !== name).sort(() => Math.random() - .5).slice(0, 3).map(x => x[1])].sort(() => Math.random() - .5);
+      el.innerHTML = `<h4>🚗 ${T('plates.title')} (${i + 1}/${rounds.length})</h4><p>${T('plates.prompt')}</p>
+        <div class="plate"><span class="pl-eu">TR</span><b>${code} ${letters()} ${100 + Math.floor(Math.random() * 900)}</b></div>
+        <div class="quiz">${opts.map(o => `<button class="opt" data-o="${o}">${o}</button>`).join('')}</div><div class="ex"></div>`;
+      el.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
+        const ok = btn.dataset.o === name; if (ok) { score++; Sound.fx.ding(); } else Sound.fx.buzz();
+        el.querySelectorAll('.opt').forEach(x => { x.disabled = true; if (x.dataset.o === name) x.classList.add('right'); });
+        if (!ok) btn.classList.add('wrong');
+        el.querySelector('.ex').innerHTML = `${code} = <b>${name}</b> <button class="chip" id="pl-next">${T('plates.next')}</button>`;
+        el.querySelector('#pl-next').onclick = () => { i++; ask(); };
+      });
+    };
+    ask();
+  }
+
+  const registry = { plates, tzconvert, sizes, transit, statecards, stategame, donut, climate, fahrenheit, converter, clocks, tip, regions, legend, flips, quiz, calendar, passport, credits, sports };
   function mount(el, w) {
     el.classList.add('widget');
-    try { registry[w.type](el, w); } catch (e) { console.error('widget failed', w.type, e); el.textContent = 'Bu bileşen yüklenemedi.'; }
+    try { registry[w.type](el, w); } catch (e) { console.error('widget failed', w.type, e); el.textContent = T('widget.fail'); }
   }
-  return { mount, HOLIDAYS, TRANSIT_PINS };
+  return { mount, transitPins };
 })();

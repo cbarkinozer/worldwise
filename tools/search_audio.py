@@ -8,7 +8,13 @@ UA = "worldwise-audiosearch/0.1 (static educational site; low volume)"
 
 def api(params):
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"format": "json", "action": "query", **params})
-    return json.loads(subprocess.run(["curl", "-sL", "-A", UA, url], capture_output=True).stdout)
+    for i in range(4):  # Commons answers HTML when it throttles; back off and retry
+        out = subprocess.run(["curl", "-sL", "-A", UA, url], capture_output=True).stdout
+        try:
+            return json.loads(out)
+        except json.JSONDecodeError:
+            time.sleep(5 * (i + 1))
+    return {}
 
 
 for q in sys.argv[1:]:

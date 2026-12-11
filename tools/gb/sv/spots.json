@@ -1,0 +1,835 @@
+[
+ {
+  "page": "magna-carta",
+  "i": 0,
+  "n": "Runnymede",
+  "lat": 51.4443,
+  "lng": -0.5651
+ },
+ {
+  "page": "londra",
+  "i": 0,
+  "n": "Trafalgar Meydanı",
+  "lat": 51.508,
+  "lng": -0.1281
+ },
+ {
+  "page": "londra",
+  "i": 1,
+  "n": "Piccadilly Circus",
+  "lat": 51.5101,
+  "lng": -0.1342
+ },
+ {
+  "page": "londra",
+  "i": 2,
+  "n": "Covent Garden",
+  "lat": 51.5117,
+  "lng": -0.1233
+ },
+ {
+  "page": "londra",
+  "i": 3,
+  "n": "Hyde Park",
+  "lat": 51.5073,
+  "lng": -0.1657
+ },
+ {
+  "page": "westminster",
+  "i": 0,
+  "n": "Big Ben (Elizabeth Tower)",
+  "lat": 51.5007,
+  "lng": -0.1246
+ },
+ {
+  "page": "westminster",
+  "i": 1,
+  "n": "Westminster Abbey",
+  "lat": 51.4993,
+  "lng": -0.1273
+ },
+ {
+  "page": "westminster",
+  "i": 2,
+  "n": "Downing Street",
+  "lat": 51.5033,
+  "lng": -0.1276
+ },
+ {
+  "page": "westminster",
+  "i": 3,
+  "n": "Horse Guards",
+  "lat": 51.5049,
+  "lng": -0.1272
+ },
+ {
+  "page": "westminster",
+  "i": 4,
+  "n": "Buckingham Sarayı",
+  "lat": 51.5014,
+  "lng": -0.1419
+ },
+ {
+  "page": "muzeler",
+  "i": 0,
+  "n": "British Museum",
+  "lat": 51.5194,
+  "lng": -0.127
+ },
+ {
+  "page": "muzeler",
+  "i": 1,
+  "n": "National Gallery",
+  "lat": 51.5089,
+  "lng": -0.1283
+ },
+ {
+  "page": "muzeler",
+  "i": 2,
+  "n": "Natural History Museum",
+  "lat": 51.4967,
+  "lng": -0.1764
+ },
+ {
+  "page": "muzeler",
+  "i": 3,
+  "n": "Victoria and Albert Museum",
+  "lat": 51.4966,
+  "lng": -0.1722
+ },
+ {
+  "page": "muzeler",
+  "i": 4,
+  "n": "Royal Albert Hall",
+  "lat": 51.501,
+  "lng": -0.1774
+ },
+ {
+  "page": "thames-tekne",
+  "i": 0,
+  "n": "London Eye",
+  "lat": 51.5033,
+  "lng": -0.1196
+ },
+ {
+  "page": "thames-tekne",
+  "i": 1,
+  "n": "Shakespeare's Globe",
+  "lat": 51.5081,
+  "lng": -0.0972
+ },
+ {
+  "page": "thames-tekne",
+  "i": 2,
+  "n": "St Paul's Katedrali",
+  "lat": 51.5138,
+  "lng": -0.0984
+ },
+ {
+  "page": "thames-tekne",
+  "i": 3,
+  "n": "Londra Kulesi",
+  "lat": 51.5081,
+  "lng": -0.0759
+ },
+ {
+  "page": "thames-tekne",
+  "i": 4,
+  "n": "Tower Bridge",
+  "lat": 51.5055,
+  "lng": -0.0754
+ },
+ {
+  "page": "thames-tekne",
+  "i": 5,
+  "n": "The Shard",
+  "lat": 51.5045,
+  "lng": -0.0865
+ },
+ {
+  "page": "greenwich",
+  "i": 0,
+  "n": "Kraliyet Gözlemevi",
+  "lat": 51.4769,
+  "lng": -0.0005
+ },
+ {
+  "page": "greenwich",
+  "i": 1,
+  "n": "Cutty Sark",
+  "lat": 51.4828,
+  "lng": -0.0096
+ },
+ {
+  "page": "greenwich",
+  "i": 2,
+  "n": "Eski Kraliyet Deniz Koleji",
+  "lat": 51.4826,
+  "lng": -0.0055
+ },
+ {
+  "page": "cambridge",
+  "i": 0,
+  "n": "King's College Şapeli",
+  "lat": 52.2048,
+  "lng": 0.1165
+ },
+ {
+  "page": "cambridge",
+  "i": 1,
+  "n": "Trinity College",
+  "lat": 52.2069,
+  "lng": 0.1175
+ },
+ {
+  "page": "cambridge",
+  "i": 2,
+  "n": "Matematik Köprüsü",
+  "lat": 52.2021,
+  "lng": 0.1153
+ },
+ {
+  "page": "cambridge",
+  "i": 3,
+  "n": "The Eagle pub",
+  "lat": 52.2039,
+  "lng": 0.1183
+ },
+ {
+  "page": "canterbury",
+  "i": 0,
+  "n": "Canterbury Katedrali",
+  "lat": 51.2798,
+  "lng": 1.0828
+ },
+ {
+  "page": "canterbury",
+  "i": 1,
+  "n": "Westgate",
+  "lat": 51.2814,
+  "lng": 1.0755
+ },
+ {
+  "page": "canterbury",
+  "i": 2,
+  "n": "St Martin Kilisesi",
+  "lat": 51.2782,
+  "lng": 1.0946
+ },
+ {
+  "page": "dover",
+  "i": 0,
+  "n": "Dover Kalesi",
+  "lat": 51.1295,
+  "lng": 1.3214
+ },
+ {
+  "page": "dover",
+  "i": 1,
+  "n": "Beyaz Kayalıklar",
+  "lat": 51.1335,
+  "lng": 1.3645
+ },
+ {
+  "page": "brighton",
+  "i": 0,
+  "n": "Royal Pavilion",
+  "lat": 50.8225,
+  "lng": -0.1372
+ },
+ {
+  "page": "brighton",
+  "i": 1,
+  "n": "Palace Pier",
+  "lat": 50.8162,
+  "lng": -0.1366
+ },
+ {
+  "page": "brighton",
+  "i": 2,
+  "n": "The Lanes",
+  "lat": 50.8215,
+  "lng": -0.1405
+ },
+ {
+  "page": "portsmouth",
+  "i": 0,
+  "n": "HMS Victory",
+  "lat": 50.8015,
+  "lng": -1.1093
+ },
+ {
+  "page": "portsmouth",
+  "i": 1,
+  "n": "Mary Rose Müzesi",
+  "lat": 50.8018,
+  "lng": -1.1085
+ },
+ {
+  "page": "portsmouth",
+  "i": 2,
+  "n": "Spinnaker Tower",
+  "lat": 50.7955,
+  "lng": -1.1085
+ },
+ {
+  "page": "stonehenge",
+  "i": 0,
+  "n": "Stonehenge",
+  "lat": 51.1789,
+  "lng": -1.8262
+ },
+ {
+  "page": "stonehenge",
+  "i": 1,
+  "n": "Ziyaretçi merkezi",
+  "lat": 51.1843,
+  "lng": -1.8592
+ },
+ {
+  "page": "stonehenge",
+  "i": 2,
+  "n": "Salisbury Katedrali",
+  "lat": 51.0651,
+  "lng": -1.7973
+ },
+ {
+  "page": "cornwall",
+  "i": 0,
+  "n": "St Michael's Mount",
+  "lat": 50.1168,
+  "lng": -5.4777
+ },
+ {
+  "page": "cornwall",
+  "i": 1,
+  "n": "St Ives limanı",
+  "lat": 50.2126,
+  "lng": -5.4797
+ },
+ {
+  "page": "cornwall",
+  "i": 2,
+  "n": "Land's End",
+  "lat": 50.0659,
+  "lng": -5.7147
+ },
+ {
+  "page": "cornwall",
+  "i": 3,
+  "n": "Minack Tiyatrosu",
+  "lat": 50.0408,
+  "lng": -5.6514
+ },
+ {
+  "page": "cornwall",
+  "i": 4,
+  "n": "Botallack madeni",
+  "lat": 50.139,
+  "lng": -5.6878
+ },
+ {
+  "page": "bristol",
+  "i": 0,
+  "n": "Clifton Asma Köprüsü",
+  "lat": 51.4549,
+  "lng": -2.6278
+ },
+ {
+  "page": "bristol",
+  "i": 1,
+  "n": "SS Great Britain",
+  "lat": 51.4493,
+  "lng": -2.6084
+ },
+ {
+  "page": "bristol",
+  "i": 2,
+  "n": "Harbourside",
+  "lat": 51.4505,
+  "lng": -2.5985
+ },
+ {
+  "page": "bristol",
+  "i": 3,
+  "n": "M Shed müzesi",
+  "lat": 51.4474,
+  "lng": -2.5985
+ },
+ {
+  "page": "bath",
+  "i": 0,
+  "n": "Roma Hamamları",
+  "lat": 51.3811,
+  "lng": -2.3597
+ },
+ {
+  "page": "bath",
+  "i": 1,
+  "n": "Royal Crescent",
+  "lat": 51.3871,
+  "lng": -2.3684
+ },
+ {
+  "page": "bath",
+  "i": 2,
+  "n": "Pulteney Köprüsü",
+  "lat": 51.3833,
+  "lng": -2.3577
+ },
+ {
+  "page": "bath",
+  "i": 3,
+  "n": "The Circus",
+  "lat": 51.3858,
+  "lng": -2.3627
+ },
+ {
+  "page": "cotswolds",
+  "i": 0,
+  "n": "Arlington Row, Bibury",
+  "lat": 51.7578,
+  "lng": -1.8344
+ },
+ {
+  "page": "cotswolds",
+  "i": 1,
+  "n": "Castle Combe",
+  "lat": 51.4932,
+  "lng": -2.2289
+ },
+ {
+  "page": "cotswolds",
+  "i": 2,
+  "n": "Bourton-on-the-Water",
+  "lat": 51.8853,
+  "lng": -1.7593
+ },
+ {
+  "page": "oxford",
+  "i": 0,
+  "n": "Radcliffe Camera",
+  "lat": 51.7534,
+  "lng": -1.254
+ },
+ {
+  "page": "oxford",
+  "i": 1,
+  "n": "Bodleian Kütüphanesi",
+  "lat": 51.7542,
+  "lng": -1.2541
+ },
+ {
+  "page": "oxford",
+  "i": 2,
+  "n": "Christ Church",
+  "lat": 51.75,
+  "lng": -1.2559
+ },
+ {
+  "page": "oxford",
+  "i": 3,
+  "n": "Ahlar Köprüsü (Hertford)",
+  "lat": 51.7546,
+  "lng": -1.2534
+ },
+ {
+  "page": "stratford",
+  "i": 0,
+  "n": "Shakespeare'in doğduğu ev",
+  "lat": 52.1941,
+  "lng": -1.7081
+ },
+ {
+  "page": "stratford",
+  "i": 1,
+  "n": "Royal Shakespeare Theatre",
+  "lat": 52.1905,
+  "lng": -1.7042
+ },
+ {
+  "page": "stratford",
+  "i": 2,
+  "n": "Holy Trinity Kilisesi",
+  "lat": 52.1868,
+  "lng": -1.7086
+ },
+ {
+  "page": "stratford",
+  "i": 3,
+  "n": "Anne Hathaway'in kulübesi",
+  "lat": 52.1877,
+  "lng": -1.7347
+ },
+ {
+  "page": "birmingham",
+  "i": 0,
+  "n": "Birmingham Kütüphanesi",
+  "lat": 52.4796,
+  "lng": -1.9084
+ },
+ {
+  "page": "birmingham",
+  "i": 1,
+  "n": "Bullring",
+  "lat": 52.4776,
+  "lng": -1.8938
+ },
+ {
+  "page": "birmingham",
+  "i": 2,
+  "n": "Gas Street Basin",
+  "lat": 52.4766,
+  "lng": -1.9077
+ },
+ {
+  "page": "birmingham",
+  "i": 3,
+  "n": "Jewellery Quarter",
+  "lat": 52.4889,
+  "lng": -1.9118
+ },
+ {
+  "page": "ironbridge",
+  "i": 0,
+  "n": "The Iron Bridge",
+  "lat": 52.6272,
+  "lng": -2.4855
+ },
+ {
+  "page": "ironbridge",
+  "i": 1,
+  "n": "Blists Hill Viktorya Kasabası",
+  "lat": 52.6247,
+  "lng": -2.4628
+ },
+ {
+  "page": "ironbridge",
+  "i": 2,
+  "n": "Coalbrookdale",
+  "lat": 52.6385,
+  "lng": -2.4955
+ },
+ {
+  "page": "liverpool",
+  "i": 0,
+  "n": "Royal Albert Dock",
+  "lat": 53.3998,
+  "lng": -2.9918
+ },
+ {
+  "page": "liverpool",
+  "i": 1,
+  "n": "Royal Liver Building",
+  "lat": 53.4058,
+  "lng": -2.9959
+ },
+ {
+  "page": "liverpool",
+  "i": 2,
+  "n": "Cavern Club",
+  "lat": 53.4064,
+  "lng": -2.9877
+ },
+ {
+  "page": "liverpool",
+  "i": 3,
+  "n": "Liverpool Katedrali",
+  "lat": 53.3975,
+  "lng": -2.9733
+ },
+ {
+  "page": "liverpool",
+  "i": 4,
+  "n": "Anfield",
+  "lat": 53.4308,
+  "lng": -2.9608
+ },
+ {
+  "page": "manchester",
+  "i": 0,
+  "n": "Belediye binası (Town Hall)",
+  "lat": 53.4793,
+  "lng": -2.2446
+ },
+ {
+  "page": "manchester",
+  "i": 1,
+  "n": "Bilim ve Sanayi Müzesi",
+  "lat": 53.4767,
+  "lng": -2.2547
+ },
+ {
+  "page": "manchester",
+  "i": 2,
+  "n": "Northern Quarter",
+  "lat": 53.4839,
+  "lng": -2.2361
+ },
+ {
+  "page": "manchester",
+  "i": 3,
+  "n": "Old Trafford",
+  "lat": 53.4631,
+  "lng": -2.2913
+ },
+ {
+  "page": "manchester",
+  "i": 4,
+  "n": "Etihad Stadyumu",
+  "lat": 53.4831,
+  "lng": -2.2004
+ },
+ {
+  "page": "peak-district",
+  "i": 0,
+  "n": "Mam Tor",
+  "lat": 53.3493,
+  "lng": -1.8104
+ },
+ {
+  "page": "peak-district",
+  "i": 1,
+  "n": "Castleton",
+  "lat": 53.3436,
+  "lng": -1.7756
+ },
+ {
+  "page": "peak-district",
+  "i": 2,
+  "n": "Chatsworth House",
+  "lat": 53.2275,
+  "lng": -1.6115
+ },
+ {
+  "page": "peak-district",
+  "i": 3,
+  "n": "Bakewell",
+  "lat": 53.2135,
+  "lng": -1.6755
+ },
+ {
+  "page": "york",
+  "i": 0,
+  "n": "York Minster",
+  "lat": 53.9623,
+  "lng": -1.0819
+ },
+ {
+  "page": "york",
+  "i": 1,
+  "n": "The Shambles",
+  "lat": 53.9594,
+  "lng": -1.0802
+ },
+ {
+  "page": "york",
+  "i": 2,
+  "n": "Clifford's Tower",
+  "lat": 53.9558,
+  "lng": -1.0798
+ },
+ {
+  "page": "york",
+  "i": 3,
+  "n": "Ulusal Demiryolu Müzesi",
+  "lat": 53.9605,
+  "lng": -1.0968
+ },
+ {
+  "page": "york",
+  "i": 4,
+  "n": "Bootham Bar (surlar)",
+  "lat": 53.9621,
+  "lng": -1.0858
+ },
+ {
+  "page": "whitby",
+  "i": 0,
+  "n": "Whitby Manastırı",
+  "lat": 54.4885,
+  "lng": -0.6075
+ },
+ {
+  "page": "whitby",
+  "i": 1,
+  "n": "199 basamak",
+  "lat": 54.4892,
+  "lng": -0.6105
+ },
+ {
+  "page": "whitby",
+  "i": 2,
+  "n": "Balina kemiği kemeri",
+  "lat": 54.4888,
+  "lng": -0.6165
+ },
+ {
+  "page": "whitby",
+  "i": 3,
+  "n": "Goathland istasyonu",
+  "lat": 54.4003,
+  "lng": -0.7134
+ },
+ {
+  "page": "durham",
+  "i": 0,
+  "n": "Durham Katedrali",
+  "lat": 54.7735,
+  "lng": -1.5763
+ },
+ {
+  "page": "durham",
+  "i": 1,
+  "n": "Durham Kalesi",
+  "lat": 54.7752,
+  "lng": -1.5762
+ },
+ {
+  "page": "durham",
+  "i": 2,
+  "n": "Framwellgate Köprüsü",
+  "lat": 54.7765,
+  "lng": -1.5793
+ },
+ {
+  "page": "newcastle",
+  "i": 0,
+  "n": "Tyne Köprüsü",
+  "lat": 54.968,
+  "lng": -1.6064
+ },
+ {
+  "page": "newcastle",
+  "i": 1,
+  "n": "Gateshead Millennium Köprüsü",
+  "lat": 54.9698,
+  "lng": -1.5994
+ },
+ {
+  "page": "newcastle",
+  "i": 2,
+  "n": "Grey's Monument",
+  "lat": 54.9744,
+  "lng": -1.6134
+ },
+ {
+  "page": "newcastle",
+  "i": 3,
+  "n": "St James' Park",
+  "lat": 54.9756,
+  "lng": -1.6217
+ },
+ {
+  "page": "newcastle",
+  "i": 4,
+  "n": "Kuzeyin Meleği",
+  "lat": 54.9141,
+  "lng": -1.5895
+ },
+ {
+  "page": "hadrian",
+  "i": 0,
+  "n": "Housesteads Roma Kalesi",
+  "lat": 55.0132,
+  "lng": -2.3307
+ },
+ {
+  "page": "hadrian",
+  "i": 1,
+  "n": "Sycamore Gap",
+  "lat": 55.0034,
+  "lng": -2.3858
+ },
+ {
+  "page": "hadrian",
+  "i": 2,
+  "n": "Vindolanda",
+  "lat": 54.9913,
+  "lng": -2.3607
+ },
+ {
+  "page": "goller",
+  "i": 0,
+  "n": "Windermere (Bowness)",
+  "lat": 54.3632,
+  "lng": -2.9196
+ },
+ {
+  "page": "goller",
+  "i": 1,
+  "n": "Grasmere ve Dove Cottage",
+  "lat": 54.4566,
+  "lng": -3.0185
+ },
+ {
+  "page": "goller",
+  "i": 2,
+  "n": "Hill Top (Beatrix Potter)",
+  "lat": 54.3524,
+  "lng": -2.9715
+ },
+ {
+  "page": "goller",
+  "i": 3,
+  "n": "Derwentwater (Keswick)",
+  "lat": 54.5857,
+  "lng": -3.1405
+ },
+ {
+  "page": "goller",
+  "i": 4,
+  "n": "Scafell Pike",
+  "lat": 54.4542,
+  "lng": -3.2116
+ },
+ {
+  "page": "pub",
+  "i": 0,
+  "n": "The George Inn (Southwark)",
+  "lat": 51.5038,
+  "lng": -0.0912
+ },
+ {
+  "page": "spor",
+  "i": 0,
+  "n": "Wembley",
+  "lat": 51.556,
+  "lng": -0.2795
+ },
+ {
+  "page": "spor",
+  "i": 1,
+  "n": "Lord's",
+  "lat": 51.5294,
+  "lng": -0.1727
+ },
+ {
+  "page": "spor",
+  "i": 2,
+  "n": "Wimbledon",
+  "lat": 51.4343,
+  "lng": -0.2144
+ },
+ {
+  "page": "spor",
+  "i": 3,
+  "n": "Twickenham",
+  "lat": 51.456,
+  "lng": -0.3415
+ },
+ {
+  "page": "kraliyet",
+  "i": 0,
+  "n": "Windsor Kalesi",
+  "lat": 51.4839,
+  "lng": -0.6044
+ },
+ {
+  "page": "kraliyet",
+  "i": 1,
+  "n": "Buckingham Sarayı",
+  "lat": 51.5014,
+  "lng": -0.1419
+ }
+]

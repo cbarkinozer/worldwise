@@ -1,0 +1,90 @@
+{
+ "m_ney_akalin": {
+  "kind": "music",
+  "src": "https://cdn.freesound.org/previews/115/115615_43-hq.mp3",
+  "title": "Ney (Yavuz Akalın, İzmir 2011)",
+  "license": "CC BY 4.0",
+  "artist": "Xavier Serra (CompMusic), freesound.org",
+  "page": "https://freesound.org/people/xserra/sounds/115615/"
+ },
+ "m_baglama": {
+  "kind": "music",
+  "src": "https://cdn.freesound.org/previews/115/115227_43-hq.mp3",
+  "title": "Bağlama",
+  "license": "CC BY 4.0",
+  "artist": "Xavier Serra (CompMusic), freesound.org",
+  "page": "https://freesound.org/people/xserra/sounds/115227/"
+ },
+ "m_sufi_ayangil": {
+  "kind": "music",
+  "src": "https://cdn.freesound.org/previews/162/162204_43-hq.mp3",
+  "title": "Kanun, tanbur, rebab ve bendir (Ruhi Ayangil topluluğu, İstanbul 2012)",
+  "license": "CC BY 4.0",
+  "artist": "Xavier Serra (CompMusic), freesound.org",
+  "page": "https://freesound.org/people/xserra/sounds/162204/"
+ },
+ "m_kemence_guler": {
+  "kind": "music",
+  "src": "https://cdn.freesound.org/previews/126/126095_43-hq.mp3",
+  "title": "Klasik kemençe (Selim Güler, İstanbul Sazendeleri)",
+  "license": "CC BY 4.0",
+  "artist": "Xavier Serra (CompMusic), freesound.org",
+  "page": "https://freesound.org/people/xserra/sounds/126095/"
+ },
+ "m_davul_zurna": {
+  "kind": "music",
+  "src": "https://cdn.freesound.org/previews/351/351381_1648170-hq.mp3",
+  "title": "Düğünde davul zurna",
+  "license": "CC BY 4.0",
+  "artist": "klankbeeld, freesound.org",
+  "page": "https://freesound.org/people/klankbeeld/sounds/351381/"
+ },
+ "m_rize_kemence": {
+  "kind": "music",
+  "src": "https://archive.org/download/RizeliSadik-ErkekKadinOyunHavasi/ErkekKadinOyunHavasi.mp3",
+  "title": "Erkek Kadın Oyun Havası (Rizeli Sadık Aynacı, kemençe, 78'lik)",
+  "license": "Public domain",
+  "artist": "Rizeli Sadık; Internet Archive 78rpm",
+  "page": "https://archive.org/details/RizeliSadik-ErkekKadinOyunHavasi"
+ },
+ "m_kolbasti": {
+  "kind": "music",
+  "src": "https://archive.org/download/KolbastiOyunHavasi-OsmanGokce/KolbastiOyunHavasi-OsmanGokce.mp3",
+  "title": "Kolbastı Oyun Havası (Picoğlu Osman, ADK derlemesi, 78'lik)",
+  "license": "Public domain",
+  "artist": "Picoğlu Osman Gökçe; Internet Archive 78rpm",
+  "page": "https://archive.org/details/KolbastiOyunHavasi-OsmanGokce"
+ },
+ "m_giresun": {
+  "kind": "music",
+  "src": "https://archive.org/download/GiresunKarsilamasialtiniBozdurayim-BicogluOsman/GiresunKarsilamasi-BicogluOsman.mp3",
+  "title": "Giresun Karşılaması (Picoğlu Osman, kemençe, 78'lik)",
+  "license": "Public domain",
+  "artist": "Picoğlu Osman Gökçe; Internet Archive 78rpm",
+  "page": "https://archive.org/details/GiresunKarsilamasialtiniBozdurayim-BicogluOsman"
+ },
+ "m_harmandali": {
+  "kind": "music",
+  "src": "https://ia801409.us.archive.org/21/items/Harmandali-RecepEfendiCemalEfendi/Harmandali-RecepEfendiCemalEfendi.mp3",
+  "title": "Harmandalı zeybeği (İzmirli Recep Efendi santur, Küçük Cemal Efendi keman, 78'lik)",
+  "license": "Public domain",
+  "artist": "Recep Efendi, Cemal Efendi; Internet Archive 78rpm",
+  "page": "https://archive.org/details/Harmandali-RecepEfendiCemalEfendi"
+ },
+ "m_halay_agri": {
+  "kind": "music",
+  "src": "https://archive.org/download/HalayHavasiagriDagindanUctum-ZurnaciHalil/HalayAgriDagindanUctum-ZurnaciHalil.mp3",
+  "title": "Halay Havası: Ağrı Dağından Uçtum (Zurnacı Halil, davul zurna, 78'lik)",
+  "license": "Public domain",
+  "artist": "Zurnacı Halil; Internet Archive 78rpm",
+  "page": "https://archive.org/details/HalayHavasiagriDagindanUctum-ZurnaciHalil"
+ },
+ "m_mizmar_taksim": {
+  "kind": "music",
+  "src": "https://archive.org/download/ElHagIbrahimTaksimVictor67175/El_Hag_Ibrahim-Taksim-Victor-67175.mp3",
+  "title": "Taksim (El Hag Ibrahim, mizmar, Victor 67175, yaklaşık 1920)",
+  "license": "Public domain",
+  "artist": "El Hag Ibrahim; Internet Archive 78rpm",
+  "page": "https://archive.org/details/ElHagIbrahimTaksimVictor67175"
+ }
+}

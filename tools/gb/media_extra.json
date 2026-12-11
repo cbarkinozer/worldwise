@@ -1,0 +1,55 @@
+{
+ "gb_turkish_patrol": {
+  "kind": "music",
+  "src": "https://archive.org/download/78_the-turkish-patrol_black-dyke-mills-band-michaelis-ord-hume-arthur-q-pearce_gbia7002433b/THE%20TURKISH%20PATROL%20-%20BLACK%20DYKE%20MILLS%20BAND.mp3",
+  "title": "The Turkish Patrol (Michaelis, Ord Hume düzenlemesi) (1938)",
+  "license": "Kamu malı (78 devirlik plak)",
+  "artist": "Black Dyke Mills Band, Internet Archive",
+  "page": "https://archive.org/details/78_the-turkish-patrol_black-dyke-mills-band-michaelis-ord-hume-arthur-q-pearce_gbia7002433b",
+  "clean": true
+ },
+ "gb_seaside": {
+  "kind": "music",
+  "src": "https://archive.org/download/v3_4-reginald-dixon-at-the-organ-communityland-i-do-like-to-be-beside-the-sea/V3_%204%20-%20Reginald%20Dixon%20Organ%20-%20Communityland.mp3",
+  "title": "Communityland: I Do Like to Be Beside the Seaside (1932)",
+  "license": "Kamu malı (78 devirlik plak)",
+  "artist": "Reginald Dixon, Blackpool Tower orgu, Internet Archive",
+  "page": "https://archive.org/details/v3_4-reginald-dixon-at-the-organ-communityland-i-do-like-to-be-beside-the-sea",
+  "clean": true
+ },
+ "gb_folk_dances": {
+  "kind": "music",
+  "src": "https://archive.org/download/78_three-english-folk-dances-1-newcastle-2-heddon-of-fowsley-3-step-back_gordon-wo/E_203_Ho_5758ae.mp3",
+  "title": "Üç İngiliz halk dansı: Newcastle, Heddon of Fowsley, Step Back (1920)",
+  "license": "Kamu malı (78 devirlik plak)",
+  "artist": "Violet Gordon-Woodhouse (klavsen), Internet Archive",
+  "page": "https://archive.org/details/78_three-english-folk-dances-1-newcastle-2-heddon-of-fowsley-3-step-back_gordon-wo",
+  "clean": true
+ },
+ "gb_rowsome": {
+  "kind": "music",
+  "src": "https://archive.org/download/LeoRowsomeandHisIrishPipersBandTheLiverpoolTheCuckoosNest/Leo_Rowsome_and_His_Irish_Pipers_Band__The_Liverpool_The_Cuckoos_Nest.mp3",
+  "title": "The Liverpool / The Cuckoo's Nest (1937)",
+  "license": "Kamu malı (78 devirlik plak)",
+  "artist": "Leo Rowsome and His Irish Pipers Band, Internet Archive",
+  "page": "https://archive.org/details/LeoRowsomeandHisIrishPipersBandTheLiverpoolTheCuckoosNest",
+  "clean": true
+ },
+ "s_gull": {
+  "kind": "sound",
+  "src": "audio/s_gull.mp3",
+  "title": "XC707075 - European Herring Gull - Larus argentatus.mp3",
+  "license": "CC0",
+  "artist": "Sonothèque ADVL",
+  "page": "https://commons.wikimedia.org/wiki/File:XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3",
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5c/XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3"
+ },
+ "gb_last_post": {
+  "kind": "music",
+  "src": "https://archive.org/download/aporee_8813_10638/TheLastPost.mp3",
+  "title": "The Last Post (Menin Kapısı, Ypres, 2008)",
+  "license": "CC BY-SA 3.0",
+  "artist": "Thijs Geritz, radio aporee / Internet Archive",
+  "page": "https://archive.org/details/aporee_8813_10638"
+ }
+}

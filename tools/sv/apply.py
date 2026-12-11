@@ -1,11 +1,12 @@
-"""Write checked Street View panoramas (tools/sv/results.json) into the spots in data/pages-*.js:
+"""Write checked Street View panoramas (results.json in tools/sv/ or tools/<country>/sv/) into data/<country>/pages-*.js:
 svPano (Google panorama id), svLat/svLng (its position) and svHeading (camera turned toward the landmark).
-Usage: python tools/sv/apply.py
+Usage: python tools/sv/apply.py [country]   (default us)
 """
-import json, math, pathlib, re
+import json, math, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-HERE = pathlib.Path(__file__).resolve().parent
+CODE = sys.argv[1] if len(sys.argv) > 1 else "us"
+HERE = pathlib.Path(__file__).resolve().parent if CODE == "us" else pathlib.Path(__file__).resolve().parents[1] / CODE / "sv"
 
 
 def bearing(lat1, lng1, lat2, lng2):
@@ -23,7 +24,7 @@ def num(v):
 def main():
     results = json.loads((HERE / "results.json").read_text(encoding="utf-8"))
     spots = {f'{s["page"]}#{s["i"]}': s for s in json.loads((HERE / "spots.json").read_text(encoding="utf-8"))}
-    files = {f: f.read_text(encoding="utf-8") for f in sorted((ROOT / "data").glob("pages-*.js"))}
+    files = {f: f.read_text(encoding="utf-8") for f in sorted((ROOT / "data" / CODE).glob("pages-*.js"))}
     applied, missing = 0, []
     for key, r in results.items():
         if "pano" not in r:

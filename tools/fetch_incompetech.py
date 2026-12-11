@@ -1,13 +1,14 @@
 """Download modern instrumental tracks by Kevin MacLeod (incompetech.com, CC BY 4.0) into audio/,
-encode 64 kbps mono, max 95 s (pages fade music out at 90 s), and add credits to data/audio.js.
-Usage: python tools/fetch_incompetech.py "Title One" "Title Two" ...
+encode 64 kbps mono, max 95 s (pages fade music out at 90 s), and add credits to data/<country>/audio.js (--country=us default).
+Usage: python tools/fetch_incompetech.py [--country=tr] "Title One" "Title Two" ...   (default country: us)
 """
 import json, pathlib, re, subprocess, sys, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FFMPEG = r"C:\ffmpeg\ffmpeg-2024-09-12-git-504c1ffcd8-full_build\bin\ffmpeg.exe"
-AUDIO_JS = ROOT / "data" / "audio.js"
+COUNTRY = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--country=")), "us")
+AUDIO_JS = ROOT / "data" / COUNTRY / "audio.js"
 
 
 def key_for(title):
@@ -24,9 +25,9 @@ def fetch(title):
 
 
 def main():
-    t = AUDIO_JS.read_text(encoding="utf-8")
+    t = AUDIO_JS.read_text(encoding="utf-8") if AUDIO_JS.exists() else "window.AUDIO = {}"
     audio = json.loads(t[t.index("{"): t.rindex("}") + 1])
-    todo = [x for x in sys.argv[1:] if not (key_for(x) in audio and (ROOT / "audio" / f"{key_for(x)}.mp3").exists())]
+    todo = [x for x in sys.argv[1:] if not x.startswith("--") and not (key_for(x) in audio and (ROOT / "audio" / f"{key_for(x)}.mp3").exists())]
     with ThreadPoolExecutor(6) as pool:
         for title, tmp, code in pool.map(fetch, todo):
             key = key_for(title)

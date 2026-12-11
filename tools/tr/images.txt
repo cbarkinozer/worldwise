@@ -1,0 +1,159 @@
+# key|English Wikipedia article (lead image) or File:<Commons file name>
+tr_flag|Flag_of_Turkey
+bosphorus|Bosphorus
+taurus|Taurus_Mountains
+ararat|Mount_Ararat
+lake_van|Lake_Van
+tuz_golu|Lake_Tuz
+euphrates|Euphrates
+olive_grove|File:Olives Of Cunda.jpg
+tea_rize|File:Rize Tea Plantation 2005-jk.jpg
+steppe|File:Mt. Erciyes - Hacilar - panoramio.jpg
+harran_plain|File:Urfa-Harran Ovası 08 04 2004 Harran-Hauptkanal.jpg
+istanbul_cat|File:Old Istanbul Cat.jpg
+kangal|Kangal_Shepherd_Dog
+van_cat|Van_cat
+caretta|Loggerhead_sea_turtle
+alphabet_reform|File:Mustafa Kemal harf devriminde.jpg
+blue_mosque_interior|File:Interior of Sultan Ahmed Mosque, Istanbul, Turkey (Ank Kumar) 03.jpg
+gobeklitepe|Göbekli_Tepe
+catalhoyuk|Çatalhöyük
+seated_woman|Seated_Woman_of_Çatalhöyük
+hattusa|Hattusa
+troy|Troy
+gordion|Gordion
+lydian_coin|Croeseid
+van_fortress|Van_Fortress
+lycian_tombs|File:Lycian tombs on Dalyan - Turkey.jpg
+mausoleum|Mausoleum_at_Halicarnassus
+pergamon|Pergamon
+hagia_sophia|Hagia_Sophia
+hippodrome|Hippodrome_of_Constantinople
+basilica_cistern|Basilica_Cistern
+sultanhani|Sultan_Han
+divrigi|Great_Mosque_and_Hospital_of_Divriği
+mevlana_museum|Mevlana_Museum
+fatih_entry|Fall_of_Constantinople
+suleymaniye|Süleymaniye_Mosque
+topkapi|Topkapı_Palace
+selimiye|Selimiye_Mosque,_Edirne
+dolmabahce|Dolmabahçe_Palace
+haydarpasa|Haydarpaşa_railway_station
+gallipoli|Gallipoli_campaign
+great_offensive|Great_Offensive
+ataturk|Mustafa_Kemal_Atatürk
+anitkabir|Anıtkabir
+istanbul|Istanbul
+kadikoy_market|File:Kadıköy market stall, Istanbul.jpg
+blue_mosque|Sultan_Ahmed_Mosque
+istanbul_derby|Fenerbahçe–Galatasaray_rivalry
+simit|Simit
+grand_bazaar|Grand_Bazaar,_Istanbul
+spice_bazaar|Spice_Bazaar
+istiklal|İstiklal_Avenue
+tunel|Tünel
+kadikoy|Kadıköy
+princes_islands|Princes'_Islands
+canakkale_city|Çanakkale
+canakkale_memorial|Çanakkale_Martyrs'_Memorial
+bursa_grand_mosque|Bursa_Grand_Mosque
+koza_han|Koza_Han
+cumalikizik|Cumalıkızık
+karagoz|Karagöz_and_Hacivat
+iskender|İskender_kebap
+izmir_clock|İzmir_Clock_Tower
+kemeralti|Kemeraltı
+izmir_asansor|File:Izmir Asansör (October 2018).jpg
+alacati|Alaçatı
+izmir_kordon|File:Izmir Alsancak Kordon 4003.jpg
+boyoz|Boyoz
+ephesus|Ephesus
+kusadasi|Kuşadası
+didyma|Didyma
+miletus|Miletus
+aphrodisias|Aphrodisias
+pamukkale|Pamukkale
+bodrum|Bodrum
+bodrum_castle|Bodrum_Castle
+gulet|Gulet
+bodrum_houses|File:Bodrum 0002.jpg
+oludeniz|Ölüdeniz
+kayakoy|Kayaköy
+lycian_way|Lycian_Way
+kaputas|Kaputaş_Beach
+kekova|Kekova
+patara|Patara_(Lycia)
+st_nicholas|St._Nicholas_Church,_Demre
+chimaera|Yanartaş
+antalya_kaleici|Kaleiçi
+aspendos|Aspendos
+duden|Düden_Waterfalls
+side|Side,_Turkey
+yivli_minare|Yivli_Minaret
+whirling_dervishes|File:Whirling Dervishes in Konya.jpg
+karatay|Karatay_Madrasa
+etli_ekmek|Etli_ekmek
+anatolian_museum|File:Museum of Anatolian Civilizations 08.jpg
+ankara_castle|Ankara_Castle
+angora_cat|Turkish_Angora
+kocatepe|Kocatepe_Mosque
+kizilay|Kızılay_Square
+cappadocia_balloons|Cappadocia
+st_pierre|Church_of_Saint_Peter
+antioch_mosaic|Hatay_Archaeology_Museum
+kunefe|File:Turkish künefe and tea.jpg
+gypsy_girl|Gypsy_Girl_(mosaic)
+pistachio|Pistachio
+baklava|Baklava
+balikligol|File:Balıklıgöl, Urfa 2015.jpg
+harran|Harran
+ataturk_dam|File:Atatürk Dam.jpg
+cig_kofte|Çiğ_köfte
+mardin|Mardin
+deyrulzafaran|Mor_Hananyo_Monastery
+telkari|File:Midyat Silver Jewelry 1310249 Nevit.jpg
+dara|Dara_(Mesopotamia)
+diyarbakir_walls|Diyarbakır_Fortress
+ten_eyed_bridge|Dicle_Bridge
+akdamar|Cathedral_of_the_Holy_Cross,_Aghtamar
+ishak_pasha|Ishak_Pasha_Palace
+cifte_minareli|File:Erzurum Çifte Minareli Medrese 2016.jpg
+cag_kebab|Cağ_kebabı
+ani|Ani
+ayder|Ayder
+horon|Horon
+sumela|Sümela_Monastery
+uzungol|Uzungöl
+trabzon_hagia_sophia|Hagia_Sophia,_Trabzon
+kuymak|File:Kuymak in a sahan.jpg
+turkish_tea|Turkish_tea
+kahvehane|File:Tavla Oynayan Amcalar.jpg
+tavla|File:Tavla oynayan kadınlar, Serik - Women playing backgammon in Turkey.jpg
+turkish_breakfast|Turkish_breakfast
+menemen|Menemen_(food)
+gozleme|Gözleme
+lokanta|File:Istanbul photos by J.Lubbock 2015 882.jpg
+meyhane|Meyhane
+doner|Doner_kebab
+lentil_soup|Lentil_soup
+intercity_bus|File:Esenler Bus Terminus, Istanbul.jpg
+dolmus|Dolmuş
+yht|High-speed_rail_in_Turkey
+istanbul_ferry|Şehir_Hatları
+istanbul_airport|Istanbul_Airport
+turkish_market|File:Shopping the Kadıköy Market (6418910915).jpg
+volleyball_tr|File:Turkey women's volleyball are the winners of the 2015 European Games.jpg
+kirkpinar|Kırkpınar
+baglama|Bağlama
+ney|Ney
+mehter|Mehter
+baris_manco|File:Statue of Barış Manço at Karşıyaka.jpg
+hamam|Turkish_bath
+nazar|Nazar_(amulet)
+henna_night|File:Kına Gecesi.JPG
+tbmm|File:Building of the Grand National Assembly of Turkey.jpg
+samsun|SS_Bandırma
+dumlupinar|Battle_of_Dumlupınar
+cumhuriyet|Republic_Day_(Turkey)
+korea_brigade|File:Turkish Brigade of the US 25th Infantry Division.jpg
+habib_neccar|File:Habib-i Neccar Mosque Antakya.jpg

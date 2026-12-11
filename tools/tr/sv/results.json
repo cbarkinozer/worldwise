@@ -1,0 +1,1080 @@
+{
+ "roma-bizans#0": {
+  "pano": "YFQjFF6aACgSCaMrP6vgCA",
+  "lat": 41.0087058,
+  "lng": 28.9785436,
+  "road": "unclassified",
+  "d": 139,
+  "label": "1 Alemdar Cd.",
+  "tried": 1
+ },
+ "roma-bizans#2": {
+  "pano": "WID0y021a50yUn7UaCDzKQ",
+  "lat": 41.0059369,
+  "lng": 28.9743769,
+  "road": "living_street",
+  "d": 80,
+  "label": "3 Terzihane Sok.",
+  "tried": 1
+ },
+ "roma-bizans#1": {
+  "pano": "bkciNcQy2uilhRGq33j0pg",
+  "lat": 41.0096037,
+  "lng": 28.9771404,
+  "road": "service",
+  "d": 128,
+  "label": "11 Salkım Söğüt Sk.",
+  "tried": 4
+ },
+ "roma-bizans#4": {
+  "pano": "3Wzs7tDAc7anCHY7w4shzQ",
+  "lat": 41.0308681,
+  "lng": 28.9386223,
+  "road": "residential",
+  "d": 43,
+  "label": "37 Kariye Bostanı Sk.",
+  "tried": 4
+ },
+ "fetih#0": {
+  "pano": "tBV2vkfmdazIgeP8lCdodg",
+  "lat": 41.0842748,
+  "lng": 29.0553557,
+  "road": "residential",
+  "d": 77,
+  "label": "Aşiyan Yolu",
+  "tried": 2
+ },
+ "roma-bizans#3": {
+  "pano": "vCYBz3wbNdLL4BcevZp0gg",
+  "lat": 41.0193225,
+  "lng": 28.924782,
+  "road": "ring",
+  "d": 140,
+  "label": "Turgut Özal Millet Cd.",
+  "tried": 33
+ },
+ "fetih#1": {
+  "pano": "OKWKvYIZvDcvBQRaS_5QUg",
+  "lat": 41.0208761,
+  "lng": 28.9494466,
+  "road": "ring",
+  "d": 140,
+  "label": "3 Haliç Cd.",
+  "tried": 31
+ },
+ "fetih#2": {
+  "pano": "vCYBz3wbNdLL4BcevZp0gg",
+  "lat": 41.0193225,
+  "lng": 28.924782,
+  "road": "ring",
+  "d": 140,
+  "label": "Turgut Özal Millet Cd.",
+  "tried": 33
+ },
+ "canakkale-savasi#1": {
+  "none": true,
+  "tried": 46
+ },
+ "canakkale-savasi#3": {
+  "pano": "YuYVuXfoHM7XXJDrW9tXJg",
+  "lat": 40.147206,
+  "lng": 26.3786834,
+  "road": "tertiary",
+  "d": 220,
+  "label": "4 Çarşı Cd.",
+  "tried": 5
+ },
+ "canakkale-savasi#0": {
+  "none": true,
+  "tried": 46
+ },
+ "kurtulus#1": {
+  "pano": "DnRdwlW4j6SFi6FTdLTCng",
+  "lat": 39.9413678,
+  "lng": 32.853264,
+  "road": "secondary",
+  "d": 19,
+  "label": "4 Cumhuriyet Cd.",
+  "tried": 1
+ },
+ "canakkale-savasi#2": {
+  "none": true,
+  "tried": 46
+ },
+ "cumhuriyet#1": {
+  "pano": "gRtBYWzt1o1T7Qqb_WAtMg",
+  "lat": 39.9402561,
+  "lng": 32.8530413,
+  "road": "residential",
+  "d": 5,
+  "label": "1 İnebolu Sk.",
+  "tried": 1
+ },
+ "istanbul#0": {
+  "pano": "eINnGQMIZiXiKDXpinLnsw",
+  "lat": 41.0255246,
+  "lng": 28.9742376,
+  "road": "residential",
+  "d": 9,
+  "label": "2 Camekan Sk.",
+  "tried": 2
+ },
+ "istanbul#1": {
+  "pano": "pJz8yFEDG3ZKoWF-ObGxTQ",
+  "lat": 41.0216813,
+  "lng": 29.0066892,
+  "road": "primary",
+  "d": 224,
+  "label": "24 Harem Sahil Yolu Cd.",
+  "tried": 1
+ },
+ "istanbul#2": {
+  "pano": "N6HiS_QARUcitoPEUzM6Ew",
+  "lat": 41.0485234,
+  "lng": 29.0265299,
+  "road": "primary",
+  "d": 140,
+  "label": "16 Muallim Naci Cd.",
+  "tried": 4
+ },
+ "istanbul#3": {
+  "pano": "JEwPN6PZGXsnTuci8BagTg",
+  "lat": 41.0176395,
+  "lng": 28.9713736,
+  "road": "primary",
+  "d": 95,
+  "label": "2 Ragıp Gümüşpala Cd.",
+  "tried": 3
+ },
+ "istanbul#4": {
+  "pano": "DhkVYsDnfii38RmIqehh8w",
+  "lat": 41.0294811,
+  "lng": 28.9479783,
+  "road": "residential",
+  "d": 0,
+  "label": "6 Usturumca Sk.",
+  "tried": 1
+ },
+ "tarihi-yarimada#0": {
+  "pano": "YFQjFF6aACgSCaMrP6vgCA",
+  "lat": 41.0087058,
+  "lng": 28.9785436,
+  "road": "unclassified",
+  "d": 139,
+  "label": "1 Alemdar Cd.",
+  "tried": 1
+ },
+ "tarihi-yarimada#1": {
+  "pano": "5FKxwsjeb3eXWEvbUmQZVg",
+  "lat": 41.0047267,
+  "lng": 28.9761589,
+  "road": "living_street",
+  "d": 91,
+  "label": "12 Tavukhane Sk.",
+  "tried": 2
+ },
+ "cumhuriyet#0": {
+  "none": true,
+  "tried": 46
+ },
+ "tarihi-yarimada#3": {
+  "pano": "yvS1PdjV-lo60xMDB_YdyA",
+  "lat": 41.0116388,
+  "lng": 28.9659964,
+  "road": "secondary",
+  "d": 200,
+  "label": "Fuatpaşa Cad.",
+  "tried": 1
+ },
+ "tarihi-yarimada#4": {
+  "pano": "t8fy3wjHoaD28YyyLAdFaw",
+  "lat": 41.0166716,
+  "lng": 28.9645441,
+  "road": "living_street",
+  "d": 74,
+  "label": "89 Mimar Sinan Cd.",
+  "tried": 1
+ },
+ "tarihi-yarimada#5": {
+  "pano": "F5xDs-_7Cdl6ENvDo4rfuA",
+  "lat": 41.0169474,
+  "lng": 28.9696063,
+  "road": "living_street",
+  "d": 96,
+  "label": "49 Hasırcılar Cd.",
+  "tried": 2
+ },
+ "bogaz#2": {
+  "pano": "qmri0s97dq8v1kqGrNwiLg",
+  "lat": 41.077149,
+  "lng": 29.0433584,
+  "road": "service",
+  "d": 6,
+  "label": "18 Cevdet Paşa Cd.",
+  "tried": 1
+ },
+ "tarihi-yarimada#2": {
+  "none": true,
+  "tried": 46
+ },
+ "kurtulus#0": {
+  "none": true,
+  "tried": 46
+ },
+ "bogaz#1": {
+  "pano": "tBV2vkfmdazIgeP8lCdodg",
+  "lat": 41.0842748,
+  "lng": 29.0553557,
+  "road": "residential",
+  "d": 77,
+  "label": "Aşiyan Yolu",
+  "tried": 2
+ },
+ "beyoglu-kadikoy#0": {
+  "pano": "2HctiKbCsyQ5jl6o2ejGMw",
+  "lat": 41.0328558,
+  "lng": 28.9773902,
+  "road": "residential",
+  "d": 83,
+  "label": "7 Ara Güler Sok.",
+  "tried": 3
+ },
+ "beyoglu-kadikoy#1": {
+  "pano": "Qa0iAFLKxAx1429zCv-BhQ",
+  "lat": 41.0366597,
+  "lng": 28.9852569,
+  "road": "secondary",
+  "d": 47,
+  "label": "5 Sıraselviler Cd.",
+  "tried": 1
+ },
+ "beyoglu-kadikoy#2": {
+  "pano": "SzoX8ADi5zP8CJ0j8vX7xA",
+  "lat": 41.0232661,
+  "lng": 28.9767449,
+  "road": "residential",
+  "d": 9,
+  "label": "10 Kölemen Sk.",
+  "tried": 1
+ },
+ "beyoglu-kadikoy#3": {
+  "pano": "YFkhJMR5tH3Fsx8pzaUwcg",
+  "lat": 40.990423,
+  "lng": 29.0253793,
+  "road": "pedestrian",
+  "d": 10,
+  "label": "56 Yasa Cd.",
+  "tried": 1
+ },
+ "beyoglu-kadikoy#4": {
+  "pano": "dljUSQy0lVQIMrmo4139Kw",
+  "lat": 40.9810369,
+  "lng": 29.0260939,
+  "road": "residential",
+  "d": 6,
+  "label": "48 Şair Nefi Sk.",
+  "tried": 1
+ },
+ "beyoglu-kadikoy#5": {
+  "pano": "gFDuj9G_11btPSZIvOHiUA",
+  "lat": 40.8714881,
+  "lng": 29.127171,
+  "road": "residential",
+  "d": 31,
+  "label": "21 Lalahatun Sk",
+  "tried": 1
+ },
+ "bogaz#0": {
+  "none": true,
+  "tried": 46
+ },
+ "canakkale#1": {
+  "pano": "WOmyACKtes0FYNY9yhmt2w",
+  "lat": 40.1504007,
+  "lng": 26.4022663,
+  "road": "primary",
+  "d": 100,
+  "label": "10 Cumhuriyet Blv.",
+  "tried": 6
+ },
+ "canakkale#0": {
+  "none": true,
+  "tried": 46
+ },
+ "canakkale#3": {
+  "pano": "YuYVuXfoHM7XXJDrW9tXJg",
+  "lat": 40.147206,
+  "lng": 26.3786834,
+  "road": "tertiary",
+  "d": 220,
+  "label": "4 Çarşı Cd.",
+  "tried": 5
+ },
+ "bursa#0": {
+  "pano": "zt76bLUtCu26nYJ0X8du5w",
+  "lat": 40.183523,
+  "lng": 29.0618563,
+  "road": "primary",
+  "d": 52,
+  "label": "91 Atatürk Cd.",
+  "tried": 1
+ },
+ "bursa#1": {
+  "pano": "FZxdopkDGi28n6PIfYGKVA",
+  "lat": 40.1833708,
+  "lng": 29.0640037,
+  "road": "primary",
+  "d": 25,
+  "label": "57 Atatürk Cd.",
+  "tried": 1
+ },
+ "bursa#2": {
+  "pano": "PMOFjhivgXwgL1cOOvBgcw",
+  "lat": 40.1816638,
+  "lng": 29.0742904,
+  "road": "secondary",
+  "d": 2,
+  "label": "1. Yeşil Cd.",
+  "tried": 1
+ },
+ "bursa#3": {
+  "pano": "xc-Z1pMNpty-IECoY7YJlg",
+  "lat": 40.1759513,
+  "lng": 29.1720686,
+  "road": "living_street",
+  "d": 8,
+  "label": "Eğre Sokak",
+  "tried": 1
+ },
+ "bursa#4": {
+  "pano": "8Iliy1UEDqGlw9diebEyRw",
+  "lat": 40.1882537,
+  "lng": 29.0581302,
+  "road": "primary",
+  "d": 32,
+  "label": "37 Ahmet Hamdi Tanpınar Cd.",
+  "tried": 1
+ },
+ "izmir#0": {
+  "pano": "ibYAT_UYbM-j75au9qU6RQ",
+  "lat": 38.4191906,
+  "lng": 27.1279673,
+  "road": "primary",
+  "d": 73,
+  "label": "Mustafa Kemal Sahil Blv.",
+  "tried": 1
+ },
+ "izmir#1": {
+  "pano": "x3vK_BUFuGYi0oGD-LKM-g",
+  "lat": 38.4181345,
+  "lng": 27.1320741,
+  "road": "living_street",
+  "d": 20,
+  "label": "105 Anafartalar Cd.",
+  "tried": 1
+ },
+ "izmir#2": {
+  "pano": "XFmpIuDe5YX8X1ftGq036A",
+  "lat": 38.4379343,
+  "lng": 27.1413993,
+  "road": "residential",
+  "d": 34,
+  "label": "308 Atatürk Cd.",
+  "tried": 1
+ },
+ "izmir#3": {
+  "pano": "A4_2P9tu7otxl4uXzOquzg",
+  "lat": 38.4107223,
+  "lng": 27.1235604,
+  "road": "residential",
+  "d": 6,
+  "label": "13 350/1. Sk.",
+  "tried": 1
+ },
+ "izmir#4": {
+  "pano": "gipeonkOKQ-2LtLS4tgvPQ",
+  "lat": 38.2818317,
+  "lng": 26.3751775,
+  "road": "residential",
+  "d": 23,
+  "label": "17 2020. Sk.",
+  "tried": 2
+ },
+ "efes#0": {
+  "none": true,
+  "tried": 46
+ },
+ "efes#1": {
+  "none": true,
+  "tried": 45
+ },
+ "bogaz#3": {
+  "none": true,
+  "tried": 46
+ },
+ "canakkale#2": {
+  "none": true,
+  "tried": 46
+ },
+ "efes#4": {
+  "pano": "93_A72n9S0RVLz3k4cfmlQ",
+  "lat": 37.9439276,
+  "lng": 27.4327063,
+  "road": "tertiary",
+  "d": 31,
+  "label": "Şirince Köyü İç Yolu",
+  "tried": 3
+ },
+ "efes#2": {
+  "pano": "30Z6kW9CJlBC5fQN0J8bkw",
+  "lat": 37.9512683,
+  "lng": 27.3659099,
+  "road": "ring",
+  "d": 250,
+  "label": "38 Antony Kallinger Cd.",
+  "tried": 40
+ },
+ "aydin#1": {
+  "pano": "bSKblfVQEB2HAiXfqRTkbw",
+  "lat": 37.3857416,
+  "lng": 27.2558697,
+  "road": "living_street",
+  "d": 80,
+  "label": "44 Özgürlük Cd.",
+  "tried": 2
+ },
+ "efes#3": {
+  "none": true,
+  "tried": 46
+ },
+ "aydin#2": {
+  "none": true,
+  "tried": 46
+ },
+ "aydin#4": {
+  "pano": "qceNBjFa-Uy_EqPS-17qag",
+  "lat": 37.7142878,
+  "lng": 28.7235931,
+  "road": "trunk",
+  "d": 605,
+  "label": "Kuyucak Tavas Yolu",
+  "tried": 5
+ },
+ "pamukkale#0": {
+  "pano": "nEhc4_Be0231f07edFJ73Q",
+  "lat": 37.9192169,
+  "lng": 29.1205347,
+  "road": "secondary",
+  "d": 132,
+  "label": "69 Memet Akif Ersoy Blv.",
+  "tried": 1
+ },
+ "pamukkale#1": {
+  "none": true,
+  "tried": 44
+ },
+ "aydin#0": {
+  "pano": "lsxfJ5UtsTU0MCsL97kqqA",
+  "lat": 37.8611625,
+  "lng": 27.2520326,
+  "road": "ring",
+  "d": 250,
+  "label": "37 Güvercinada Cd.",
+  "tried": 44
+ },
+ "pamukkale#2": {
+  "none": true,
+  "tried": 44
+ },
+ "bodrum#1": {
+  "pano": "lomvNfWAVXfhWZuMIj4Czg",
+  "lat": 37.0381955,
+  "lng": 27.4239568,
+  "road": "secondary",
+  "d": 22,
+  "label": "130 Turgut Reis Cd.",
+  "tried": 1
+ },
+ "bodrum#2": {
+  "pano": "7jl8hCVjDBm6KCSKkNTGMA",
+  "lat": 37.0362793,
+  "lng": 27.4242419,
+  "road": "secondary",
+  "d": 86,
+  "label": "118 Neyzen Tevfik Cd.",
+  "tried": 1
+ },
+ "bodrum#3": {
+  "pano": "ZbItluKsu9PYCO8Wbs-iUw",
+  "lat": 37.0565044,
+  "lng": 27.2361742,
+  "road": "secondary",
+  "d": 263,
+  "label": "10 Kardak Sk.",
+  "tried": 3
+ },
+ "bodrum#0": {
+  "none": true,
+  "tried": 46
+ },
+ "fethiye#1": {
+  "none": true,
+  "tried": 46
+ },
+ "fethiye#2": {
+  "pano": "py9xEawP3P6NdlBkUeemqw",
+  "lat": 36.619553,
+  "lng": 29.1230787,
+  "road": "residential",
+  "d": 116,
+  "label": "57 122. Sk.",
+  "tried": 1
+ },
+ "fethiye#3": {
+  "pano": "wh4y2Xl50dn1qRchhjNbbw",
+  "lat": 36.8319118,
+  "lng": 28.638183,
+  "road": "living_street",
+  "d": 18,
+  "label": "Sevgi Yolu Sk.",
+  "tried": 1
+ },
+ "fethiye#0": {
+  "none": true,
+  "tried": 43
+ },
+ "kas#0": {
+  "pano": "n9uIO4dnFXIkrd3yG32djw",
+  "lat": 36.2294351,
+  "lng": 29.4486019,
+  "road": "trunk",
+  "d": 55,
+  "label": "Antalya Fethiye Yolu",
+  "tried": 1
+ },
+ "aydin#3": {
+  "none": true,
+  "tried": 46
+ },
+ "kas#1": {
+  "pano": "s12PLZdAPMb2sUzkBbdZZw",
+  "lat": 36.1999433,
+  "lng": 29.6379146,
+  "road": "secondary",
+  "d": 6,
+  "label": "2 Süleyman Çavuş Cd.",
+  "tried": 1
+ },
+ "kas#3": {
+  "none": true,
+  "tried": 46
+ },
+ "kas#2": {
+  "none": true,
+  "tried": 46
+ },
+ "kas#4": {
+  "pano": "wxEZWzGBbY8Hceh8Ej24Lw",
+  "lat": 36.2438861,
+  "lng": 29.9840117,
+  "road": "tertiary",
+  "d": 90,
+  "label": "Kolcular Sk.",
+  "tried": 4
+ },
+ "antalya#0": {
+  "pano": "eM8AoenHWIwr2C6nTmRz-g",
+  "lat": 36.8872977,
+  "lng": 30.7045654,
+  "road": "residential",
+  "d": 60,
+  "label": "55 Cumhuriyet Cd.",
+  "tried": 1
+ },
+ "antalya#1": {
+  "pano": "8FBxTkrUw9OtsyWPoP6k-g",
+  "lat": 36.8853864,
+  "lng": 30.7080726,
+  "road": "residential",
+  "d": 20,
+  "label": "38 İmaret Sk.",
+  "tried": 1
+ },
+ "antalya#2": {
+  "pano": "lOB4hv53Fa7_XDgRerCL0Q",
+  "lat": 36.8529951,
+  "lng": 30.7813032,
+  "road": "tertiary",
+  "d": 65,
+  "label": "7 2070. Sk.",
+  "tried": 1
+ },
+ "antalya#3": {
+  "pano": "f7I3xluJ7uXVvrO7PLIiXA",
+  "lat": 36.8653698,
+  "lng": 30.6397052,
+  "road": "secondary",
+  "d": 51,
+  "label": "Belediye Cd.",
+  "tried": 1
+ },
+ "antalya#4": {
+  "pano": "ZZnI1me-Bwzy6LJKJfa_ZA",
+  "lat": 36.9386263,
+  "lng": 31.1726898,
+  "road": "secondary",
+  "d": 51,
+  "label": "10 Aspendos Yolu",
+  "tried": 1
+ },
+ "antalya#5": {
+  "pano": "7TaSqNOVvoyJ7szUpbR4yQ",
+  "lat": 36.7649501,
+  "lng": 31.3879806,
+  "road": "residential",
+  "d": 5,
+  "label": "19 Nergiz Sk.",
+  "tried": 1
+ },
+ "konya#0": {
+  "pano": "JHYqNQLKq-qUWE3FyZsABw",
+  "lat": 37.8716039,
+  "lng": 32.5049785,
+  "road": "residential",
+  "d": 89,
+  "label": "1 Amil Çelebi Sk.",
+  "tried": 2
+ },
+ "konya#1": {
+  "pano": "cFwKfw09YqheVJuEB559Sg",
+  "lat": 37.8738661,
+  "lng": 32.4936876,
+  "road": "primary",
+  "d": 70,
+  "label": "25 Alaaddin Blv.",
+  "tried": 1
+ },
+ "konya#2": {
+  "pano": "y-ZsvvngobNfAj1HS4yF4Q",
+  "lat": 37.8747887,
+  "lng": 32.4960765,
+  "road": "residential",
+  "d": 33,
+  "label": "16 19 Mayıs Sk.",
+  "tried": 1
+ },
+ "fethiye#4": {
+  "none": true,
+  "tried": 46
+ },
+ "ankara#0": {
+  "none": true,
+  "tried": 46
+ },
+ "ankara#1": {
+  "pano": "CVsKspKHxZFHejRIunXRbQ",
+  "lat": 39.9409695,
+  "lng": 32.8635185,
+  "road": "residential",
+  "d": 44,
+  "label": "Karaman Sk.",
+  "tried": 5
+ },
+ "ankara#2": {
+  "pano": "UYyfBKZafRHKjpQxu8_JbQ",
+  "lat": 39.9385916,
+  "lng": 32.8623709,
+  "road": "residential",
+  "d": 27,
+  "label": "3 Gözcü Sk.",
+  "tried": 1
+ },
+ "ankara#3": {
+  "pano": "KRcf-aSG4eXjVlvbDazmmg",
+  "lat": 39.9338241,
+  "lng": 32.863986,
+  "road": "primary",
+  "d": 21,
+  "label": "85 Talatpaşa Blv",
+  "tried": 1
+ },
+ "ankara#4": {
+  "pano": "D92EqsvgNR0rw7vHHFYUjA",
+  "lat": 39.9167347,
+  "lng": 32.8598409,
+  "road": "secondary",
+  "d": 17,
+  "label": "Bankacı Sk.",
+  "tried": 1
+ },
+ "kas#5": {
+  "none": true,
+  "tried": 46
+ },
+ "kapadokya#0": {
+  "none": true,
+  "tried": 44
+ },
+ "kapadokya#1": {
+  "pano": "1Ad3_qQiBhJyZcq_sq1UQQ",
+  "lat": 38.6297612,
+  "lng": 34.8038278,
+  "road": "residential",
+  "d": 30,
+  "label": "10 Karlık Sk.",
+  "tried": 1
+ },
+ "konya#3": {
+  "none": true,
+  "tried": 46
+ },
+ "kapadokya#3": {
+  "pano": "R9qaq4-bgYCvNWO4fu_cQA",
+  "lat": 38.3740736,
+  "lng": 34.735037,
+  "road": "residential",
+  "d": 6,
+  "label": "10 Eski Cami Sk.",
+  "tried": 1
+ },
+ "kapadokya#4": {
+  "pano": "I--vH8qhaeGKGdT8C0aBuA",
+  "lat": 38.7149495,
+  "lng": 34.8467652,
+  "road": "residential",
+  "d": 22,
+  "label": "6 601. Sk.",
+  "tried": 1
+ },
+ "hatay#0": {
+  "pano": "YoZfa2rOcyPfyEVI1S1pNA",
+  "lat": 36.2113861,
+  "lng": 36.1773401,
+  "road": "residential",
+  "d": 36,
+  "label": "11 Senpiyer Cd.",
+  "tried": 1
+ },
+ "hatay#1": {
+  "pano": "lHsaR_KFwvGJQVCTypHMjg",
+  "lat": 36.2044146,
+  "lng": 36.1612078,
+  "road": "residential",
+  "d": 12,
+  "label": "16 Kanatlı Cd.",
+  "tried": 1
+ },
+ "hatay#2": {
+  "pano": "FUJwBdstz7RTayGIhRx41A",
+  "lat": 36.2028686,
+  "lng": 36.1599529,
+  "road": "secondary",
+  "d": 18,
+  "label": "2 Cumhuriyet Cd.",
+  "tried": 1
+ },
+ "ankara#5": {
+  "none": true,
+  "tried": 46
+ },
+ "gaziantep#0": {
+  "pano": "auF9pGUCD6M9eUcHaD11mQ",
+  "lat": 37.065496,
+  "lng": 37.3834178,
+  "road": "service",
+  "d": 63,
+  "label": "Kale Altı Çarşısı Sk.",
+  "tried": 1
+ },
+ "gaziantep#1": {
+  "pano": "15UuwQijfm7zC61eRe0elA",
+  "lat": 37.0794341,
+  "lng": 37.3838962,
+  "road": "residential",
+  "d": 28,
+  "label": "17 Daryaka Sk.",
+  "tried": 1
+ },
+ "gaziantep#2": {
+  "pano": "2XJIDbBK4-B4S0ZWmzhZcg",
+  "lat": 37.0630185,
+  "lng": 37.382508,
+  "road": "residential",
+  "d": 3,
+  "label": "10 Hasandai Sk.",
+  "tried": 1
+ },
+ "hatay#3": {
+  "none": true,
+  "tried": 46
+ },
+ "kapadokya#2": {
+  "none": true,
+  "tried": 46
+ },
+ "sanliurfa#0": {
+  "pano": "TYq6ThWiw5YfNQMo7xHimQ",
+  "lat": 37.1490918,
+  "lng": 38.7836208,
+  "road": "secondary",
+  "d": 27,
+  "label": "153 Haleplibahçe Cd.",
+  "tried": 1
+ },
+ "sanliurfa#1": {
+  "pano": "NWUKmvNQZHICiXDu3NRPzA",
+  "lat": 37.1480712,
+  "lng": 38.7860101,
+  "road": "ring",
+  "d": 140,
+  "label": "32 Balıklı Göl Cd.",
+  "tried": 31
+ },
+ "gaziantep#3": {
+  "none": true,
+  "tried": 44
+ },
+ "sanliurfa#3": {
+  "none": true,
+  "tried": 45
+ },
+ "sanliurfa#2": {
+  "none": true,
+  "tried": 46
+ },
+ "mardin#0": {
+  "pano": "Gh6Cv1zw4fJAX-9QcN1LKg",
+  "lat": 37.3129226,
+  "lng": 40.733865,
+  "road": "secondary",
+  "d": 45,
+  "label": "407 1. Cadde",
+  "tried": 1
+ },
+ "mardin#3": {
+  "pano": "L9ttn3TsiNUGtWJapFYqfA",
+  "lat": 37.4181295,
+  "lng": 41.3380605,
+  "road": "residential",
+  "d": 16,
+  "label": "9 1163. Sk.",
+  "tried": 2
+ },
+ "mardin#4": {
+  "pano": "-2fReOJSKGipKqfxZzJ3lg",
+  "lat": 37.1775113,
+  "lng": 40.9471824,
+  "road": "secondary",
+  "d": 389,
+  "label": "Dara Yolu",
+  "tried": 1
+ },
+ "diyarbakir#0": {
+  "pano": "1Ina5AhVQ78sBkest533TA",
+  "lat": 37.9106989,
+  "lng": 40.2358257,
+  "road": "residential",
+  "d": 39,
+  "label": "13 Çulcular Sk.",
+  "tried": 1
+ },
+ "diyarbakir#1": {
+  "pano": "kHxV02wH5ckwlz3c5gYEeA",
+  "lat": 37.910913,
+  "lng": 40.2368903,
+  "road": "tertiary",
+  "d": 12,
+  "label": "4 Yenikapı Sk.",
+  "tried": 2
+ },
+ "diyarbakir#2": {
+  "pano": "9zcYC51Cmwk1l2GDBf4wrw",
+  "lat": 37.9164882,
+  "lng": 40.2365518,
+  "road": "secondary",
+  "d": 27,
+  "label": "Gazi Cd.",
+  "tried": 1
+ },
+ "diyarbakir#4": {
+  "pano": "NUAlqdY_4PYP7ybxIPGd8g",
+  "lat": 37.9090025,
+  "lng": 40.2411992,
+  "road": "residential",
+  "d": 16,
+  "label": "39 Merhali 1. Sk.",
+  "tried": 1
+ },
+ "mardin#2": {
+  "none": true,
+  "tried": 46
+ },
+ "sanliurfa#4": {
+  "none": true,
+  "tried": 46
+ },
+ "mardin#1": {
+  "pano": "3nwT8lSTVgfAOQwJC9Wg0w",
+  "lat": 37.3109036,
+  "lng": 40.736175,
+  "road": "residential",
+  "d": 91,
+  "label": "Menemen 136 Sk.",
+  "tried": 2
+ },
+ "van#0": {
+  "pano": "gQPflkic95PmRPboXylYpg",
+  "lat": 38.5052806,
+  "lng": 43.3432667,
+  "road": "residential",
+  "d": 247,
+  "label": "9 E. Erzurum Yolu 7. Sk.",
+  "tried": 6
+ },
+ "van#1": {
+  "none": true,
+  "tried": 44
+ },
+ "van#2": {
+  "none": true,
+  "tried": 42
+ },
+ "erzurum#0": {
+  "pano": "i2pbJBw4BW6rWxFsi9dVxw",
+  "lat": 39.9040179,
+  "lng": 41.2780913,
+  "road": "residential",
+  "d": 51,
+  "label": "11 1. Hurşitbey Sk.",
+  "tried": 1
+ },
+ "erzurum#1": {
+  "pano": "-wSdD-Py-HRKGQ5HPl3gtg",
+  "lat": 39.9020315,
+  "lng": 41.2798091,
+  "road": "tertiary",
+  "d": 16,
+  "label": "32 Palandöken Cd.",
+  "tried": 1
+ },
+ "erzurum#2": {
+  "pano": "9cQ2OwXJ2DtLJsPCYssLAw",
+  "lat": 39.9049732,
+  "lng": 41.2731606,
+  "road": "residential",
+  "d": 12,
+  "label": "1 Kemalağa Sk.",
+  "tried": 1
+ },
+ "van#3": {
+  "pano": "4NvTDUFzy18R44APuwLV-w",
+  "lat": 39.5197926,
+  "lng": 44.1255593,
+  "road": "ring",
+  "d": 250,
+  "label": "60 İshak Paşa Sk.",
+  "tried": 45
+ },
+ "rize#0": {
+  "pano": "6K0Ud7FnxsubagwJj9AcCA",
+  "lat": 40.9523422,
+  "lng": 41.1019473,
+  "road": "secondary",
+  "d": 76,
+  "label": "29 Şht. Binbaşı Ömer Aktuğ Cd.",
+  "tried": 1
+ },
+ "erzurum#3": {
+  "none": true,
+  "tried": 46
+ },
+ "rize#2": {
+  "pano": "nw1HcnTeCWSmsTlGZwVFVQ",
+  "lat": 41.0169696,
+  "lng": 40.5150903,
+  "road": "tertiary",
+  "d": 6,
+  "label": "56 Yan Sk.",
+  "tried": 1
+ },
+ "rize#3": {
+  "pano": "hzjnbx5kyBNxp1T6HJgKyA",
+  "lat": 41.047029,
+  "lng": 41.0044337,
+  "road": "unclassified",
+  "d": 6,
+  "label": "Topluca Köyü Yolu",
+  "tried": 1
+ },
+ "trabzon#0": {
+  "pano": "URlOwFUinR4IT_Ac454k9g",
+  "lat": 40.6888365,
+  "lng": 39.6597481,
+  "road": "unclassified",
+  "d": 193,
+  "label": "Maçka Yolu",
+  "tried": 6
+ },
+ "trabzon#1": {
+  "pano": "Q29AJpXOtx0neD-z_m2RAQ",
+  "lat": 40.6196057,
+  "lng": 40.2900885,
+  "road": "tertiary",
+  "d": 65,
+  "label": "Uzungöl Bucağı Yolu",
+  "tried": 4
+ },
+ "trabzon#2": {
+  "pano": "40lzEEaszfcKwZsLHMi42A",
+  "lat": 41.00125,
+  "lng": 39.6890797,
+  "road": "service",
+  "d": 197,
+  "label": "Devlet Sahil Yolu Cd.",
+  "tried": 4
+ },
+ "diyarbakir#3": {
+  "none": true,
+  "tried": 46
+ },
+ "trabzon#4": {
+  "pano": "w7vSBJmQDPNqifJ39Qof-Q",
+  "lat": 40.9929966,
+  "lng": 39.6851524,
+  "road": "residential",
+  "d": 98,
+  "label": "33 811. Sk.",
+  "tried": 2
+ },
+ "gelenekler#0": {
+  "pano": "fbQVITaYznWehgSymB-uPQ",
+  "lat": 41.008487,
+  "lng": 28.9715261,
+  "road": "tertiary",
+  "d": 1,
+  "label": "8 Vezirhan Cd.",
+  "tried": 1
+ },
+ "gelenekler#1": {
+  "pano": "9PK5y5ygK1q_2vlNzHAn9g",
+  "lat": 41.0157811,
+  "lng": 28.9657542,
+  "road": "residential",
+  "d": 20,
+  "label": "Dökmeciler Sk.",
+  "tried": 2
+ },
+ "rize#1": {
+  "none": true,
+  "tried": 40
+ },
+ "trabzon#3": {
+  "pano": "q51IL7GJ-K3zPxv_AyQ1Dg",
+  "lat": 40.9943993,
+  "lng": 39.7371071,
+  "road": "ring",
+  "d": 250,
+  "label": "Kanuni Sultan Süleyman Blv.",
+  "tried": 42
+ }
+}

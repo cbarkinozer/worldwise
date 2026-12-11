@@ -11,7 +11,7 @@ const GoogleView = (() => {
       window.__gmInit = () => resolve();
       const s = document.createElement('script');
       s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key())}&v=beta&loading=async&callback=__gmInit`;
-      s.async = true; s.onerror = () => reject(new Error('Google Maps yüklenemedi'));
+      s.async = true; s.onerror = () => reject(new Error(T('gv.fail')));
       document.head.appendChild(s);
     });
     return loader;
@@ -40,18 +40,18 @@ const GoogleView = (() => {
   }
   window.addEventListener('popstate', () => { if (!history.state?.modal && !document.getElementById('modal').hidden) hide(); });
 
-  const links = s => `<a href="${earthUrl(s)}" target="_blank" rel="noopener">Google Earth'te 3D aç ↗</a>
-    <a href="${svUrl(s)}" target="_blank" rel="noopener">Street View'da aç ↗</a>
-    <a href="${mapsUrl(s)}" target="_blank" rel="noopener">Google Haritalar ↗</a>`;
+  const links = s => `<a href="${earthUrl(s)}" target="_blank" rel="noopener">${T('gv.earth')} ↗</a>
+    <a href="${svUrl(s)}" target="_blank" rel="noopener">${T('gv.sv')} ↗</a>
+    <a href="${mapsUrl(s)}" target="_blank" rel="noopener">${T('gv.maps')} ↗</a>`;
 
   async function open3D(s) {
     if (!key()) {
       show(s.n, `<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
         src="https://maps.google.com/maps?q=${s.lat},${s.lng}&t=k&z=${s.z || 17}&ie=UTF8&output=embed"></iframe>`,
-        `<span>Uydu görünümü (yukarıdan).</span> ${links(s)}`);
+        `<span>${T('gv.sat')}</span> ${links(s)}`);
       return;
     }
-    show(s.n, '<div style="color:#fff;padding:20px">3D yükleniyor…</div>', `<span>Fareyle sürükle, tekerlekle yakınlaş.</span> ${links(s)}`);
+    show(s.n, `<div style="color:#fff;padding:20px">${T('gv.loading3d')}</div>`, `<span>${T('gv.drag3d')}</span> ${links(s)}`);
     try {
       await loadMaps();
       const { Map3DElement } = await google.maps.importLibrary('maps3d');
@@ -76,12 +76,12 @@ const GoogleView = (() => {
       const src = s.svPano
         ? `https://www.google.com/maps/embed?pb=!4v1!6m8!1m7!1s${s.svPano}!2m2!1d${lat}!2d${lng}!3f${hd}!4f0!5f0.7820865974627469`
         : `https://maps.google.com/maps?q=&layer=c&cbll=${lat},${lng}&cbp=11,${hd},0,0,0&output=svembed`;
-      show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen allow="accelerometer; gyroscope; fullscreen" src="${src}"></iframe>`,
-        `<span>Sürükleyerek etrafına bak, oklara tıklayarak yürü.</span> ${links(s)}`);
+      show(s.n + ' · ' + T('gv.tele'), `<iframe loading="lazy" allowfullscreen allow="accelerometer; gyroscope; fullscreen" src="${src}"></iframe>`,
+        `<span>${T('gv.walk')}</span> ${links(s)}`);
       return;
     }
     const src = `https://www.google.com/maps/embed/v1/streetview?key=${encodeURIComponent(key())}&location=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}&pitch=${s.svPitch || 5}&fov=90`;
-    show(s.n + ' · Işınlandın!', `<iframe loading="lazy" allowfullscreen src="${src}"></iframe>`, links(s));
+    show(s.n + ' · ' + T('gv.tele'), `<iframe loading="lazy" allowfullscreen src="${src}"></iframe>`, links(s));
   }
 
   document.addEventListener('click', e => {
