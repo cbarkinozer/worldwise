@@ -236,6 +236,7 @@ const App = (() => {
     // pushState so the phone's back button (Android) steps back a page instead of leaving the site
     if (!fromHash) history.pushState(null, '', `#/${C.code}/${p.id}`);
     state.seen.add(p.id); if (i > 0) state.last = p.id; save();
+    window.va?.('pageview', { route: `/${C.code}/${p.id}`, path: `/${C.code}/${p.id}` });  // hash routes are invisible to auto-tracking
     Sound.cut();
     Sound.music(musicFor(p));
     MapCtl.onStateClick(null);  // cleared before render so a page's widget can register its own handler

@@ -1,22 +1,7 @@
-// Google views in a modal. With an API key: photorealistic 3D fly-around + embedded Street View.
-// Without a key: keyless satellite embed + links to Google Earth 3D / Street View in a new tab.
+// Google views in a modal (satellite and Street View). With an API key both come from the Maps Embed API (free,
+// official); without one, keyless embeds for local development only, not for a public or ad-supported release.
 const GoogleView = (() => {
   const key = () => (window.APP_CONFIG.googleMapsKey || '').trim();
-  let loader = null;
-
-  function loadMaps() {
-    if (loader) return loader;
-    loader = new Promise((resolve, reject) => {
-      // Google's documented dynamic bootstrap loader, condensed
-      window.__gmInit = () => resolve();
-      const s = document.createElement('script');
-      s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(key())}&v=beta&loading=async&callback=__gmInit`;
-      s.async = true; s.onerror = () => reject(new Error(T('gv.fail')));
-      document.head.appendChild(s);
-    });
-    return loader;
-  }
-
   const earthUrl = s => `https://earth.google.com/web/@${s.lat},${s.lng},${s.alt || 30}a,${s.range || 900}d,35y,${s.heading || 0}h,${s.tilt || 65}t,0r`;
   const svUrl = s => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}${s.svPano ? `&pano=${s.svPano}` : ''}`;
   const mapsUrl = s => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q || s.n)}`;
@@ -44,30 +29,15 @@ const GoogleView = (() => {
     <a href="${svUrl(s)}" target="_blank" rel="noopener">${T('gv.sv')} ↗</a>
     <a href="${mapsUrl(s)}" target="_blank" rel="noopener">${T('gv.maps')} ↗</a>`;
 
-  async function open3D(s) {
-    if (!key()) {
-      show(s.n, `<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://maps.google.com/maps?q=${s.lat},${s.lng}&t=k&z=${s.z || 17}&ie=UTF8&output=embed"></iframe>`,
-        `<span>${T('gv.sat')}</span> ${links(s)}`);
-      return;
-    }
-    show(s.n, `<div style="color:#fff;padding:20px">${T('gv.loading3d')}</div>`, `<span>${T('gv.drag3d')}</span> ${links(s)}`);
-    try {
-      await loadMaps();
-      const { Map3DElement } = await google.maps.importLibrary('maps3d');
-      const camera = { center: { lat: s.lat, lng: s.lng, altitude: s.alt || 0 }, range: s.range || 900, tilt: s.tilt || 65, heading: s.heading || 0 };
-      const m = new Map3DElement({ ...camera, mode: 'HYBRID' });
-      const body = document.getElementById('modal-body'); body.innerHTML = ''; body.appendChild(m);
-      setTimeout(() => {
-        try { m.flyCameraAround({ camera, durationMillis: 40000, repeatCount: 1, rounds: 1 }); } catch (e) { console.warn(e); }
-      }, 2500);
-    } catch (e) {
-      console.error(e);
-      document.getElementById('modal-body').innerHTML = `<iframe src="https://maps.google.com/maps?q=${s.lat},${s.lng}&t=k&z=17&output=embed"></iframe>`;
-    }
+  function openSat(s) {
+    const lat = s.lat, lng = s.lng, z = s.z || 17;
+    const src = key()
+      ? `https://www.google.com/maps/embed/v1/view?key=${encodeURIComponent(key())}&center=${lat},${lng}&zoom=${z}&maptype=satellite`
+      : `https://maps.google.com/maps?q=${lat},${lng}&t=k&z=${z}&ie=UTF8&output=embed`;
+    show(s.n, `<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe>`, `<span>${T('gv.sat')}</span> ${links(s)}`);
   }
 
-  // "Işınlan": inline Street View. Keyless uses the classic svembed endpoint (snaps to the nearest panorama).
+  // "Işınlan": inline Street View. The keyless branch uses the classic svembed endpoint (dev only, see top).
   function openStreetView(s) {
     if (!key()) {
       const lat = s.svLat || s.lat, lng = s.svLng || s.lng, hd = s.svHeading ?? s.heading ?? 0;
@@ -80,8 +50,10 @@ const GoogleView = (() => {
         `<span>${T('gv.walk')}</span> ${links(s)}`);
       return;
     }
-    const src = `https://www.google.com/maps/embed/v1/streetview?key=${encodeURIComponent(key())}&location=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}&pitch=${s.svPitch || 5}&fov=90`;
-    show(s.n + ' · ' + T('gv.tele'), `<iframe loading="lazy" allowfullscreen src="${src}"></iframe>`, links(s));
+    // svPano = the checked street panorama (tools/sv); location is Google's fallback if that id ever disappears
+    const src = `https://www.google.com/maps/embed/v1/streetview?key=${encodeURIComponent(key())}${s.svPano ? `&pano=${s.svPano}` : ''}&location=${s.svLat || s.lat},${s.svLng || s.lng}&heading=${s.svHeading ?? s.heading ?? 0}&pitch=${s.svPitch || 0}&fov=90`;
+    show(s.n + ' · ' + T('gv.tele'), `<iframe loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" src="${src}"></iframe>`,
+      `<span>${T('gv.walk')}</span> ${links(s)}`);
   }
 
   document.addEventListener('click', e => {
@@ -89,5 +61,5 @@ const GoogleView = (() => {
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
 
-  return { open3D, openStreetView, close, hasKey: () => !!key() };
+  return { openSat, openStreetView, close };
 })();

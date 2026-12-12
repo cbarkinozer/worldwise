@@ -3,14 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>worldwise</title>
+<title>WorldWise Live</title>
 <meta name="description" content="Ülkeleri haritada, görsel ve sesli bir yolculukla keşfet: ABD, Türkiye ve dahası.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
-<link rel="stylesheet" href="css/style.css?v=r16">
+<link rel="stylesheet" href="css/style.css?v=r17">
 </head>
 <body>
 <div id="map"></div>
@@ -55,16 +58,25 @@
 
 <div id="toast" hidden></div>
 
-<script>window.WW_V = 'r16';</script>
+<script>window.WW_V = 'r17';</script>
+<script>
+  // live site only: install/offline support and cookieless page counts (Vercel Web Analytics); localhost stays cache-free
+  if (location.protocol === 'https:' && !/^(localhost|127\.)/.test(location.hostname)) {
+    if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    const s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; s.dataset.disableAutoTrack = '1';
+    document.head.appendChild(s);
+  }
+</script>
 <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
-<script src="js/config.js?v=r16"></script>
-<script src="js/i18n.js?v=r16"></script>
-<script src="data/countries.js?v=r16"></script>
-<script src="js/audio.js?v=r16"></script>
-<script src="js/mapctl.js?v=r16"></script>
-<script src="js/scenes.js?v=r16"></script>
-<script src="js/widgets.js?v=r16"></script>
-<script src="js/google.js?v=r16"></script>
-<script src="js/app.js?v=r16"></script>
+<script src="js/config.js?v=r17"></script>
+<script src="js/i18n.js?v=r17"></script>
+<script src="data/countries.js?v=r17"></script>
+<script src="js/audio.js?v=r17"></script>
+<script src="js/mapctl.js?v=r17"></script>
+<script src="js/scenes.js?v=r17"></script>
+<script src="js/widgets.js?v=r17"></script>
+<script src="js/google.js?v=r17"></script>
+<script src="js/app.js?v=r17"></script>
 </body>
 </html>

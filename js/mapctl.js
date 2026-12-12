@@ -71,8 +71,13 @@ const MapCtl = (() => {
         map.addLayer({ id: 'anim', type: 'line', source: 'anim', layout: { 'line-cap': 'round', 'line-join': 'round' },
           paint: { 'line-color': ['coalesce', ['get', 'color'], '#b23a2e'], 'line-width': ['coalesce', ['get', 'width'], 4] } });
         // bird's-eye mode: satellite imagery + terrain, hidden until a spot's "Kuşbakışı gör" is pressed
-        map.addSource('sat', { type: 'raster', tileSize: 256, maxzoom: 19, attribution: 'Uydu: Esri, Maxar, Earthstar Geographics',
-          tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'] });
+        // with an ArcGIS Location Platform key: the licensed static tiles service (512 px); without one, the legacy keyless URL (dev only)
+        const esri = (window.APP_CONFIG.esriKey || '').trim();
+        map.addSource('sat', esri
+          ? { type: 'raster', tileSize: 512, maxzoom: 18, attribution: 'Powered by Esri · Uydu: Esri, Maxar, Earthstar Geographics',
+              tiles: [`https://static-map-tiles-api.arcgis.com/arcgis/rest/services/static-basemap-tiles-service/v1/arcgis/imagery/static/tile/{z}/{y}/{x}?token=${encodeURIComponent(esri)}`] }
+          : { type: 'raster', tileSize: 256, maxzoom: 19, attribution: 'Uydu: Esri, Maxar, Earthstar Geographics',
+              tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'] });
         const below = map.getStyle().layers.find(l => l.type === 'fill-extrusion' || l.type === 'symbol')?.id;
         map.addLayer({ id: 'sat', type: 'raster', source: 'sat', layout: { visibility: 'none' } }, below);
         map.addSource('dem', { type: 'raster-dem', tileSize: 256, maxzoom: 14, encoding: 'terrarium',
@@ -375,12 +380,11 @@ const MapCtl = (() => {
   function spot(s, delay) {
     const m = pin([s.lng, s.lat], '📍 ' + s.n, { delay, cls: 'blue' });
     const el = document.createElement('div'); el.className = 'sp';
-    const keyed = GoogleView.hasKey();
-    el.innerHTML = `<b>${s.n}</b><div class="sp-btns"><button data-a="bird">🦅 ${T('spot.bird')}</button>${s.svPano ? `<button data-a="tele">✨ ${T('spot.tele')}</button>` : ''}${keyed ? '' : `<button data-a="sat">🛰 ${T('spot.sat')}</button>`}</div>`;
+    el.innerHTML = `<b>${s.n}</b><div class="sp-btns"><button data-a="bird">🦅 ${T('spot.bird')}</button>${s.svPano ? `<button data-a="tele">✨ ${T('spot.tele')}</button>` : ''}<button data-a="sat">🛰 ${T('spot.sat')}</button></div>`;
     const popup = new maplibregl.Popup({ offset: 30, maxWidth: '280px', focusAfterOpen: false }).setDOMContent(el);
-    el.querySelector('[data-a=bird]').onclick = () => { popup.remove(); keyed ? GoogleView.open3D(s) : birdsEye(s); };
+    el.querySelector('[data-a=bird]').onclick = () => { popup.remove(); birdsEye(s); };
     el.querySelector('[data-a=tele]')?.addEventListener('click', () => GoogleView.openStreetView(s));
-    el.querySelector('[data-a=sat]')?.addEventListener('click', () => GoogleView.open3D(s));
+    el.querySelector('[data-a=sat]').addEventListener('click', () => GoogleView.openSat(s));
     m.setPopup(popup);
     spotMarkers.push(m);
   }
